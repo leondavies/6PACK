@@ -3,7 +3,7 @@ import { Calculator, Heart, Scale, Dumbbell, Apple, Target, TrendingUp, Activity
 import BlurIn from "../../components/blurText";
 
 export const metadata = {
-  title: "Free Fitness Calculators | BMI, BMR, Body Fat & Macro Calculators | 6Pack NZ",
+  title: "Free Fitness Calculators | BMI, BMR, Body Fat & Macro Calculators",
   description: "Use our free, science-backed fitness calculators. Calculate BMI, BMR, body fat percentage, macros, and more. Trusted by thousands of New Zealanders.",
   keywords: "fitness calculators, BMI calculator, BMR calculator, body fat calculator, macro calculator, 1RM calculator, ideal weight calculator",
   openGraph: {

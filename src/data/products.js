@@ -221,7 +221,7 @@ Remember, everyone's journey is different. What matters is that you start, stay 
     id: 2,
     title: "High-Intensity Interval Training: Maximum Results in Minimum Time",
     slug: "hiit-training-maximum-results-minimum-time",
-    category: "Cardio",
+    category: "Cardio & HIIT",
     author: "Sarah Johnson",
     publishDate: "2025-01-14",
     readTime: "8 min",
@@ -3495,7 +3495,7 @@ Remember, every expert was once a beginner. The most important workout is your n
     id: 8,
     title: "Effective Home Workouts: Get Fit Without a Gym",
     slug: "effective-home-workouts-get-fit-without-gym",
-    category: "Cardio",
+    category: "Cardio & HIIT",
     author: "Rachel Martinez",
     publishDate: "2025-01-19",
     readTime: "11 min",
@@ -5928,7 +5928,7 @@ I created identical meal prep shopping lists for one week:
     id: 14,
     title: "Why 90% of Kiwis Are Doing Push-Ups Wrong (And How to Fix It)",
     slug: "why-90-percent-kiwis-doing-push-ups-wrong-how-fix",
-    category: "Training",
+    category: "Strength Training",
     author: "Personal Trainer Jake Wilson",
     publishDate: "2025-01-22",
     readTime: "4 min",
@@ -6283,7 +6283,6 @@ export const fitnessCategories = [
     id: 1,
     name: "Muscle Building",
     description: "Comprehensive guides on hypertrophy training, progressive overload, and muscle development strategies.",
-    articleCount: 127,
     image: "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600&h=400&fit=crop&fm=webp&q=85",
     slug: "muscle-building",
     color: "primary"
@@ -6292,7 +6291,6 @@ export const fitnessCategories = [
     id: 2,
     name: "Weight Loss",
     description: "Evidence-based fat loss strategies, diet plans, and sustainable weight management techniques.",
-    articleCount: 95,
     image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&h=400&fit=crop&fm=webp&q=85",
     slug: "weight-loss",
     color: "accent"
@@ -6301,7 +6299,6 @@ export const fitnessCategories = [
     id: 3,
     name: "Strength Training",
     description: "Powerlifting techniques, compound movements, and progressive strength development programs.",
-    articleCount: 112,
     image: "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=600&h=400&fit=crop&fm=webp&q=85",
     slug: "strength-training",
     color: "secondary"
@@ -6310,7 +6307,6 @@ export const fitnessCategories = [
     id: 4,
     name: "Nutrition",
     description: "Sports nutrition, meal planning, supplementation, and dietary strategies for optimal performance.",
-    articleCount: 89,
     image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&h=400&fit=crop&fm=webp&q=85",
     slug: "nutrition",
     color: "primary"
@@ -6319,7 +6315,6 @@ export const fitnessCategories = [
     id: 5,
     name: "Cardio & HIIT",
     description: "Cardiovascular training methods, HIIT protocols, and endurance building strategies.",
-    articleCount: 73,
     image: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&h=400&fit=crop&fm=webp&q=85",
     slug: "cardio-hiit",
     color: "accent"
@@ -6328,7 +6323,6 @@ export const fitnessCategories = [
     id: 6,
     name: "Recovery & Wellness",
     description: "Sleep optimization, stress management, mobility work, and recovery protocols.",
-    articleCount: 56,
     image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&h=400&fit=crop&fm=webp&q=85",
     slug: "recovery-wellness",
     color: "secondary"

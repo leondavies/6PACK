@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { ArrowLeft, FileText } from 'lucide-react';
 
 export const metadata = {
-  title: 'Terms of Service | 6Pack NZ',
+  title: 'Terms of Service',
   description: 'Terms and conditions for using the 6Pack NZ fitness platform, calculators, and services.',
   alternates: {
     canonical: 'https://www.6pack.co.nz/terms/',

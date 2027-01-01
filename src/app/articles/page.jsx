@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect } from 'react';
 import Link from 'next/link';
 import { Search, Filter, Clock, User, Eye, BookOpen, TrendingUp, Award } from 'lucide-react';
 import { articles, fitnessCategories } from '../../data/products';
@@ -11,6 +11,15 @@ export default function ArticlesPage() {
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('all');
   const [sortBy, setSortBy] = useState('newest');
+
+  // Preselect the category from ?category=<slug> (homepage category links).
+  // Read after mount rather than with useSearchParams, which would drop the
+  // article list from the prerendered HTML.
+  useEffect(() => {
+    const slug = new URLSearchParams(window.location.search).get('category');
+    const category = fitnessCategories.find(c => c.slug === slug);
+    if (category) setSelectedCategory(category.name);
+  }, []);
 
   const filteredArticles = useMemo(() => {
     let filtered = articles.filter(article => {

@@ -946,12 +946,12 @@ export async function generateMetadata({ params }) {
   
   if (!workout) {
     return {
-      title: 'Workout Not Found | 6Pack NZ'
+      title: 'Workout Not Found'
     };
   }
 
   return {
-    title: `Complete ${params.slug.charAt(0).toUpperCase() + params.slug.slice(1)} Workout Guide NZ | Build ${params.slug === 'core' ? 'Abs & Core' : params.slug.charAt(0).toUpperCase() + params.slug.slice(1)} Muscle at Home | 6Pack`,
+    title: `Complete ${params.slug.charAt(0).toUpperCase() + params.slug.slice(1)} Workout Guide NZ | Build ${params.slug === 'core' ? 'Abs & Core' : params.slug.charAt(0).toUpperCase() + params.slug.slice(1)} Muscle at Home`,
     description: workout.description,
     keywords: `${params.slug} workout NZ, ${params.slug} exercises, build ${params.slug} muscle, home ${params.slug} workout New Zealand, gym ${params.slug} workout, ${params.slug} training, bodyweight ${params.slug} workout`,
     openGraph: {

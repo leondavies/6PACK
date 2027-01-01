@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Free BMI Calculator | Body Mass Index Calculator New Zealand | 6Pack NZ",
+  title: "Free BMI Calculator | Body Mass Index Calculator New Zealand",
   description: "Calculate your BMI (Body Mass Index) with our free, accurate calculator. Understand your weight status and health risks with personalized recommendations for New Zealanders.",
   keywords: "BMI calculator, body mass index calculator, weight status, health calculator, BMI chart, ideal weight New Zealand",
   openGraph: {

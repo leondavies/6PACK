@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Find Gyms Near You | New Zealand Gym Finder with Maps & Reviews | 6Pack NZ",
+  title: "Find Gyms Near You | New Zealand Gym Finder with Maps & Reviews",
   description: "Find the best gyms and fitness centers across New Zealand. Search by location, view maps, compare amenities, read reviews, and discover your perfect gym. Powered by Google Places with real-time gym data for Auckland, Wellington, Christchurch, and all NZ cities.",
   keywords: [
     'gym finder New Zealand',

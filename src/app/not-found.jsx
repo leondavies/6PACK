@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { ArrowLeft, Home, Search, Calculator, Dumbbell } from 'lucide-react';
 
 export const metadata = {
-  title: '404 - Page Not Found | 6Pack NZ',
+  title: '404 - Page Not Found',
   description: 'The page you are looking for could not be found. Explore our fitness calculators, workout plans, and expert guidance instead.',
   robots: {
     index: false,

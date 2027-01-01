@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { ArrowLeft, Mail, MapPin, MessageCircle, Clock } from 'lucide-react';
 
 export const metadata = {
-  title: 'Contact Us | 6Pack NZ',
+  title: 'Contact Us',
   description: 'Get in touch with 6Pack NZ. We are here to help with your fitness questions, feedback, and support requests.',
   alternates: {
     canonical: 'https://www.6pack.co.nz/contact/',

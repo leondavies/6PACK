@@ -55,7 +55,7 @@ export async function searchGymsNearby(lat, lng, radius = 10000) {
     console.error('API Error Details:', error.message);
     
     // Only fallback to mock data in development
-    if (import.meta.env.DEV) {
+    if (process.env.NODE_ENV === 'development') {
       console.log('Development mode: Using mock data due to API error');
       return getMockGymsNearby(lat, lng);
     }

@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Free Ideal Weight Calculator | Ideal Body Weight Calculator New Zealand | 6Pack NZ",
+  title: "Free Ideal Weight Calculator | Ideal Body Weight Calculator New Zealand",
   description: "Calculate your ideal weight with our free calculator using multiple scientific formulas. Set realistic weight goals based on your height and build for New Zealanders.",
   keywords: "ideal weight calculator, ideal body weight calculator, healthy weight calculator, target weight calculator, weight goals New Zealand",
   openGraph: {

@@ -3,7 +3,7 @@ import { ArrowRight, Clock, Target, Users, Zap, Heart, Dumbbell } from 'lucide-r
 import BlurIn from '../../components/blurText';
 
 export const metadata = {
-  title: 'Complete Workout Programs NZ | Home Fitness Routines | 6Pack',
+  title: 'Complete Workout Programs NZ | Home Fitness Routines',
   description: 'Complete workout programs for New Zealanders. Build muscle at home with our chest, leg, and core workouts. Expert fitness routines for all levels - no gym required!',
   keywords: 'workout programs NZ, home workouts New Zealand, fitness routines, chest workout, leg workout, core workout, bodyweight exercises, home gym NZ',
   openGraph: {

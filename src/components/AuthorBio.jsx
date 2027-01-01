@@ -1,4 +1,5 @@
 import { User, Award, BookOpen } from 'lucide-react';
+import { articles } from '../data/products';
 
 const authorData = {
   'Dr. Sarah Chen': {
@@ -6,7 +7,6 @@ const authorData = {
     title: 'Sport Science PhD, Certified Strength Coach',
     bio: 'Dr. Chen has over 15 years of experience in exercise physiology and sports nutrition. She holds a PhD in Sport Science and has worked with elite athletes and everyday fitness enthusiasts across New Zealand.',
     credentials: ['PhD Sport Science', 'CSCS Certified', 'Registered Nutritionist'],
-    articlesCount: 8,
     image: 'https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400&h=400&fit=crop&fm=webp&q=85'
   },
   'Mike Thompson': {
@@ -14,7 +14,6 @@ const authorData = {
     title: 'Certified Personal Trainer & Nutrition Coach',
     bio: 'Mike is a certified personal trainer with 10+ years helping Kiwis achieve their fitness goals. He specializes in strength training, body recomposition, and sustainable nutrition strategies.',
     credentials: ['Level 4 Personal Trainer', 'Precision Nutrition Certified', 'Olympic Weightlifting Coach'],
-    articlesCount: 6,
     image: 'https://images.unsplash.com/photo-1633332755192-727a05c4013d?w=400&h=400&fit=crop&fm=webp&q=85'
   },
   'Emma Williams': {
@@ -22,7 +21,6 @@ const authorData = {
     title: 'Exercise Physiologist & HIIT Specialist',
     bio: 'Emma combines evidence-based exercise science with practical training experience. She has helped hundreds of New Zealanders improve their fitness through smart programming and nutrition.',
     credentials: ['MSc Exercise Physiology', 'NASM CPT', 'Metabolic Conditioning Specialist'],
-    articlesCount: 5,
     image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop&fm=webp&q=85'
   },
   'David Lee': {
@@ -30,7 +28,6 @@ const authorData = {
     title: 'Registered Dietitian & Performance Nutritionist',
     bio: 'David is a registered dietitian specializing in sports nutrition and body composition. He works with athletes and fitness enthusiasts to optimize their nutrition for performance and health.',
     credentials: ['Registered Dietitian', 'Sports Nutrition Specialist', 'Body Composition Expert'],
-    articlesCount: 4,
     image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&fm=webp&q=85'
   },
   'Rachel Park': {
@@ -38,7 +35,6 @@ const authorData = {
     title: 'Strength Coach & Movement Specialist',
     bio: 'Rachel has dedicated her career to helping people move better and get stronger. With a background in biomechanics, she brings a scientific approach to training and injury prevention.',
     credentials: ['CSCS Certified', 'FMS Level 2', 'Biomechanics Specialist'],
-    articlesCount: 7,
     image: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=400&h=400&fit=crop&fm=webp&q=85'
   }
 };
@@ -49,9 +45,10 @@ const AuthorBio = ({ authorName }) => {
     title: 'Fitness & Nutrition Experts',
     bio: 'The 6Pack NZ team consists of certified trainers, registered nutritionists, and exercise scientists dedicated to providing evidence-based fitness guidance for New Zealanders.',
     credentials: ['Certified Professionals', 'Science-Backed Content', 'New Zealand Focused'],
-    articlesCount: 15,
     image: 'https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&h=400&fit=crop&fm=webp&q=85'
   };
+
+  const articleCount = articles.filter((article) => article.author === authorName).length;
 
   return (
     <div className="bg-gradient-to-br from-primary-50 to-blue-50 border border-primary-200 rounded-lg p-6 my-8">
@@ -91,7 +88,7 @@ const AuthorBio = ({ authorName }) => {
           {/* Article Count */}
           <div className="flex items-center text-sm text-gray-600">
             <BookOpen className="mr-2 text-primary-600" size={16} />
-            <span>{author.articlesCount}+ articles published on 6Pack NZ</span>
+            <span>{articleCount} {articleCount === 1 ? "article" : "articles"} published on 6Pack NZ</span>
           </div>
         </div>
       </div>

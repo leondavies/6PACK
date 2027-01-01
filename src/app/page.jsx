@@ -42,6 +42,9 @@ export const metadata = {
 }
 
 function HomePage() {
+  const categoryCounts = Object.fromEntries(
+    fitnessCategories.map(({ name }) => [name, articles.filter(article => article.category === name).length])
+  );
   const featuredArticles = articles.filter(article => article.featured).slice(0, 3);
 
   // Enhanced FAQ structured data for home page
@@ -569,10 +572,10 @@ function HomePage() {
                   </p>
                   <div className="flex items-center justify-between">
                     <span className="text-sm text-gray-500">
-                      {category.articleCount} articles
+                      {categoryCounts[category.name]} {categoryCounts[category.name] === 1 ? "article" : "articles"}
                     </span>
                     <Link
-                      href={`/articles?category=${category.slug}`}
+                      href={`/articles/?category=${category.slug}`}
                       className="text-primary-600 hover:text-primary-700 font-medium text-sm flex items-center"
                     >
                       Explore

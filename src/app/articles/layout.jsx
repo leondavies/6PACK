@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Expert Fitness Articles & Guides | Science-Backed Training Content | 6Pack NZ",
+  title: "Expert Fitness Articles & Guides | Science-Backed Training Content",
   description: "📚 Discover 29+ expert-written fitness articles covering muscle building, weight loss, nutrition, and training strategies. Science-backed content from New Zealand's top fitness professionals. Free access to premium workout guides and health tips.",
   keywords: [
     'fitness articles New Zealand',

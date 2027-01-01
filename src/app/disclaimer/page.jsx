@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { ArrowLeft, AlertTriangle } from 'lucide-react';
 
 export const metadata = {
-  title: 'Disclaimer | 6Pack NZ',
+  title: 'Disclaimer',
   description: 'Important health and fitness disclaimers for using 6Pack NZ calculators and following our advice.',
   alternates: {
     canonical: 'https://www.6pack.co.nz/disclaimer/',

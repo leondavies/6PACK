@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { ArrowLeft, Heart, Target, Users, Award } from 'lucide-react';
 
 export const metadata = {
-  title: 'About Us | 6Pack NZ',
+  title: 'About Us',
   description: 'Learn about 6Pack NZ - a New Zealand fitness and nutrition platform offering free calculators, science-backed guides, and a NZ gym finder.',
   alternates: {
     canonical: 'https://www.6pack.co.nz/about/',

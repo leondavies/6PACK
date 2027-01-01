@@ -33,7 +33,7 @@ All content lives in JS modules; there is no CMS or database. Everything except 
 Other field behaviour:
 - `title` and `excerpt` supply the page metadata. `metaTitle` and `metaDescription` exist on articles but are not read.
 - `image` needs `w=<n>&h=<n>` in its Unsplash URL; the page rewrites it to 1200x630 for social images.
-- `category` must match a `fitnessCategories` name for the article listing's category filter to find it.
+- `category` must match a `fitnessCategories` name exactly, for the category filter and the homepage article counts.
 - `author` is looked up by exact name in `src/components/AuthorBio.jsx`; unknown names get a generic team bio.
 - The homepage shows the first three articles with `featured: true`, in array order.
 
@@ -63,7 +63,7 @@ Google Tag Manager is loaded only after the visitor accepts cookies, in `src/com
 ## SEO conventions
 
 - Use the Next.js metadata API; client-component pages need a sibling `layout.jsx` for it. JSON-LD helpers are in `src/components/SEO.jsx` and `src/utils/seo-enhanced.js`.
-- The root layout's title template appends `| 6Pack NZ`. A title that already includes the suffix gets it twice (currently visible on `/about/` and `/calculators/bmr/`). Omit it, or use `title: { absolute: '...' }`. Articles and calculator variants sit under a layout that sets its own title, so they do not inherit the template and include the suffix themselves.
+- The root layout's title template appends `| 6Pack NZ`. A title that already includes the suffix gets it twice. Omit it, or use `title: { absolute: '...' }`. Articles and calculator variants sit under a layout that sets its own title, so they do not inherit the template and include the suffix themselves.
 - Set a canonical on every page, with `www` and a trailing slash (`trailingSlash: true`). Otherwise it inherits the homepage canonical from the root layout.
 - New static routes must be added by hand to `src/app/sitemap.js`.
 - Do not put `sitemap.xml` or `robots.txt` in `public/`; they conflict with `src/app/sitemap.js` and `src/app/robots.js`.

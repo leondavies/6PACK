@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Free Body Fat Calculator | Body Fat Percentage Calculator New Zealand | 6Pack NZ",
+  title: "Free Body Fat Calculator | Body Fat Percentage Calculator New Zealand",
   description: "Calculate your body fat percentage with our free, accurate Navy method calculator. Track your body composition and health with personalized recommendations for New Zealanders.",
   keywords: "body fat calculator, body fat percentage calculator, Navy method, body composition, lean mass calculator, fitness tracking New Zealand",
   openGraph: {
