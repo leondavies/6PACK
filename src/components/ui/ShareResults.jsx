@@ -3,7 +3,8 @@ import { Share2, Facebook, Twitter, Link2, Download, Bookmark, BookmarkCheck, Co
 
 const ShareResults = ({ 
   title, 
-  results, 
+  description,
+  results = description, 
   url, 
   hashtags = [],
   resultData = {},

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowLeft, Clock, Target, Users } from "lucide-react";
 import { notFound } from "next/navigation";
 import BlurIn from "../../../components/blurText";
+import RelatedTools from "../../../components/RelatedTools";
 import WorkoutClient from "./WorkoutClient";
 
 const workoutData = {
@@ -951,7 +952,9 @@ export async function generateMetadata({ params }) {
   }
 
   return {
-    title: `Complete ${params.slug.charAt(0).toUpperCase() + params.slug.slice(1)} Workout Guide NZ | Build ${params.slug === 'core' ? 'Abs & Core' : params.slug.charAt(0).toUpperCase() + params.slug.slice(1)} Muscle at Home`,
+    title: params.slug === 'core'
+      ? 'Ab & Core Workouts NZ: Home and Gym Routines'
+      : `${params.slug.charAt(0).toUpperCase() + params.slug.slice(1)} Workouts NZ: Home and Gym Routines`,
     description: workout.description,
     keywords: `${params.slug} workout NZ, ${params.slug} exercises, build ${params.slug} muscle, home ${params.slug} workout New Zealand, gym ${params.slug} workout, ${params.slug} training, bodyweight ${params.slug} workout`,
     openGraph: {
@@ -1041,7 +1044,7 @@ export default function WorkoutPage({ params }) {
                 "@type": "ListItem",
                 "position": 2,
                 "name": "Workouts",
-                "item": "https://www.6pack.co.nz/workouts"
+                "item": "https://www.6pack.co.nz/workouts/"
               },
               {
                 "@type": "ListItem",
@@ -1100,6 +1103,10 @@ export default function WorkoutPage({ params }) {
 
         {/* Client Components with interactivity */}
         <WorkoutClient workout={workout} params={params} />
+
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
+          <RelatedTools category={params.slug === 'core' ? 'Weight Loss' : 'Muscle Building'} />
+        </div>
       </div>
     </>
   );

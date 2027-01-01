@@ -1,17 +1,14 @@
 'use client';
 
-import { useState, useEffect, Suspense } from "react";
-import { useSearchParams } from "next/navigation";
+import { useState, useEffect } from "react";
 import { Info } from "lucide-react";
 import ShareResults from "../ui/ShareResults";
 import MedicalDisclaimer from "../MedicalDisclaimer";
 
-// Interactive macro calculator widget, extracted from /calculators/macro/page.jsx
-// for reuse by landing pages. Owns its own Suspense boundary (uses useSearchParams).
-// `prefill` optionally overrides initial inputs ({ age, height, weight, gender,
-// activityLevel, goal, unit }) — landing pages use it to preselect a goal.
-function MacroCalculatorInner({ prefill = {} }) {
-  const searchParams = useSearchParams();
+// Interactive widget. Reads shared results from the URL in an effect rather than
+// with useSearchParams, so the whole form is prerendered for search engines.
+// `prefill` optionally overrides initial inputs; landing pages use it.
+export default function MacroCalculator({ prefill = {} }) {
   const [age, setAge] = useState(prefill.age ?? "");
   const [height, setHeight] = useState(prefill.height ?? "");
   const [weight, setWeight] = useState(prefill.weight ?? "");
@@ -28,6 +25,7 @@ function MacroCalculatorInner({ prefill = {} }) {
 
   // Load shared results from URL parameters
   useEffect(() => {
+    const searchParams = new URLSearchParams(window.location.search);
     const sharedAge = searchParams.get('age');
     const sharedHeight = searchParams.get('height');
     const sharedWeight = searchParams.get('weight');
@@ -53,7 +51,7 @@ function MacroCalculatorInner({ prefill = {} }) {
         calculateMacrosFromCalories(cal, sharedGoal || 'maintain');
       }
     }
-  }, [searchParams]);
+  }, []);
 
   const activityLevels = {
     sedentary: { label: "Sedentary (desk job, no exercise)", multiplier: 1.2 },
@@ -470,13 +468,5 @@ function MacroCalculatorInner({ prefill = {} }) {
         </div>
       </div>
     </div>
-  );
-}
-
-export default function MacroCalculator({ prefill }) {
-  return (
-    <Suspense fallback={<div className="max-w-4xl mx-auto px-4 py-12">Loading calculator…</div>}>
-      <MacroCalculatorInner prefill={prefill} />
-    </Suspense>
   );
 }

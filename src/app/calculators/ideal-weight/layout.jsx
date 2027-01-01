@@ -1,6 +1,6 @@
 export const metadata = {
-  title: "Free Ideal Weight Calculator | Ideal Body Weight Calculator New Zealand",
-  description: "Calculate your ideal weight with our free calculator using multiple scientific formulas. Set realistic weight goals based on your height and build for New Zealanders.",
+  title: "Ideal Weight Calculator NZ: Healthy Range by Height",
+  description: "Free ideal weight calculator. Compare four established formulas with the healthy BMI range for your height, in kilograms or pounds.",
   keywords: "ideal weight calculator, ideal body weight calculator, healthy weight calculator, target weight calculator, weight goals New Zealand",
   openGraph: {
     title: "Free Ideal Weight Calculator | Ideal Body Weight Calculator New Zealand",
@@ -13,7 +13,7 @@ export const metadata = {
         alt: "Ideal Weight Calculator",
       },
     ],
-    url: "https://www.6pack.co.nz/calculators/ideal-weight",
+    url: "https://www.6pack.co.nz/calculators/ideal-weight/",
     type: "website",
   },
   twitter: {

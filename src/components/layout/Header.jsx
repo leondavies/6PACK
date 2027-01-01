@@ -3,12 +3,10 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ShoppingCart, User, Menu, X, Calculator, BookOpen, Dumbbell, MapPin } from "lucide-react";
-import useCart from "../../hooks/useCart";
+import { Menu, X, Calculator, BookOpen, Dumbbell, MapPin, Target } from "lucide-react";
 
 const Header = () => {
   const pathname = usePathname();
-  const { getCartItemCount } = useCart();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
@@ -67,6 +65,17 @@ const Header = () => {
               Home
             </Link>
             <Link
+              href="/how-to-get-a-six-pack"
+              className={`px-4 py-2 rounded-full font-medium transition-all duration-300 flex items-center space-x-2 ${
+                isActive("/how-to-get-a-six-pack") 
+                  ? "bg-gray-900 text-white shadow-lg" 
+                  : "text-gray-700 hover:bg-gray-100 hover:text-gray-900"
+              }`}
+            >
+              <Target size={16} />
+              <span>Six Pack Guide</span>
+            </Link>
+            <Link
               href="/articles"
               className={`px-4 py-2 rounded-full font-medium transition-all duration-300 flex items-center space-x-2 ${
                 isActive("/articles") 
@@ -116,6 +125,8 @@ const Header = () => {
           <div className="flex-1 flex justify-end">
             <button 
               onClick={toggleMobileMenu}
+              aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
+              aria-expanded={isMobileMenuOpen}
               className={`lg:hidden p-3 rounded-full transition-all duration-300 ${
                 isMobileMenuOpen 
                   ? 'bg-gray-900 text-white' 
@@ -142,6 +153,21 @@ const Header = () => {
               }`}
             >
               <span className="text-lg font-semibold">Home</span>
+            </Link>
+            
+            <Link
+              href="/how-to-get-a-six-pack"
+              onClick={closeMobileMenu}
+              className={`flex items-center space-x-4 px-5 py-4 rounded-2xl transition-all duration-300 group ${
+                isActive("/how-to-get-a-six-pack") 
+                  ? "bg-gradient-to-r from-gray-900 to-gray-700 text-white shadow-lg" 
+                  : "text-gray-700 hover:bg-gradient-to-r hover:from-gray-50 hover:to-gray-100 hover:shadow-md"
+              }`}
+            >
+              <div className={`p-2 rounded-xl ${isActive("/how-to-get-a-six-pack") ? "bg-white/20" : "bg-blue-100 group-hover:bg-blue-200"}`}>
+                <Target size={20} className={isActive("/how-to-get-a-six-pack") ? "text-white" : "text-blue-600"} />
+              </div>
+              <span className="text-lg font-semibold">Six Pack Guide</span>
             </Link>
             
             <Link

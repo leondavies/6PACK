@@ -17,7 +17,7 @@ export const metadata = {
         alt: 'Complete fitness workout programs',
       },
     ],
-    url: 'https://www.6pack.co.nz/workouts',
+    url: 'https://www.6pack.co.nz/workouts/',
     type: 'website',
   },
   twitter: {
@@ -82,7 +82,7 @@ export default function WorkoutsIndex() {
             "@type": "CollectionPage",
             "name": "Complete Workout Programs",
             "description": "Comprehensive workout programs for building muscle and strength at home",
-            "url": "https://www.6pack.co.nz/workouts",
+            "url": "https://www.6pack.co.nz/workouts/",
             "publisher": {
               "@type": "Organization",
               "name": "6Pack",
@@ -299,7 +299,7 @@ export default function WorkoutsIndex() {
               Ready to Transform Your Body?
             </h2>
             <p className="text-xl mb-8 text-blue-100">
-              Join thousands of Kiwis who are building strength and confidence with our workout programs.
+              Pick a muscle group and start with the level that suits you today.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link

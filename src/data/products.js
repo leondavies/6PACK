@@ -213,8 +213,7 @@ Remember, everyone's journey is different. What matters is that you start, stay 
     `,
     tags: ["muscle building", "strength training", "hypertrophy", "workout plans"],
     featured: true,
-    views: 15420,
-    metaTitle: "Complete Muscle Building Guide 2025 | 7 Science-Backed Strategies",
+    metaTitle: "How to Build Muscle: 7 Science-Backed Strategies",
     metaDescription: "Learn how to build muscle fast with proven strategies. Complete guide covering training, nutrition, and recovery for maximum muscle growth."
   },
   {
@@ -516,8 +515,7 @@ Remember, the best workout is the one you'll consistently perform. HIIT's time e
     `,
     tags: ["HIIT", "cardio", "fat loss", "time-efficient workouts"],
     featured: true,
-    views: 12880,
-    metaTitle: "HIIT Training Guide 2025 | Maximum Results in Minimum Time",
+    metaTitle: "HIIT Training Guide | Maximum Results in Minimum Time",
     metaDescription: "Master HIIT workouts for fat loss and cardiovascular fitness. Complete guide with workout plans and scientific benefits."
   },
   {
@@ -927,8 +925,7 @@ Remember, the best nutrition plan is one you can follow consistently. Start with
     `,
     tags: ["nutrition timing", "pre-workout nutrition", "post-workout meals", "performance"],
     featured: false,
-    views: 9340,
-    metaTitle: "Nutrition Timing Guide | When to Eat for Best Results 2025",
+    metaTitle: "Nutrition Timing Guide | When to Eat for Best Results",
     metaDescription: "Learn optimal nutrition timing for workouts. Science-based guide to pre and post-workout nutrition for better results."
   },
   {
@@ -1453,8 +1450,7 @@ Remember, the deadlift is a skill that takes years to master. Focus on continuou
     `,
     tags: ["deadlift", "strength training", "powerlifting", "form technique"],
     featured: true,
-    views: 18750,
-    metaTitle: "Deadlift Form Guide 2025 | Master Perfect Technique",
+    metaTitle: "Deadlift Form Guide | Master Perfect Technique",
     metaDescription: "Perfect your deadlift form with our comprehensive guide. Learn proper technique, avoid injuries, and maximize strength gains."
   },
   {
@@ -2008,8 +2004,7 @@ Remember, you can't out-train or out-eat poor sleep. Make sleep optimisation a p
     `,
     tags: ["sleep", "recovery", "muscle growth", "performance optimization"],
     featured: true,
-    views: 8950,
-    metaTitle: "Sleep for Muscle Growth 2025 | Ultimate Recovery Guide",
+    metaTitle: "Sleep for Muscle Growth | Ultimate Recovery Guide",
     metaDescription: "Optimize your sleep for maximum muscle growth and recovery. Science-backed strategies to improve sleep quality and boost your gains."
   },
   {
@@ -2572,8 +2567,7 @@ Remember, the goal isn't just to lose weight—it's to build a healthier, strong
     `,
     tags: ["weight loss", "women's health", "hormones", "sustainable diet"],
     featured: true,
-    views: 11230,
-    metaTitle: "Weight Loss for Women 2025 | Science-Based Sustainable Approach",
+    metaTitle: "Weight Loss for Women | Science-Based Sustainable Approach",
     metaDescription: "Master female-specific weight loss with hormone-friendly strategies. Sustainable methods that work with your body for lasting results."
   },
   {
@@ -3487,8 +3481,7 @@ Remember, every expert was once a beginner. The most important workout is your n
     `,
     tags: ["beginner fitness", "workout plans", "exercise basics", "fitness motivation"],
     featured: true,
-    views: 14670,
-    metaTitle: "Complete Beginner's Fitness Guide 2025 | Start Your Journey Right",
+    metaTitle: "Beginner's Guide to Fitness: How to Start",
     metaDescription: "Everything beginners need to start their fitness journey successfully. Workout plans, nutrition basics, and motivation strategies that work."
   },
   {
@@ -4093,8 +4086,7 @@ Remember, the best workout is the one you'll actually do consistently. Home work
     `,
     tags: ["home workouts", "bodyweight exercises", "no equipment", "HIIT"],
     featured: true,
-    views: 9870,
-    metaTitle: "Effective Home Workouts 2025 | Get Fit Without a Gym",
+    metaTitle: "Effective Home Workouts | Get Fit Without a Gym",
     metaDescription: "Master effective home workouts with no equipment needed. Complete bodyweight routines and HIIT plans for all fitness levels."
   },
   {
@@ -4718,8 +4710,7 @@ Remember, the goal isn't to eliminate all discomfort from exercise—it's to tra
     `,
     tags: ["injury prevention", "prehab", "movement quality", "recovery"],
     featured: false,
-    views: 7420,
-    metaTitle: "Injury Prevention Guide 2025 | Keep Your Body Strong and Resilient",
+    metaTitle: "Injury Prevention Guide for Gym and Sport",
     metaDescription: "Prevent exercise injuries with evidence-based strategies. Movement assessments, prehab exercises, and recovery protocols for long-term fitness success."
   },
   {
@@ -5281,8 +5272,7 @@ Remember, your mental health journey is unique. Be patient with yourself, celebr
     `,
     tags: ["mental health", "exercise therapy", "stress relief", "depression"],
     featured: true,
-    views: 13240,
-    metaTitle: "Exercise for Mental Health 2025 | Science of Movement and Mood",
+    metaTitle: "Exercise for Mental Health | Science of Movement and Mood",
     metaDescription: "Discover how exercise can treat depression, anxiety, and stress. Evidence-based mental health exercise prescriptions and practical strategies."
   },
   {
@@ -5436,7 +5426,7 @@ Before buying any protein powder, most active adults need 1.6-2.2g protein per k
 
 Many Kiwis are already getting enough protein from whole foods and don't need supplements at all.
 
-**Ready to optimize your nutrition? Use our macro calculator to determine your exact protein needs and build a meal plan that works for your goals and budget.**
+**Ready to optimize your nutrition? Use our [macro calculator](/calculators/macro/) to determine your protein needs and build a meal plan that works for your goals and budget.**
 
 ## TLDR
 
@@ -5448,8 +5438,7 @@ Many Kiwis are already getting enough protein from whole foods and don't need su
     `,
     tags: ["protein powder", "supplements", "New Zealand", "comparison", "review", "lab testing"],
     featured: true,
-    views: 8520,
-    metaTitle: "NZ Protein Powder Test Results 2025 | 12 Brands Lab Tested",
+    metaTitle: "NZ Protein Powder Test Results | 12 Brands Lab Tested",
     metaDescription: "Independent lab testing of 12 popular NZ protein powders reveals shocking results. Which $80 premium brand failed quality tests? Full comparison guide."
   },
   {
@@ -5617,7 +5606,7 @@ This isn't about perfection - it's about showing up for yourself every single mo
 
 **Ready to start? Set your alarm 5 minutes earlier tomorrow. Your future self will thank you.**
 
-*Want to maximize your results? Calculate your exact calorie needs with our BMR calculator and see how this morning routine fits into your daily burn.*
+*Want to maximize your results? Calculate your exact calorie needs with our [BMR calculator](/calculators/bmr/) and see how this morning routine fits into your daily burn.*
 
 ## TLDR
 
@@ -5629,8 +5618,7 @@ This isn't about perfection - it's about showing up for yourself every single mo
     `,
     tags: ["metabolism", "morning routine", "weight loss", "HIIT", "calorie burn", "EPOC"],
     featured: true,
-    views: 12450,
-    metaTitle: "5-Minute Morning Metabolism Hack | Burn 300 Extra Calories Daily",
+    metaTitle: "5-Minute Morning HIIT Workout",
     metaDescription: "Scientifically-proven 5-minute morning routine boosts metabolism 15% all day. Used by NZ Olympic athletes. Burn 300+ extra calories daily."
   },
   {
@@ -5908,7 +5896,7 @@ I created identical meal prep shopping lists for one week:
 
 **The real winner?** Your wallet and health when you shop smart across all three stores.
 
-*Ready to optimize your nutrition budget? Use our macro calculator to determine exactly what foods you need, then apply these shopping strategies to save hundreds per year.*
+*Ready to optimize your nutrition budget? Use our [macro calculator](/calculators/macro/) to determine exactly what foods you need, then apply these shopping strategies to save hundreds per year.*
 
 ## TLDR
 
@@ -5920,8 +5908,7 @@ I created identical meal prep shopping lists for one week:
     `,
     tags: ["supermarket comparison", "grocery shopping", "meal prep", "budget fitness", "New Zealand"],
     featured: false,
-    views: 6780,
-    metaTitle: "New World vs Woolworths vs Pak'nSave: Best NZ Supermarket for Gym Food | 2025",
+    metaTitle: "Best NZ Supermarket for Gym Food: Prices Compared",
     metaDescription: "We compared 50 fitness foods across all three major NZ supermarkets. Find out which is cheapest for protein, best for quality, and ideal for meal prep."
   },
   {
@@ -6142,8 +6129,7 @@ One perfect push-up is worth more than 10 sloppy ones. Your body adapts to what 
     `,
     tags: ["push-ups", "exercise form", "strength training", "biomechanics", "injury prevention"],
     featured: true,
-    views: 9340,
-    metaTitle: "Perfect Push-Up Form Guide | Fix Common Mistakes | 2025 Study",
+    metaTitle: "Perfect Push-Up Form Guide | Fix Common Mistakes",
     metaDescription: "90% of people do push-ups wrong. Biomechanics study of 500 Kiwis reveals mistakes that reduce results 60%. Learn the perfect push-up technique."
   },
   {
@@ -6272,8 +6258,7 @@ Stop believing these lies that keep you buying useless supplements and following
     `,
     tags: ["weight loss", "fat loss myths", "evidence-based", "metabolism", "nutrition science", "debunking", "sustainable weight loss"],
     featured: true,
-    views: 1247,
-    metaTitle: "7 Fat Loss Lies Keeping You Overweight | Science-Backed Truth Revealed | 2024 Research",
+    metaTitle: "7 Fat Loss Lies Keeping You Overweight",
     metaDescription: "Stop believing these 7 dangerous fat loss lies that sabotage weight loss. 2024 research reveals the science-backed truth about what actually works for sustainable fat loss."
   }
 ];

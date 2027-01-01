@@ -29,16 +29,16 @@ const Footer = () => {
               workout and nutrition guides, and a NZ gym finder.
             </p>
             <div className="flex space-x-4">
-              <a href="https://facebook.com/6pack.co.nz" className="bg-gray-800 hover:bg-gray-700 p-3 rounded-full transition-colors group">
+              <a href="https://facebook.com/6pack.co.nz" aria-label="Facebook" className="bg-gray-800 hover:bg-gray-700 p-3 rounded-full transition-colors group">
                 <Facebook size={20} className="text-gray-400 group-hover:text-white" />
               </a>
-              <a href="https://instagram.com/6pack_nz" className="bg-gray-800 hover:bg-gray-700 p-3 rounded-full transition-colors group">
+              <a href="https://instagram.com/6pack_nz" aria-label="Instagram" className="bg-gray-800 hover:bg-gray-700 p-3 rounded-full transition-colors group">
                 <Instagram size={20} className="text-gray-400 group-hover:text-white" />
               </a>
-              <a href="https://twitter.com/6pack_nz" className="bg-gray-800 hover:bg-gray-700 p-3 rounded-full transition-colors group">
+              <a href="https://twitter.com/6pack_nz" aria-label="Twitter" className="bg-gray-800 hover:bg-gray-700 p-3 rounded-full transition-colors group">
                 <Twitter size={20} className="text-gray-400 group-hover:text-white" />
               </a>
-              <a href="mailto:info@6pack.co.nz" className="bg-gray-800 hover:bg-gray-700 p-3 rounded-full transition-colors group">
+              <a href="mailto:info@6pack.co.nz" aria-label="Email" className="bg-gray-800 hover:bg-gray-700 p-3 rounded-full transition-colors group">
                 <Mail size={20} className="text-gray-400 group-hover:text-white" />
               </a>
             </div>
@@ -48,6 +48,12 @@ const Footer = () => {
           <div>
             <h3 className="text-xl font-bold mb-6 text-white">Fitness Hub</h3>
             <ul className="space-y-3">
+              <li>
+                <Link href="/how-to-get-a-six-pack/" className="text-gray-300 hover:text-white transition-colors text-lg group inline-flex items-center">
+                  Six Pack Guide
+                  <span className="ml-1 opacity-0 group-hover:opacity-100 transition-opacity">→</span>
+                </Link>
+              </li>
               <li>
                 <Link href="/articles" className="text-gray-300 hover:text-white transition-colors text-lg group inline-flex items-center">
                   Articles
@@ -92,6 +98,30 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
+                <Link href="/calculators/body-fat/" className="text-gray-300 hover:text-white transition-colors text-lg group inline-flex items-center">
+                  Body Fat Calculator
+                  <span className="ml-1 opacity-0 group-hover:opacity-100 transition-opacity">→</span>
+                </Link>
+              </li>
+              <li>
+                <Link href="/calculators/bmr/tdee-calculator/" className="text-gray-300 hover:text-white transition-colors text-lg group inline-flex items-center">
+                  TDEE Calculator
+                  <span className="ml-1 opacity-0 group-hover:opacity-100 transition-opacity">→</span>
+                </Link>
+              </li>
+              <li>
+                <Link href="/calculators/one-rep-max/" className="text-gray-300 hover:text-white transition-colors text-lg group inline-flex items-center">
+                  1RM Calculator
+                  <span className="ml-1 opacity-0 group-hover:opacity-100 transition-opacity">→</span>
+                </Link>
+              </li>
+              <li>
+                <Link href="/calculators/ideal-weight/" className="text-gray-300 hover:text-white transition-colors text-lg group inline-flex items-center">
+                  Ideal Weight Calculator
+                  <span className="ml-1 opacity-0 group-hover:opacity-100 transition-opacity">→</span>
+                </Link>
+              </li>
+              <li>
                 <Link href="/contact" className="text-gray-300 hover:text-white transition-colors text-lg group inline-flex items-center">
                   Contact Us
                   <span className="ml-1 opacity-0 group-hover:opacity-100 transition-opacity">→</span>
@@ -112,7 +142,7 @@ const Footer = () => {
 
         <div className="border-t border-gray-700 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
           <p className="text-gray-400 text-lg font-medium">
-            © 2025 6Pack.co.nz. All rights reserved. Transform your fitness journey. 🚀
+            © <span suppressHydrationWarning>{new Date().getFullYear()}</span> 6Pack.co.nz. All rights reserved.
           </p>
           <div className="flex flex-wrap gap-4 md:gap-8 mt-4 md:mt-0">
             <Link href="/about" className="text-gray-400 hover:text-white text-lg transition-colors">

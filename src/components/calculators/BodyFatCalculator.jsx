@@ -1,17 +1,14 @@
 'use client';
 
-import { useState, useEffect, Suspense } from "react";
-import { useSearchParams } from "next/navigation";
+import { useState, useEffect } from "react";
 import { Info } from "lucide-react";
 import ShareResults from "../ui/ShareResults";
 import MedicalDisclaimer from "../MedicalDisclaimer";
 
-// Interactive body-fat (Navy method) calculator widget, extracted from
-// /calculators/body-fat/page.jsx for reuse by landing pages. Owns its own
-// Suspense boundary (uses useSearchParams). `prefill` optionally overrides
-// initial inputs ({ height, neck, waist, hip, gender, fitnessLevel, unit }).
-function BodyFatCalculatorInner({ prefill = {} }) {
-  const searchParams = useSearchParams();
+// Interactive widget. Reads shared results from the URL in an effect rather than
+// with useSearchParams, so the whole form is prerendered for search engines.
+// `prefill` optionally overrides initial inputs; landing pages use it.
+export default function BodyFatCalculator({ prefill = {} }) {
   const [height, setHeight] = useState(prefill.height ?? "");
   const [neck, setNeck] = useState(prefill.neck ?? "");
   const [waist, setWaist] = useState(prefill.waist ?? "");
@@ -42,6 +39,7 @@ function BodyFatCalculatorInner({ prefill = {} }) {
 
   // Load shared results from URL parameters on component mount
   useEffect(() => {
+    const searchParams = new URLSearchParams(window.location.search);
     const sharedHeight = searchParams.get('height');
     const sharedNeck = searchParams.get('neck');
     const sharedWaist = searchParams.get('waist');
@@ -68,7 +66,7 @@ function BodyFatCalculatorInner({ prefill = {} }) {
         generateRecommendations(parseFloat(sharedBodyFat), sharedGender, sharedFitnessLevel || 'intermediate');
       }
     }
-  }, [searchParams]);
+  }, []);
 
   const validateInputs = () => {
     const heightNum = parseFloat(height);
@@ -141,11 +139,10 @@ function BodyFatCalculatorInner({ prefill = {} }) {
       if (bodyFatPercentage < 25) return "Average";
       return "Above Average";
     } else {
-      if (bodyFatPercentage < 16) return "Athletic";
-      if (bodyFatPercentage < 21) return "Fitness";
-      if (bodyFatPercentage < 25) return "Average";
-      if (bodyFatPercentage < 32) return "Above Average";
-      return "Obese";
+      if (bodyFatPercentage < 21) return "Athletic";
+      if (bodyFatPercentage < 25) return "Fitness";
+      if (bodyFatPercentage < 32) return "Average";
+      return "Above Average";
     }
   };
 
@@ -221,14 +218,14 @@ function BodyFatCalculatorInner({ prefill = {} }) {
       }
     } else {
       if (bodyFatPercentage < 16) {
-        recs.push("Athletic body fat range for women");
+        recs.push("Very lean, even for athletic women");
         recs.push("Monitor menstrual health at very low body fat");
         recs.push("Ensure adequate nutrition for hormonal balance");
         if (fitnessLevelType === "beginner") {
           recs.push("Work with healthcare provider to ensure safety");
         }
       } else if (bodyFatPercentage < 21) {
-        recs.push("Excellent fitness level body fat percentage");
+        recs.push("Athletic body fat range for women");
         if (fitnessLevelType === "beginner") {
           recs.push("Learn proper form with bodyweight exercises");
           recs.push("Focus on consistency over intensity");
@@ -240,7 +237,7 @@ function BodyFatCalculatorInner({ prefill = {} }) {
           recs.push("Use advanced recovery and nutrition protocols");
         }
       } else if (bodyFatPercentage < 25) {
-        recs.push("Good average body fat range for women");
+        recs.push("Good fitness-level body fat range for women");
         if (fitnessLevelType === "beginner") {
           recs.push("Start with 2-3 full-body workouts per week");
           recs.push("Add walking or light cardio on off days");
@@ -252,7 +249,7 @@ function BodyFatCalculatorInner({ prefill = {} }) {
           recs.push("Consider strength-focused periodization");
         }
       } else if (bodyFatPercentage < 32) {
-        recs.push("Above average - consider lifestyle modifications");
+        recs.push("Average body fat range for women");
         if (fitnessLevelType === "beginner") {
           recs.push("Start with 20-30 minute walks daily");
           recs.push("Focus on whole foods and portion awareness");
@@ -594,13 +591,5 @@ function BodyFatCalculatorInner({ prefill = {} }) {
         </div>
       </div>
     </div>
-  );
-}
-
-export default function BodyFatCalculator({ prefill }) {
-  return (
-    <Suspense fallback={<div className="max-w-4xl mx-auto px-4 py-12">Loading calculator…</div>}>
-      <BodyFatCalculatorInner prefill={prefill} />
-    </Suspense>
   );
 }

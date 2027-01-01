@@ -31,7 +31,8 @@ All content lives in JS modules; there is no CMS or database. Everything except 
 - The TLDR box needs a heading of exactly `## TLDR`, followed by one paragraph of `• **Point**: text` lines. Do not use `-` list syntax or blank lines between points.
 
 Other field behaviour:
-- `title` and `excerpt` supply the page metadata. `metaTitle` and `metaDescription` exist on articles but are not read.
+- `metaTitle` and `metaDescription` supply the search title and description, falling back to `title` and `excerpt`. Leave years and the `| 6Pack NZ` suffix out of `metaTitle`.
+- The leading `# Title` line is stripped on render, because the page outputs its own `<h1>`.
 - `image` needs `w=<n>&h=<n>` in its Unsplash URL; the page rewrites it to 1200x630 for social images.
 - `category` must match a `fitnessCategories` name exactly, for the category filter and the homepage article counts.
 - `author` is looked up by exact name in `src/components/AuthorBio.jsx`; unknown names get a generic team bio.
@@ -39,14 +40,16 @@ Other field behaviour:
 
 ### Calculators
 
-BMR, macro, body-fat and one-rep-max share one pattern:
-- The interactive widget is in `src/components/calculators/<Name>Calculator.jsx`. It accepts `prefill`, restores shared results from URL parameters, and has its own `Suspense` boundary for `useSearchParams()`.
-- `src/app/calculators/<name>/page.jsx` is the main page. It is a client component, so its metadata is in the sibling `layout.jsx`.
-- `src/app/calculators/<name>/[variant]/page.jsx` renders SEO landing pages from `src/data/calculatorLandingPages.js` through `CalculatorLandingTemplate`.
+All six calculators share one pattern:
+- The interactive widget is `src/components/calculators/<Name>Calculator.jsx`, a client component. It reads shared results from `window.location.search` in an effect. Do not switch it to `useSearchParams()`: that drops the widget from the prerendered HTML.
+- `src/app/calculators/<name>/page.jsx` passes the widget to `CalculatorPage`, which adds the hero, schema and the content from `src/data/calculatorGuides.js`. Metadata is in the sibling `layout.jsx`.
+- BMR, macro, body-fat and one-rep-max also have `[variant]/page.jsx`, which renders SEO landing pages from `src/data/calculatorLandingPages.js` through `CalculatorLandingTemplate`.
 
-To add a landing page for one of these four, add an entry to `calculatorLandingPages.js`. The route, metadata, FAQ schema, sitemap entry and link from the parent page follow from it. Each page needs genuinely distinct content, not keyword swaps. The rationale is in `docs/plans/2026-06-28-calculator-landing-pages-design.md`.
+To add a landing page for one of those four, add an entry to `calculatorLandingPages.js`. The route, metadata, FAQ schema, sitemap entry and link from the parent page follow from it. Each page needs genuinely distinct content, not keyword swaps. The rationale is in `docs/plans/2026-06-28-calculator-landing-pages-design.md`.
 
-BMI and ideal-weight are still self-contained in their `page.jsx` and have no variants. All calculator pages use `CalculatorHero`.
+### Six pack guide
+
+`src/app/how-to-get-a-six-pack/page.jsx` is the main page for the site's core search topic. Link to it from related content, and do not create competing pages for the same query.
 
 ### Workouts
 
@@ -68,11 +71,13 @@ Google Tag Manager is loaded only after the visitor accepts cookies, in `src/com
 - New static routes must be added by hand to `src/app/sitemap.js`.
 - Do not put `sitemap.xml` or `robots.txt` in `public/`; they conflict with `src/app/sitemap.js` and `src/app/robots.js`.
 - Social images are 1200x630.
+- FAQ schema must match questions that are visible on the page.
+- `src/data/products.js` holds all article text, so import it only from server components. Client components should receive trimmed props, as in `src/app/articles/page.jsx`.
 - Do not add unverifiable marketing claims; they were deliberately removed.
 
 ## Legacy code
 
-- There is no shop. `useCart` and the cart icon in `Header.jsx`, and the `supplements`, `products` and `breweries` exports in `products.js`, are leftovers.
+- There is no shop. The `supplements`, `products` and `breweries` exports in `products.js`, are leftovers.
 - `react-hook-form` and `zod` are installed but unused; calculators use `useState` with manual validation.
 - Images use plain `<img>` or `ImageWithFallback`. `next/image` is configured for `images.unsplash.com` but not used yet.
 

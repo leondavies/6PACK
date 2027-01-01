@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 
 const ImageWithFallback = ({ 
   src, 
@@ -14,6 +14,13 @@ const ImageWithFallback = ({
 }) => {
   const [imageError, setImageError] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
+
+  const imgRef = useRef(null);
+
+  // An image that finished loading before hydration never fires onLoad
+  useEffect(() => {
+    if (imgRef.current?.complete) setIsLoading(false);
+  }, []);
 
   const handleError = () => {
     setImageError(true);
@@ -56,6 +63,7 @@ const ImageWithFallback = ({
         <div className="absolute inset-0 bg-gray-200 animate-pulse rounded" />
       )}
       <img
+        ref={imgRef}
         src={optimizedSrc}
         srcSet={srcSet}
         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"

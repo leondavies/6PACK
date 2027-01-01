@@ -1,6 +1,6 @@
 export const metadata = {
-  title: "Free BMI Calculator | Body Mass Index Calculator New Zealand",
-  description: "Calculate your BMI (Body Mass Index) with our free, accurate calculator. Understand your weight status and health risks with personalized recommendations for New Zealanders.",
+  title: "BMI Calculator NZ: Free Body Mass Index Check",
+  description: "Free BMI calculator for New Zealand adults, in metric or imperial. See your category, what it means, and when BMI gets it wrong.",
   keywords: "BMI calculator, body mass index calculator, weight status, health calculator, BMI chart, ideal weight New Zealand",
   openGraph: {
     title: "Free BMI Calculator | Body Mass Index Calculator New Zealand",
@@ -13,7 +13,7 @@ export const metadata = {
         alt: "BMI Calculator",
       },
     ],
-    url: "https://www.6pack.co.nz/calculators/bmi",
+    url: "https://www.6pack.co.nz/calculators/bmi/",
     type: "website",
   },
   twitter: {

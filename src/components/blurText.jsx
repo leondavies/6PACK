@@ -1,30 +1,16 @@
-"use client";
-
-import { motion } from "framer-motion";
-
 import { cn } from "../../lib/utils";
 
-const BlurIn = ({ word, className, variant, duration = 1 }) => {
-  const defaultVariants = {
-    hidden: { filter: "blur(10px)", opacity: 0 },
-    visible: { filter: "blur(0px)", opacity: 1 },
-  };
-  const combinedVariants = variant || defaultVariants;
-
-  return (
-    <motion.h1
-      initial="hidden"
-      animate="visible"
-      transition={{ duration }}
-      variants={combinedVariants}
-      className={cn(
-        "font-display text-center text-4xl font-bold tracking-[-0.02em] drop-shadow-sm md:text-7xl md:leading-[5rem]",
-        className
-      )}
-    >
-      {word}
-    </motion.h1>
-  );
-};
+// Page heading with a CSS-only blur-in. The text is visible from the first
+// paint, so it does not delay Largest Contentful Paint or depend on JavaScript.
+const BlurIn = ({ word, className }) => (
+  <h1
+    className={cn(
+      "animate-blur-in text-center text-4xl font-bold tracking-[-0.02em] drop-shadow-sm md:text-7xl md:leading-[5rem]",
+      className
+    )}
+  >
+    {word}
+  </h1>
+);
 
 export default BlurIn;

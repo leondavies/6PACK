@@ -21,7 +21,7 @@ export default function AboutPage() {
         <div className="bg-white rounded-lg shadow-sm p-8 md:p-12">
           <h1 className="text-5xl font-bold text-gray-900 mb-6">About 6Pack NZ</h1>
           <p className="text-xl text-gray-600 mb-12">
-            New Zealand's Premier Fitness & Training Platform
+            Free fitness tools and guides for New Zealanders
           </p>
 
           <div className="prose prose-lg max-w-none text-gray-700">
@@ -57,8 +57,8 @@ export default function AboutPage() {
               </div>
               
               <div className="bg-gray-50 p-6 rounded-lg">
-                <h3 className="text-xl font-semibold mb-3">Expert Content</h3>
-                <p>29+ comprehensive articles covering muscle building, weight loss, nutrition, and training strategies written by fitness professionals.</p>
+                <h3 className="text-xl font-semibold mb-3">Articles</h3>
+                <p>Articles covering muscle building, weight loss, nutrition, and training strategies.</p>
               </div>
               
               <div className="bg-gray-50 p-6 rounded-lg">
@@ -107,7 +107,7 @@ export default function AboutPage() {
 
             <div className="bg-primary-50 border-l-4 border-primary-600 p-6 mt-8">
               <p className="text-lg font-semibold text-gray-900">
-                Join thousands of Kiwis already transforming their fitness journey with 6Pack NZ.
+                New here? Start with our guide to getting a six pack, or find your body fat percentage.
               </p>
             </div>
           </div>

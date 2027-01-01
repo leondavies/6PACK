@@ -1,6 +1,6 @@
 export const metadata = {
-  title: "Find Gyms Near You | New Zealand Gym Finder with Maps & Reviews",
-  description: "Find the best gyms and fitness centers across New Zealand. Search by location, view maps, compare amenities, read reviews, and discover your perfect gym. Powered by Google Places with real-time gym data for Auckland, Wellington, Christchurch, and all NZ cities.",
+  title: "Gym Finder NZ: Find Gyms Near You",
+  description: "Find gyms near you in Auckland, Wellington, Christchurch and across New Zealand. Search by address or location and compare ratings and distance.",
   keywords: [
     'gym finder New Zealand',
     'find gyms near me NZ',
@@ -34,7 +34,7 @@ export const metadata = {
         alt: "6Pack NZ Gym Finder - Find the Best Gyms and Fitness Centers in New Zealand",
       },
     ],
-    url: "https://www.6pack.co.nz/gym-finder",
+    url: "https://www.6pack.co.nz/gym-finder/",
     type: "website",
     siteName: "6Pack NZ",
     locale: "en_NZ",

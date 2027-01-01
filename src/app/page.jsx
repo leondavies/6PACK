@@ -4,15 +4,15 @@ import BlurIn from "../components/blurText";
 import ImageWithFallback from "../components/ui/ImageWithFallback";
 import { articles, fitnessCategories } from "../data/products";
 import SEO from "../components/SEO";
-import { generateFAQSchema, generateHowToSchema } from "../utils/seo-enhanced";
+import { generateFAQSchema } from "../utils/seo-enhanced";
 
 // Enhanced metadata for Next.js App Router + our SEO system
 export const metadata = {
-  title: "Free Fitness Calculators & Expert Workout Plans | 6Pack NZ",
-  description: "Free BMI, BMR, macro, body fat & 1RM calculators for New Zealanders, plus science-backed workout and nutrition guides and a NZ gym finder. Start today.",
+  title: "6Pack NZ | Get a Six Pack: Free Calculators & Workouts",
+  description: "How to get a six pack, the NZ way. Free body fat, macro, TDEE and BMI calculators, ab workouts, nutrition guides and a gym finder. No sign-up.",
   openGraph: {
-    title: "Free Fitness Calculators & Expert Workout Plans | 6Pack NZ",
-    description: "Free BMI, BMR & macro calculators, science-backed workout and nutrition guides, and a New Zealand gym finder. Practical fitness for Kiwis.",
+    title: "6Pack NZ | Get a Six Pack: Free Calculators & Workouts",
+    description: "How to get a six pack, the NZ way. Free body fat, macro, TDEE and BMI calculators, ab workouts, nutrition guides and a gym finder. No sign-up.",
     images: [{
       url: "https://www.6pack.co.nz/og-image.jpg",
       width: 1200,
@@ -41,71 +41,43 @@ export const metadata = {
   },
 }
 
+// Shown on the page and reused for the FAQPage schema
+const homeFaqs = [
+  {
+    question: "How do I get a six pack?",
+    answer: "Lower your body fat with a moderate calorie deficit, eat enough protein, and lift weights two to four times a week. Abs usually show at around 10–12% body fat for men and 16–19% for women."
+  },
+  {
+    question: "Are the calculators free?",
+    answer: "Yes. Every calculator on 6Pack NZ is free, and you do not need an account."
+  },
+  {
+    question: "How accurate are the calculators?",
+    answer: "They use established formulas such as Mifflin-St Jeor and the U.S. Navy body fat method. All of them give estimates, so use the result as a starting point and adjust to what you see over a few weeks."
+  },
+  {
+    question: "Which calculator should I start with?",
+    answer: "For fat loss, use the body fat calculator to find your starting point, then the macro calculator to set your daily calories and protein. For strength, start with the 1RM calculator."
+  },
+  {
+    question: "Do I need a gym?",
+    answer: "No. Our chest, leg and core guides all include home workouts. If you want a gym, the gym finder can show you what is nearby."
+  }
+];
+
 function HomePage() {
   const categoryCounts = Object.fromEntries(
     fitnessCategories.map(({ name }) => [name, articles.filter(article => article.category === name).length])
   );
   const featuredArticles = articles.filter(article => article.featured).slice(0, 3);
 
-  // Enhanced FAQ structured data for home page
-  const homePageFAQs = generateFAQSchema([
-    {
-      question: "What fitness calculators are available on 6Pack NZ?",
-      answer: "We offer comprehensive free fitness calculators including BMI Calculator, BMR/TDEE Calculator, Macro Calculator, Body Fat Calculator, One Rep Max Calculator, and Ideal Weight Calculator. All are scientifically validated and calibrated for New Zealand populations."
-    },
-    {
-      question: "Are the fitness calculators really free to use?",
-      answer: "Yes, absolutely! All our fitness calculators are completely free to use with no registration required. We believe everyone deserves access to quality health and fitness tools."
-    },
-    {
-      question: "How accurate are the fitness calculators?",
-      answer: "Our calculators use scientifically proven formulas and are regularly updated based on the latest research. While they provide excellent estimates, always consult with healthcare professionals for personalized advice."
-    },
-    {
-      question: "Can I use these calculators if I'm a beginner to fitness?",
-      answer: "Absolutely! Our calculators are designed for all fitness levels, from complete beginners to advanced athletes. Each calculator includes helpful explanations and guidance for interpreting your results."
-    },
-    {
-      question: "Are the workout plans suitable for New Zealand gyms?",
-      answer: "Yes, our workout plans are specifically designed considering equipment commonly available in New Zealand gyms and home setups. We also provide modifications for different equipment availability."
-    }
-  ]);
-
-  // How-to structured data for using fitness calculators
-  const calculatorGuide = generateHowToSchema({
-    name: "How to Use 6Pack NZ Fitness Calculators",
-    description: "Step-by-step guide to using our free fitness calculators for optimal health and fitness results",
-    image: "https://www.6pack.co.nz/og-image.jpg",
-    totalTime: "PT5M",
-    difficulty: "Beginner",
-    steps: [
-      {
-        name: "Choose Your Calculator",
-        text: "Select the appropriate calculator based on your fitness goal - BMI for weight status, BMR for calorie needs, or Macro for nutrition planning."
-      },
-      {
-        name: "Enter Your Information",
-        text: "Input accurate measurements including height, weight, age, and activity level for the most precise results."
-      },
-      {
-        name: "Review Your Results",
-        text: "Understand what your numbers mean using our detailed explanations and recommendations."
-      },
-      {
-        name: "Take Action",
-        text: "Use your results to create a personalized fitness and nutrition plan or consult with health professionals."
-      }
-    ]
-  });
-  
   return (
     <>
       {/* Structured Data for SEO */}
       <SEO
         structuredData={{
           additional: [
-            homePageFAQs,
-            calculatorGuide,
+            generateFAQSchema(homeFaqs),
             {
               "@context": "https://schema.org",
               "@type": "WebApplication",
@@ -136,42 +108,42 @@ function HomePage() {
                   "@type": "SoftwareApplication",
                   "position": 1,
                   "name": "BMI Calculator",
-                  "url": "https://www.6pack.co.nz/calculators/bmi",
+                  "url": "https://www.6pack.co.nz/calculators/bmi/",
                   "applicationCategory": "HealthApplication"
                 },
                 {
                   "@type": "SoftwareApplication", 
                   "position": 2,
                   "name": "BMR Calculator",
-                  "url": "https://www.6pack.co.nz/calculators/bmr",
+                  "url": "https://www.6pack.co.nz/calculators/bmr/",
                   "applicationCategory": "HealthApplication"
                 },
                 {
                   "@type": "SoftwareApplication",
                   "position": 3,
                   "name": "Macro Calculator",
-                  "url": "https://www.6pack.co.nz/calculators/macro", 
+                  "url": "https://www.6pack.co.nz/calculators/macro/", 
                   "applicationCategory": "HealthApplication"
                 },
                 {
                   "@type": "SoftwareApplication",
                   "position": 4,
                   "name": "Body Fat Calculator",
-                  "url": "https://www.6pack.co.nz/calculators/body-fat",
+                  "url": "https://www.6pack.co.nz/calculators/body-fat/",
                   "applicationCategory": "HealthApplication"
                 },
                 {
                   "@type": "SoftwareApplication",
                   "position": 5,
                   "name": "One Rep Max Calculator", 
-                  "url": "https://www.6pack.co.nz/calculators/one-rep-max",
+                  "url": "https://www.6pack.co.nz/calculators/one-rep-max/",
                   "applicationCategory": "HealthApplication"
                 },
                 {
                   "@type": "SoftwareApplication",
                   "position": 6,
                   "name": "Ideal Weight Calculator",
-                  "url": "https://www.6pack.co.nz/calculators/ideal-weight",
+                  "url": "https://www.6pack.co.nz/calculators/ideal-weight/",
                   "applicationCategory": "HealthApplication"
                 }
               ]
@@ -186,52 +158,51 @@ function HomePage() {
         <div className="absolute inset-0">
           <img
             src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1200&h=600&fit=crop&fm=webp&q=85"
-            alt="6Pack NZ - New Zealand's Premier Fitness Platform with Free BMI, BMR & Macro Calculators, Expert Workout Plans and Science-Backed Nutrition Guides"
+            alt=""
             className="w-full h-full object-cover opacity-30"
-            priority
+            fetchPriority="high"
           />
         </div>
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
           <div className="text-center">
             <BlurIn
               className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6"
-              word="Transform Your Body with Science-Backed Fitness"
+              word="Get Your Six Pack"
             />
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto leading-relaxed">
-              Discover expert fitness guides, proven workout strategies, and nutrition advice 
-              from New Zealand&apos;s top trainers. Build your dream physique with evidence-based 
-              training methods.
+              Free calculators, ab workouts and practical nutrition guides for New Zealanders.
+              Find your body fat, set your calories and follow a plan that works.
             </p>
             
             <div className="flex flex-wrap justify-center gap-4 text-sm mb-8">
               <div className="flex items-center bg-white/20 rounded-full px-4 py-2">
                 <BookOpen className="mr-2" size={16} />
-                Expert-written content
+                Free, no sign-up
               </div>
               <div className="flex items-center bg-white/20 rounded-full px-4 py-2">
                 <Target className="mr-2" size={16} />
-                Science-backed research
+                Established formulas
               </div>
               <div className="flex items-center bg-white/20 rounded-full px-4 py-2">
                 <TrendingUp className="mr-2" size={16} />
-                Proven results
+                Made for New Zealand
               </div>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
-                href="/articles"
+                href="/how-to-get-a-six-pack/"
                 className="bg-white text-gray-900 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors inline-flex items-center justify-center"
               >
-                Explore Articles
+                Read the Six Pack Guide
                 <ArrowRight className="ml-2" size={20} />
               </Link>
               <Link
-                href="/workouts"
+                href="/calculators/body-fat/"
                 className="border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-gray-900 transition-colors inline-flex items-center justify-center"
               >
-                Browse Workouts
-                <Users className="ml-2" size={20} />
+                Check Your Body Fat
+                <Target className="ml-2" size={20} />
               </Link>
             </div>
           </div>
@@ -246,7 +217,7 @@ function HomePage() {
               Featured Fitness Articles
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Expert-backed guides and strategies to accelerate your fitness journey
+              Guides to losing fat, building muscle and eating well
             </p>
           </div>
           
@@ -279,8 +250,6 @@ function HomePage() {
                   </p>
                   <div className="mt-4 flex items-center text-sm text-gray-500">
                     <span>{article.author}</span>
-                    <span className="mx-2">•</span>
-                    <span>{article.views.toLocaleString()} views</span>
                   </div>
                 </div>
               </Link>
@@ -304,29 +273,28 @@ function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-4xl font-bold text-gray-900 mb-8">
-              New Zealand's Premier Fitness Resource Hub
+              Your plan for visible abs, in three steps
             </h2>
-            <div className="text-lg text-gray-700 leading-relaxed space-y-6">
-              <p>
-                Welcome to 6Pack NZ, where science meets fitness in New Zealand's most comprehensive health and wellness platform. 
-                Whether you're a beginner starting your fitness journey in Auckland, Wellington, or anywhere across the country, 
-                or an experienced athlete looking to optimize your performance, we provide the tools, knowledge, and guidance you need to succeed.
-              </p>
-              <p>
-                Our platform features free, scientifically-validated fitness calculators including BMI, BMR, macro, and body fat percentage tools 
-                specifically calibrated for New Zealand populations. These aren't just numbers – they're your personalized roadmap to better health, 
-                helping thousands of Kiwis understand their bodies and make informed decisions about their fitness goals.
-              </p>
-              <p>
-                Beyond calculators, we offer expert-written articles covering everything from muscle building and weight loss to sports nutrition 
-                and injury prevention. Our content is created by certified fitness professionals, registered dietitians, and exercise physiologists 
-                who understand the unique needs of New Zealanders, from managing fitness during our varied climate to finding healthy local food options.
-              </p>
-              <p>
-                Join thousands of New Zealanders who trust 6Pack NZ for evidence-based fitness guidance. Start with our free calculators, 
-                explore our comprehensive workout plans, and discover nutrition strategies that fit your lifestyle. Your transformation begins here.
-              </p>
-            </div>
+            <ol className="text-lg text-gray-700 leading-relaxed space-y-6 text-left">
+              <li>
+                <strong>1. Find your starting point.</strong> Use a tape measure and the{" "}
+                <Link href="/calculators/body-fat/" className="text-primary-700 underline">body fat calculator</Link>.
+                Abs usually show at around 10–12% body fat for men and 16–19% for women.
+              </li>
+              <li>
+                <strong>2. Set your food.</strong> The{" "}
+                <Link href="/calculators/macro/weight-loss/" className="text-primary-700 underline">fat-loss macro calculator</Link>{" "}
+                gives you daily calories and protein. You can hit both with food from any Kiwi supermarket.
+              </li>
+              <li>
+                <strong>3. Train your whole body, and your abs.</strong> Lift two to four times a week and add a routine from the{" "}
+                <Link href="/workouts/core/" className="text-primary-700 underline">core and abs workout guide</Link>.
+              </li>
+            </ol>
+            <p className="mt-8 text-lg text-gray-700">
+              Want the detail? Read <Link href="/how-to-get-a-six-pack/" className="text-primary-700 underline">how to get a six pack</Link>,
+              including how long it takes from where you are now.
+            </p>
           </div>
         </div>
       </section>
@@ -337,7 +305,8 @@ function HomePage() {
         <div className="absolute inset-0">
           <img
             src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&h=600&fit=crop&fm=webp&q=85"
-            alt="6Pack NZ Fitness Calculators - Free BMI, BMR, Macro, Body Fat & 1RM Calculators for New Zealand Fitness Enthusiasts"
+            alt=""
+            loading="lazy"
             className="w-full h-full object-cover opacity-20"
           />
         </div>
@@ -519,22 +488,9 @@ function HomePage() {
                 <img
                   src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600&h=400&fit=crop&fm=webp&q=85"
                   alt="Modern gym interior with equipment"
+                  loading="lazy"
                   className="w-full h-64 object-cover rounded-xl shadow-lg"
                 />
-                <div className="mt-6 grid grid-cols-3 gap-4 text-center">
-                  <div>
-                    <div className="text-2xl font-bold text-primary-600">50+</div>
-                    <div className="text-sm text-gray-600">Gyms Listed</div>
-                  </div>
-                  <div>
-                    <div className="text-2xl font-bold text-primary-600">7</div>
-                    <div className="text-sm text-gray-600">Major Cities</div>
-                  </div>
-                  <div>
-                    <div className="text-2xl font-bold text-primary-600">24/7</div>
-                    <div className="text-sm text-gray-600">Many Open</div>
-                  </div>
-                </div>
               </div>
             </div>
           </div>
@@ -589,50 +545,17 @@ function HomePage() {
         </div>
       </section>
 
-      {/* Features Section */}
+      {/* FAQ Section */}
       <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">
-              Why Choose 6Pack?
-            </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              New Zealand&apos;s most trusted fitness resource with expert-backed content
-            </p>
-          </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div className="text-center p-6 rounded-lg hover:shadow-lg transition-shadow">
-              <div className="bg-primary-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                <BookOpen className="text-primary-600" size={32} />
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-4xl font-bold text-gray-900 mb-10 text-center">Common Questions</h2>
+          <div className="space-y-6">
+            {homeFaqs.map((faq) => (
+              <div key={faq.question} className="rounded-lg border border-gray-200 p-6">
+                <h3 className="font-semibold text-gray-900 mb-2">{faq.question}</h3>
+                <p className="text-gray-700">{faq.answer}</p>
               </div>
-              <h3 className="text-xl font-semibold mb-2">Expert Content</h3>
-              <p className="text-gray-600">Science-backed articles from certified trainers and nutritionists.</p>
-            </div>
-            
-            <div className="text-center p-6 rounded-lg hover:shadow-lg transition-shadow">
-              <div className="bg-primary-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Target className="text-primary-600" size={32} />
-              </div>
-              <h3 className="text-xl font-semibold mb-2">Goal-Focused</h3>
-              <p className="text-gray-600">Tailored strategies for muscle building, fat loss, and performance.</p>
-            </div>
-            
-            <div className="text-center p-6 rounded-lg hover:shadow-lg transition-shadow">
-              <div className="bg-primary-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                <TrendingUp className="text-primary-600" size={32} />
-              </div>
-              <h3 className="text-xl font-semibold mb-2">Proven Results</h3>
-              <p className="text-gray-600">Methods tested by thousands of successful transformations.</p>
-            </div>
-            
-            <div className="text-center p-6 rounded-lg hover:shadow-lg transition-shadow">
-              <div className="bg-primary-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Users className="text-primary-600" size={32} />
-              </div>
-              <h3 className="text-xl font-semibold mb-2">Community</h3>
-              <p className="text-gray-600">Join thousands of fitness enthusiasts on their journey.</p>
-            </div>
+            ))}
           </div>
         </div>
       </section>
@@ -641,10 +564,10 @@ function HomePage() {
       <section className="py-20 bg-gray-900 text-white">
         <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
           <h2 className="text-4xl font-bold mb-4">
-            Ready to Transform Your Fitness Journey?
+            Ready to start?
           </h2>
           <p className="text-xl text-gray-300 mb-8">
-            Join thousands of fitness enthusiasts achieving their goals with our expert guidance.
+            Pick a guide or a workout and do the first session this week.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
