@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-6Pack NZ (`https://www.6pack.co.nz`) is a New Zealand fitness content site: articles, calculators, workout guides and a gym finder. It is a Next.js 14 App Router app in plain JavaScript (ES modules, no TypeScript), styled with Tailwind and deployed on Vercel. `README.md` is a leftover Vite template; ignore it.
+6Pack NZ (`https://www.6pack.co.nz`) is a New Zealand fitness content site: articles, calculators, workout guides and a gym finder. It is a Next.js 16 App Router app in plain JavaScript (ES modules, no TypeScript), styled with Tailwind and deployed on Vercel. `README.md` is a leftover Vite template; ignore it.
 
 ## Commands
 
@@ -12,9 +12,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 There is no test suite. Verify with a build plus a manual check in the browser.
 
-Two scripts in `package.json` do not work:
-- `npm run lint` - no ESLint config is committed, so it stops at an interactive setup prompt. `npm run build` does not lint either.
-- `npm run export` - `next export` was removed in Next 14. Do not add `output: 'export'`; the gym finder needs its API routes.
+There is no linter. Do not add `output: 'export'` to the config; the gym finder needs its API routes.
+
+Node is pinned to 22 in `package.json` `engines`, which Vercel uses. In pages and `generateMetadata`, `params` is a promise: `const params = await props.params`.
 
 `GOOGLE_PLACES_API_KEY` is read only by the API routes, via `process.env`. Never expose it through `next.config.js` `env` or a `NEXT_PUBLIC_` name. The `VITE_` variable in `.env.example` is unused.
 

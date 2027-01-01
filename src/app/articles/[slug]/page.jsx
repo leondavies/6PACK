@@ -15,7 +15,8 @@ export async function generateStaticParams() {
   }));
 }
 
-export async function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const article = articles.find(a => a.slug === params.slug);
   
   if (!article) {
@@ -57,7 +58,8 @@ export async function generateMetadata({ params }) {
   };
 }
 
-export default function ArticlePage({ params }) {
+export default async function ArticlePage(props) {
+  const params = await props.params;
   const { slug } = params;
   const article = articles.find(a => a.slug === slug);
   

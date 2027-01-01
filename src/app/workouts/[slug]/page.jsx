@@ -942,7 +942,8 @@ export async function generateStaticParams() {
   ];
 }
 
-export async function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const workout = workoutData[params.slug];
   
   if (!workout) {
@@ -983,7 +984,8 @@ export async function generateMetadata({ params }) {
   };
 }
 
-export default function WorkoutPage({ params }) {
+export default async function WorkoutPage(props) {
+  const params = await props.params;
   const workout = workoutData[params.slug];
   
   if (!workout) {
