@@ -12,7 +12,7 @@ export const metadata = {
     'strength training guides',
     'bodybuilding articles',
     'health and fitness blog NZ',
-    'expert fitness advice',
+    'fitness advice',
     'New Zealand fitness content',
     'workout plans articles',
     'fitness motivation',
@@ -21,7 +21,7 @@ export const metadata = {
     'Kiwi fitness blog',
     'NZ health articles',
     'fitness research New Zealand',
-    'expert workout advice'
+    'workout advice'
   ],
   openGraph: {
     title: "Fitness Articles | 6Pack NZ",
@@ -31,7 +31,7 @@ export const metadata = {
         url: "https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?w=1200&h=630&fit=crop&fm=webp&q=85",
         width: 1200,
         height: 630,
-        alt: "6Pack NZ Fitness Articles - Expert Training Guides and Workout Content for New Zealand",
+        alt: "6Pack NZ Fitness Articles - Training Guides and Workout Content for New Zealand",
       },
     ],
     url: "https://www.6pack.co.nz/articles/",

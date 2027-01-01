@@ -190,7 +190,7 @@ export default function CalculatorsPage() {
               Why Use Our Calculators?
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Our calculators use scientifically proven formulas to give you accurate, personalised results
+              Our calculators use established formulas to give you personalised estimates
             </p>
           </div>
           
@@ -211,7 +211,7 @@ export default function CalculatorsPage() {
               </div>
               <h3 className="text-xl font-semibold mb-2">Science-Based</h3>
               <p className="text-gray-600">
-                Based on peer-reviewed research and validated formulas used by fitness professionals.
+                Based on published formulas that are widely used in fitness.
               </p>
             </div>
             

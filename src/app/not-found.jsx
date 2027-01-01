@@ -3,7 +3,7 @@ import { ArrowLeft, Home, Search, Calculator, Dumbbell } from 'lucide-react';
 
 export const metadata = {
   title: '404 - Page Not Found',
-  description: 'The page you are looking for could not be found. Explore our fitness calculators, workout plans, and expert guidance instead.',
+  description: 'The page you are looking for could not be found. Explore our fitness calculators, workout plans, and guides instead.',
   robots: {
     index: false,
     follow: false,
@@ -28,7 +28,7 @@ export default function NotFound() {
       href: '/workouts',
       icon: Dumbbell,
       title: 'Workout Plans',
-      description: 'Expert training programs'
+      description: 'Training programs'
     },
     {
       href: '/articles',

@@ -43,6 +43,7 @@ export async function generateMetadata({ params }) {
       type: 'article',
       authors: [article.author],
       publishedTime: article.publishDate,
+      modifiedTime: article.updatedDate || article.publishDate,
     },
     twitter: {
       card: 'summary_large_image',
@@ -127,8 +128,9 @@ export default function ArticlePage({ params }) {
               height: 630,
             },
             author: {
-              "@type": "Person",
+              "@type": "Organization",
               name: article.author,
+              url: "https://www.6pack.co.nz/about/",
             },
             publisher: {
               "@type": "Organization",
@@ -139,7 +141,7 @@ export default function ArticlePage({ params }) {
               },
             },
             datePublished: article.publishDate,
-            dateModified: article.publishDate,
+            dateModified: article.updatedDate || article.publishDate,
             mainEntityOfPage: {
               "@type": "WebPage",
               "@id": `https://www.6pack.co.nz/articles/${article.slug}/`,
@@ -221,7 +223,8 @@ export default function ArticlePage({ params }) {
                 </div>
                 <div className="flex items-center">
                   <Calendar className="mr-2" size={16} />
-                  {new Date(article.publishDate).toLocaleDateString('en-NZ', { day: 'numeric', month: 'long', year: 'numeric' })}
+                  {article.updatedDate && 'Updated '}
+                  {new Date(article.updatedDate || article.publishDate).toLocaleDateString('en-NZ', { day: 'numeric', month: 'long', year: 'numeric' })}
                 </div>
               </div>
             </div>
@@ -242,8 +245,8 @@ export default function ArticlePage({ params }) {
 
               <RelatedTools category={article.category} />
 
-              {/* Author Bio */}
-              <AuthorBio authorName={article.author} />
+              {/* About this article */}
+              <AuthorBio />
 
               {/* Tags */}
               <div className="mt-8 pt-8 border-t border-gray-200">

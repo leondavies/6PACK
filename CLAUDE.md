@@ -35,7 +35,9 @@ Other field behaviour:
 - The leading `# Title` line is stripped on render, because the page outputs its own `<h1>`.
 - `image` needs `w=<n>&h=<n>` in its Unsplash URL; the page rewrites it to 1200x630 for social images.
 - `category` must match a `fitnessCategories` name exactly, for the category filter and the homepage article counts.
-- `author` is looked up by exact name in `src/components/AuthorBio.jsx`; unknown names get a generic team bio.
+- `author` is `6Pack NZ Team` on every article. Do not invent authors, credentials, quotes, trials or test results, or offer coaching the site does not sell.
+- `updatedDate` is optional. Set it after a substantial rewrite; it drives the visible date and `dateModified`.
+- If you change a `slug`, add a redirect in `next.config.js`.
 - The homepage shows the first three articles with `featured: true`, in array order.
 
 ### Calculators
@@ -86,8 +88,8 @@ Google Tag Manager is loaded only after the visitor accepts cookies, in `src/com
 When the user asks for an article, they want something built to be shared and debated on Facebook that is also useful:
 
 - Check the existing articles first and choose an angle that does not overlap.
-- Use an attention-grabbing, myth-busting or controversial hook, such as "7 Fat Loss Lies Keeping You Overweight" or "Why 90% of Kiwis Are Doing Push-Ups Wrong". Open with a warning, surprising statistic or bold claim.
-- Support claims with real research and statistics, and give practical takeaways in every section.
+- Use an attention-grabbing, myth-busting or controversial hook, such as "7 Fat Loss Lies Keeping You Overweight" or "Your Push-Ups Are Probably Cheating You". Open with a warning, surprising statistic or bold claim.
+- Support claims with real research and statistics, and link each study. Leave out any figure you cannot source. Make the hook true, and give practical takeaways in every section.
 - Make it specific to New Zealand: local brands, prices, supermarkets, climate, food culture and terminology.
 - Keep it scannable: bold text, bullets and clear headings.
 - Put the TLDR near the end, immediately before the conclusion, never at the start. Many older articles have it after the conclusion; do not copy that order.

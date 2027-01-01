@@ -8,7 +8,7 @@ import '../index.css'
 export const metadata = {
   metadataBase: new URL('https://www.6pack.co.nz'),
   title: {
-    default: '6Pack NZ - New Zealand Fitness & Nutrition Platform | Free Calculators & Expert Guides',
+    default: '6Pack NZ - New Zealand Fitness & Nutrition Platform | Free Calculators & Guides',
     template: '%s | 6Pack NZ'
   },
   description: 'Free fitness tools for New Zealanders: BMI, BMR, macro, body fat, 1RM and ideal weight calculators, plus science-backed workout and nutrition guides and a NZ gym finder.',

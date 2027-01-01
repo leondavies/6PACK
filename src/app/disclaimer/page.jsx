@@ -93,7 +93,7 @@ export default function DisclaimerPage() {
 
             <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Professional Advice</h2>
             <p>
-              While our content is created by fitness professionals and backed by scientific research, it should not replace professional medical advice, diagnosis, or treatment.
+              Our content is general information. It should not replace professional medical advice, diagnosis, or treatment.
             </p>
             <p>
               We strongly recommend working with certified professionals such as:

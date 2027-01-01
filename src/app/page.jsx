@@ -82,7 +82,7 @@ function HomePage() {
               "@context": "https://schema.org",
               "@type": "WebApplication",
               "name": "6Pack NZ Fitness Platform",
-              "description": "Comprehensive fitness platform with free calculators, workout plans, and expert guidance",
+              "description": "Comprehensive fitness platform with free calculators, workout plans, and nutrition guides",
               "url": "https://www.6pack.co.nz",
               "applicationCategory": "HealthApplication",
               "operatingSystem": "Web Browser",

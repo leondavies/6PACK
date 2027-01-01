@@ -4,22 +4,22 @@ export const articles = [
     title: "The Complete Guide to Building Muscle: 7 Science-Backed Strategies",
     slug: "complete-guide-building-muscle-science-backed-strategies",
     category: "Muscle Building",
-    author: "Dr. Mike Mitchell",
+    author: "6Pack NZ Team",
     publishDate: "2025-01-15",
     readTime: "12 min",
     image: "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=800&h=400&fit=crop&fm=webp&q=85",
-    excerpt: "Discover the proven methods to maximize muscle growth with evidence-based training protocols, nutrition strategies, and recovery techniques.",
+    excerpt: "How to build muscle with evidence-based training protocols, nutrition strategies, and recovery techniques.",
     content: `
 # The Complete Guide to Building Muscle: 7 Science-Backed Strategies
 
-Building muscle is one of the most rewarding yet challenging aspects of fitness. Whether you're a complete beginner or looking to break through a plateau, this comprehensive guide will give you the scientifically-proven strategies to maximize your muscle growth.
+Building muscle is one of the most rewarding yet challenging aspects of fitness. Whether you're a complete beginner or looking to break through a plateau, this comprehensive guide will give you evidence-based strategies to maximize your muscle growth.
 
 🔗 **[Jump to TLDR](#tldr)** - Get the key takeaways in 30 seconds
 
 ## Introduction: Why Muscle Building Matters
 
 Muscle building, or hypertrophy, isn't just about looking good. Research shows that increased muscle mass:
-- Boosts metabolism by 7-10% per pound of muscle gained
+- Slightly raises the energy you burn at rest, by [about 13 calories a day per kg of muscle](https://pubmed.ncbi.nlm.nih.gov/20962155/)
 - Improves bone density and reduces fracture risk
 - Enhances insulin sensitivity and glucose metabolism
 - Increases functional strength for daily activities
@@ -60,7 +60,7 @@ Different rep ranges serve different purposes:
 - 50-70% of 1RM
 - 1-2 minute rest periods
 
-**For maximum muscle growth, spend 70% of your training in the 6-12 rep range.**
+**The 6-12 rep range is a practical default for most of your sets.** Heavier and lighter sets also build muscle when they are hard enough.
 
 ## Strategy 3: Compound Movements First
 
@@ -102,7 +102,7 @@ Protein provides the amino acids necessary for muscle protein synthesis (MPS).
 ## Strategy 5: Sleep - Your Secret Weapon
 
 Sleep is when the magic happens. During deep sleep, your body:
-- Releases 95% of its growth hormone
+- Releases much of its growth hormone
 - Repairs muscle tissue
 - Consolidates training adaptations
 
@@ -113,7 +113,7 @@ Sleep is when the magic happens. During deep sleep, your body:
 - **No screens 1 hour before bed**
 - **Consider magnesium supplementation** (200-400mg)
 
-**Poor sleep can reduce muscle protein synthesis by up to 18%.**
+**In a [small study of 13 young adults](https://pubmed.ncbi.nlm.nih.gov/33400856/), one full night without sleep cut muscle protein synthesis by 18%.**
 
 ## Strategy 6: Recovery and Rest Days
 
@@ -137,15 +137,17 @@ Muscles grow during recovery, not during training. Overtraining can actually hin
 Muscle building is a marathon, not a sprint. Realistic expectations are crucial:
 
 ### Timeline for Muscle Growth:
-- **Beginner (0-1 year)**: 2-2.5lbs muscle per month
-- **Intermediate (1-3 years)**: 0.5-1lb muscle per month
-- **Advanced (3+ years)**: 0.25-0.5lb muscle per month
+These are rough rules of thumb, not guarantees. Genetics, food, sleep and training all change the result.
+
+- **Beginner (0-1 year)**: up to about 0.5-1kg of muscle per month
+- **Intermediate (1-3 years)**: up to about 0.25-0.5kg per month
+- **Advanced (3+ years)**: much slower, often too small to see month to month
 
 ### Keys to Long-Term Success:
 - **Track your workouts** - log weights, reps, sets
 - **Progress photos** - more reliable than the scale
 - **Body measurements** - track arm, chest, thigh circumference
-- **Consistency over perfection** - 80% adherence beats perfect for 2 weeks
+- **Consistency over perfection** - a good plan you keep beats a perfect one you quit
 
 ## Sample Beginner Muscle Building Program
 
@@ -204,24 +206,22 @@ Remember, everyone's journey is different. What matters is that you start, stay 
 ## TLDR
 
 • **Progressive overload is key**: Gradually increase weight, reps, or sets when you can complete all sets with perfect form
-• **Focus on 6-12 rep range**: Spend 70% of your training in this "hypertrophy sweet spot" for maximum muscle growth
+• **Focus on 6-12 rep range**: A practical default for most sets, though heavier and lighter hard sets also work
 • **Prioritize compound movements**: Start workouts with squats, deadlifts, bench press, and pull-ups when you're fresh
 • **Eat 1.6-2.4g protein per kg body weight**: Spread across 4-6 meals with 20-40g post-workout within 2 hours
-• **Get 7-9 hours of quality sleep**: 95% of growth hormone is released during deep sleep stages
-
-**Ready to start your muscle building journey? Check out our personalized coaching programs to get expert guidance every step of the way.**
+• **Get 7-9 hours of quality sleep**: Poor sleep makes it harder to recover and train well
     `,
     tags: ["muscle building", "strength training", "hypertrophy", "workout plans"],
     featured: true,
     metaTitle: "How to Build Muscle: 7 Science-Backed Strategies",
-    metaDescription: "Learn how to build muscle fast with proven strategies. Complete guide covering training, nutrition, and recovery for maximum muscle growth."
+    metaDescription: "Learn how to build muscle fast with evidence-based strategies. Complete guide covering training, nutrition, and recovery for maximum muscle growth."
   },
   {
     id: 2,
     title: "High-Intensity Interval Training: Maximum Results in Minimum Time",
     slug: "hiit-training-maximum-results-minimum-time",
     category: "Cardio & HIIT",
-    author: "Sarah Johnson",
+    author: "6Pack NZ Team",
     publishDate: "2025-01-14",
     readTime: "8 min",
     image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=400&fit=crop&fm=webp&q=85",
@@ -231,19 +231,18 @@ Remember, everyone's journey is different. What matters is that you start, stay 
 
 🔗 **[Jump to TLDR](#tldr)** - Get the key takeaways in 30 seconds
 
-In our fast-paced world, finding time for exercise can be challenging. Enter High-Intensity Interval Training (HIIT) - a scientifically-proven method that delivers exceptional results in a fraction of the time of traditional cardio.
+In our fast-paced world, finding time for exercise can be challenging. Enter High-Intensity Interval Training (HIIT) - a well-studied method that gets you fitter in less time than traditional cardio.
 
 ## What is HIIT?
 
-HIIT involves alternating between short bursts of intense exercise and periods of rest or low-intensity activity. A typical HIIT session lasts 15-30 minutes, making it perfect for busy schedules while delivering superior results compared to steady-state cardio.
+HIIT involves alternating between short bursts of intense exercise and periods of rest or low-intensity activity. A typical HIIT session lasts 15-30 minutes, which suits busy schedules.
 
 ### The Science Behind HIIT
 
-Research published in the Journal of Obesity shows that HIIT:
-- Burns 25-30% more calories than steady-state cardio
-- Continues burning calories for up to 24 hours post-workout (EPOC effect)
-- Improves VO2 max more effectively than moderate-intensity exercise
-- Reduces visceral fat more efficiently than traditional cardio
+HIIT's big advantage is time, not magic fat burning:
+- **Fat loss is similar.** A [review of trials in adults carrying extra weight](https://pubmed.ncbi.nlm.nih.gov/28401638/) found HIIT and steady cardio changed body composition by about the same amount, with HIIT taking around 40% less training time
+- **The afterburn is small.** Even in studies where it lasted for hours, it added only [6-15% to the energy cost of the workout](https://pubmed.ncbi.nlm.nih.gov/17101527/)
+- **Fitness improves.** Hard intervals are an effective way to raise your VO2 max
 
 ## Why HIIT Works So Well
 
@@ -254,14 +253,13 @@ After intense exercise, your body continues burning calories at an elevated rate
 - Repair muscle tissue
 - Return heart rate and breathing to normal
 
-This "afterburn effect" can last 12-24 hours, significantly increasing total calorie burn.
+This "afterburn effect" is real but small. Count it as a bonus, not the reason to do HIIT.
 
 ### 2. Improved Insulin Sensitivity
-HIIT dramatically improves how your body processes glucose:
+HIIT can improve how your body processes glucose:
 - Increases GLUT4 transporters in muscles
-- Enhances glucose uptake by up to 58%
-- Reduces insulin resistance
-- Helps prevent type 2 diabetes
+- Helps muscles take up glucose
+- Can reduce insulin resistance
 
 ### 3. Enhanced Fat Oxidation
 High-intensity intervals trigger adaptations that improve fat burning:
@@ -505,13 +503,12 @@ Remember, the best workout is the one you'll consistently perform. HIIT's time e
 
 ## TLDR
 
-• **HIIT burns 25-30% more calories than steady cardio**: Plus continues burning calories for up to 24 hours post-workout
+• **HIIT saves time, not effort**: Fat loss is similar to steady cardio, in about 40% less training time
 • **Start with 2-3 sessions per week**: Begin with 30/30 protocol (30 seconds work, 30 seconds rest) for 15-20 minutes
 • **Work intervals should be 8-9/10 effort**: If you can speak comfortably, you're not working hard enough
 • **Always warm up for 3-5 minutes**: Cold muscles + high intensity = injury risk
 • **Limit to 3-4 times per week maximum**: More isn't better - adequate recovery prevents overtraining
 
-**Ready to transform your fitness with HIIT? Start with our beginner-friendly programs and progress at your own pace with expert guidance.**
     `,
     tags: ["HIIT", "cardio", "fat loss", "time-efficient workouts"],
     featured: true,
@@ -523,7 +520,7 @@ Remember, the best workout is the one you'll consistently perform. HIIT's time e
     title: "Nutrition Timing: When to Eat for Optimal Performance and Recovery",
     slug: "nutrition-timing-optimal-performance-recovery",
     category: "Nutrition",
-    author: "Dr. Lisa Chen",
+    author: "6Pack NZ Team",
     publishDate: "2025-01-13",
     readTime: "10 min",
     image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800&h=400&fit=crop&fm=webp&q=85",
@@ -538,7 +535,7 @@ Nutrition timing - when you eat specific nutrients around your workouts - can si
 ## The Science of Nutrient Timing
 
 ### The Anabolic Window
-Contrary to popular belief, the "anabolic window" isn't a narrow 30-minute period. Research shows muscle protein synthesis remains elevated for 3-4 hours post-workout, giving you flexibility in your nutrition timing.
+Contrary to popular belief, the "anabolic window" isn't a narrow 30-minute period. Your muscles stay responsive to protein for many hours after training, so you have flexibility in your nutrition timing.
 
 ### Key Timing Principles:
 - **Performance**: Fuel before training for better performance
@@ -705,7 +702,7 @@ Post-workout nutrition serves multiple purposes:
 
 ### Morning (Upon Waking)
 **Goal**: Break overnight fast, prepare for day
-- **Include**: Protein to kickstart metabolism
+- **Include**: Protein to help you stay full
 - **Example**: Eggs with vegetables, Greek yogurt with berries
 
 ### Mid-Morning
@@ -920,8 +917,6 @@ Remember, the best nutrition plan is one you can follow consistently. Start with
 • **Daily totals matter more than perfect timing**: Focus on hitting protein and calorie targets consistently first
 • **Hydrate strategically**: 500ml water 2-3 hours before, 200ml 15-20 minutes before, 200-300ml every 15-20 minutes during exercise
 • **Individual tolerance varies**: Experiment to find what works for your digestion and performance
-
-**Ready to optimize your nutrition timing? Our personalized coaching programs include customized meal timing strategies based on your schedule, goals, and preferences.**
     `,
     tags: ["nutrition timing", "pre-workout nutrition", "post-workout meals", "performance"],
     featured: false,
@@ -933,7 +928,7 @@ Remember, the best nutrition plan is one you can follow consistently. Start with
     title: "Deadlift Mastery: Perfect Your Form and Avoid Common Mistakes",
     slug: "deadlift-mastery-perfect-form-avoid-mistakes",
     category: "Strength Training",
-    author: "Coach Mark Stevens",
+    author: "6Pack NZ Team",
     publishDate: "2025-01-12",
     readTime: "15 min",
     image: "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=800&h=400&fit=crop&fm=webp&q=85",
@@ -1429,7 +1424,7 @@ The deadlift is often called the "king of exercises" - and for good reason. It's
 
 The deadlift is a fundamental human movement pattern that, when performed correctly, builds incredible strength and resilience. Focus on these key points:
 
-1. **Master the setup** - 80% of a good deadlift happens before you lift
+1. **Master the setup** - most of a good deadlift happens before you lift
 2. **Start light** - Perfect your form before chasing heavy weights
 3. **Be consistent** - Regular practice with proper form beats sporadic heavy lifting
 4. **Address weaknesses** - Use accessory work to build up weak links
@@ -1440,13 +1435,11 @@ Remember, the deadlift is a skill that takes years to master. Focus on continuou
 
 ## TLDR
 
-• **Setup is 80% of success**: Bar over mid-foot, hip hinge (not squat), shoulders over bar, create tension before lifting
+• **Setup comes first**: Bar over mid-foot, hip hinge (not squat), shoulders over bar, create tension before lifting
 • **Keep bar close to body**: Engage lats throughout the lift - imagine crushing oranges in your armpits
 • **Drive through whole foot**: Think "push the floor away" rather than pulling the weight up
 • **Master hip hinge movement**: Practice Romanian deadlifts and bodyweight hip hinges before adding heavy weight
 • **Start light and progress slowly**: Perfect form with lighter weights beats ego lifting with poor technique
-
-**Ready to master your deadlift? Our expert coaches provide personalized form analysis and programming to help you lift safely and effectively.**
     `,
     tags: ["deadlift", "strength training", "powerlifting", "form technique"],
     featured: true,
@@ -1458,17 +1451,17 @@ Remember, the deadlift is a skill that takes years to master. Focus on continuou
     title: "Sleep for Muscle Growth: The Ultimate Recovery Guide",
     slug: "sleep-muscle-growth-ultimate-recovery-guide",
     category: "Recovery & Wellness",
-    author: "Dr. Sarah Mitchell",
+    author: "6Pack NZ Team",
     publishDate: "2025-01-16",
     readTime: "12 min",
     image: "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=800&h=400&fit=crop&fm=webp&q=85",
-    excerpt: "Discover how optimising your sleep can dramatically improve muscle growth, recovery, and performance with science-backed strategies.",
+    excerpt: "Discover how optimising your sleep can improve muscle growth, recovery, and performance with science-backed strategies.",
     content: `
 # Sleep for Muscle Growth: The Ultimate Recovery Guide
 
 🔗 **[Jump to TLDR](#tldr)** - Get the key takeaways in 30 seconds
 
-While most fitness enthusiasts focus intensely on training and nutrition, they often overlook the most critical component of muscle growth and recovery: sleep. Quality sleep isn't just about feeling rested—it's when your body undergoes the majority of its repair, growth, and adaptation processes.
+While most fitness enthusiasts focus intensely on training and nutrition, they often overlook the most critical component of muscle growth and recovery: sleep. Quality sleep isn't just about feeling rested—it's when your body does a lot of its repair and recovery.
 
 ## Why Sleep is Your Secret Muscle-Building Weapon
 
@@ -1476,13 +1469,13 @@ While most fitness enthusiasts focus intensely on training and nutrition, they o
 
 During sleep, your body enters an anabolic state where the real magic of muscle building happens:
 
-- **Growth Hormone Release**: 95% of your daily growth hormone is released during deep sleep stages
-- **Protein Synthesis**: Muscle protein synthesis rates peak during sleep
-- **Testosterone Production**: Peak testosterone occurs during REM sleep
+- **Growth Hormone Release**: The largest pulse of the day usually comes during deep sleep
+- **Protein Synthesis**: Your body keeps building muscle protein overnight, especially if you ate enough protein
+- **Testosterone Production**: Levels rise during sleep and are highest around waking
 - **Cellular Repair**: Damaged muscle fibres are repaired and strengthened
 - **Memory Consolidation**: Motor patterns and movement skills are solidified
 
-Research consistently shows that inadequate sleep can reduce muscle protein synthesis by up to 18% and decrease anabolic hormone production by 15-20%.
+In a [small study of 13 young adults](https://pubmed.ncbi.nlm.nih.gov/33400856/), one full night without sleep cut muscle protein synthesis by 18%. That is an extreme case, but it shows the direction.
 
 ### Sleep Stages and Muscle Recovery
 
@@ -1505,36 +1498,32 @@ Research consistently shows that inadequate sleep can reduce muscle protein synt
 - Brain restoration
 - Memory consolidation
 - Skill learning integration
-- Testosterone production peaks
 
 ## How Poor Sleep Destroys Your Gains
 
 ### Hormonal Havoc
 
 **Reduced Growth Hormone:**
-- Deep sleep disruption can cut growth hormone release by 70%
-- Growth hormone is essential for muscle protein synthesis
+- Losing deep sleep reduces the overnight growth hormone pulse
 - Impacts fat metabolism and recovery
 
 **Testosterone Decline:**
-- One week of 5-hour sleep reduces testosterone by 10-15%
+- In a [study of 10 young men](https://pubmed.ncbi.nlm.nih.gov/21632481/), a week of 5-hour nights lowered daytime testosterone by 10-15%. Not every later study has found the same
 - Testosterone is crucial for muscle building and strength
 - Effects compound with chronic sleep deprivation
 
 **Elevated Cortisol:**
 - Sleep debt increases cortisol (stress hormone)
-- Cortisol breaks down muscle tissue
-- Promotes fat storage, especially around the midsection
+- High cortisol works against muscle building
 
 **Insulin Resistance:**
-- Poor sleep reduces insulin sensitivity by 20-30%
-- Impairs nutrient uptake by muscles
-- Increases fat storage tendency
+- Short sleep makes your body less sensitive to insulin
+- Tiredness also tends to increase appetite
 
 ### Performance Impacts
 
 **Reduced Strength:**
-- Sleep deprivation can decrease strength by 6-12%
+- Strength and power can drop after poor sleep
 - Reaction time slows significantly
 - Coordination and balance suffer
 
@@ -1545,8 +1534,7 @@ Research consistently shows that inadequate sleep can reduce muscle protein synt
 
 **Impaired Recovery:**
 - Muscle soreness lasts longer
-- Inflammatory markers remain elevated
-- Risk of injury increases by 70%
+- You may be more likely to get hurt when tired
 
 ## Optimising Sleep for Maximum Muscle Growth
 
@@ -1556,10 +1544,7 @@ Research consistently shows that inadequate sleep can reduce muscle protein synt
 **Athletes/Heavy Trainers:** 8-10 hours
 **Recovery/High Stress Periods:** 9+ hours
 
-Research on athletes shows:
-- 7 hours: Adequate for basic function
-- 8 hours: Optimal for most performance markers
-- 9+ hours: Enhanced recovery and adaptation
+Needs vary from person to person. If you wake rested and your training is going well, you are probably getting enough.
 
 ### Sleep Quality Optimisation
 
@@ -1994,13 +1979,11 @@ Remember, you can't out-train or out-eat poor sleep. Make sleep optimisation a p
 
 ## TLDR
 
-• **Aim for 8+ hours of quality sleep**: Athletes need 8-10 hours for optimal recovery and muscle protein synthesis
+• **Aim for 7-9 hours of sleep**: You may need more when training hard
 • **Create optimal sleep environment**: 16-19°C room temperature, complete darkness, consistent bedtime/wake times
 • **Begin wind-down 90 minutes before bed**: Dim lights, no screens, gentle stretching or reading
-• **Poor sleep kills gains**: Just one week of 5-hour sleep reduces testosterone by 10-15% and muscle protein synthesis by 18%
+• **Poor sleep costs you**: Short nights can lower testosterone, strength and motivation to train
 • **Track sleep quality not just quantity**: Monitor energy levels, recovery, and performance to optimize your sleep protocol
-
-**Ready to transform your recovery? Our sleep optimisation coaching includes personalised sleep protocols, environment setup guidance, and ongoing monitoring to maximise your muscle growth potential.**
     `,
     tags: ["sleep", "recovery", "muscle growth", "performance optimization"],
     featured: true,
@@ -2012,7 +1995,7 @@ Remember, you can't out-train or out-eat poor sleep. Make sleep optimisation a p
     title: "Weight Loss for Women: A Science-Based Approach to Sustainable Results",
     slug: "weight-loss-women-science-based-sustainable-results",
     category: "Weight Loss",
-    author: "Dr. Emma Thompson",
+    author: "6Pack NZ Team",
     publishDate: "2025-01-17",
     readTime: "14 min",
     image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&h=400&fit=crop&fm=webp&q=85",
@@ -2033,10 +2016,10 @@ Weight loss for women is uniquely complex due to hormonal fluctuations, metaboli
 - **Progesterone**: Influences water retention and cravings
 - **Testosterone**: Lower levels affect muscle mass and metabolic rate
 - **Thyroid hormones**: More commonly disrupted in women
-- **Cortisol**: Women often have higher chronic stress levels
+- **Cortisol**: Ongoing stress can affect appetite and sleep
 
 **Metabolic Characteristics:**
-- **Lower basal metabolic rate**: 5-10% lower than men on average
+- **Lower basal metabolic rate**: Mostly because women are smaller and carry less muscle on average
 - **Different fat storage patterns**: More subcutaneous, less visceral fat
 - **Hormonal fluctuations**: Affect hunger, cravings, and energy expenditure
 - **Muscle mass differences**: Naturally lower muscle mass affects metabolism
@@ -2404,7 +2387,7 @@ BMR × Activity Factor:
 
 **Appetite Suppressants:**
 - May mask important hunger cues
-- Can lead to undereating and metabolic damage
+- Can lead to undereating
 - Often contain unregulated ingredients
 
 **Detox Products:**
@@ -2562,8 +2545,6 @@ Remember, the goal isn't just to lose weight—it's to build a healthier, strong
 • **Strength training 3-4x per week**: Essential for maintaining metabolism and creating "toned" appearance during weight loss
 • **Work with your menstrual cycle**: Expect 1-5lb fluctuations throughout cycle - focus on 4-6 week trends, not daily scale changes
 • **Address sleep and stress**: Poor sleep increases hunger hormones, while chronic stress elevates cortisol and promotes fat storage
-
-**Ready to start your transformation? Our female-focused coaching programs provide personalised nutrition and training plans that work with your unique physiology for sustainable results.**
     `,
     tags: ["weight loss", "women's health", "hormones", "sustainable diet"],
     featured: true,
@@ -2575,7 +2556,7 @@ Remember, the goal isn't just to lose weight—it's to build a healthier, strong
     title: "Complete Beginner's Guide to Fitness: Start Your Journey the Right Way",
     slug: "complete-beginners-guide-fitness-start-journey-right-way",
     category: "Muscle Building",
-    author: "Coach James Wilson",
+    author: "6Pack NZ Team",
     publishDate: "2025-01-18",
     readTime: "16 min",
     image: "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&h=400&fit=crop&fm=webp&q=85",
@@ -2592,11 +2573,11 @@ Starting a fitness journey can feel overwhelming with endless information, confl
 ### Why Exercise Matters More Than Ever
 
 **Physical Benefits:**
-- **Cardiovascular health**: Reduces risk of heart disease by 30-40%
-- **Weight management**: Burns calories and builds metabolism-boosting muscle
+- **Cardiovascular health**: Lowers your risk of heart disease
+- **Weight management**: Burns calories and helps you keep muscle
 - **Bone density**: Prevents osteoporosis and fractures later in life
-- **Immune system**: Boosts immune function by 20-30%
-- **Longevity**: Regular exercise can add 3-7 years to your life
+- **Immune system**: Regular moderate exercise supports normal immune function
+- **Longevity**: Active people tend to live longer
 
 **Mental Health Benefits:**
 - **Mood improvement**: Natural antidepressant effect through endorphin release
@@ -3453,7 +3434,7 @@ Congratulations on taking the first step towards a healthier, stronger you! Reme
 **Key Takeaways for Success:**
 
 1. **Start where you are** - You don't need to be fit to start exercising
-2. **Focus on consistency** over perfection - 80% adherence beats 100% for two weeks
+2. **Focus on consistency** over perfection - a routine you keep beats a perfect one you quit
 3. **Progress gradually** - Small improvements compound over time
 4. **Listen to your body** - Rest when needed, push when appropriate
 5. **Make it enjoyable** - Find activities you genuinely like
@@ -3476,8 +3457,6 @@ Remember, every expert was once a beginner. The most important workout is your n
 • **Set SMART goals**: Specific, measurable, achievable, relevant, time-bound (e.g., "10 push-ups in 8 weeks")
 • **Progress gradually**: Increase duration by 5-10 minutes or add 1 extra session weekly to avoid burnout
 • **Focus on compound bodyweight movements**: Squats, push-ups, planks, lunges work multiple muscles efficiently
-
-**Ready to take your fitness to the next level? Our expert coaches provide personalised programmes, form guidance, and ongoing support to help you achieve your goals safely and effectively.**
     `,
     tags: ["beginner fitness", "workout plans", "exercise basics", "fitness motivation"],
     featured: true,
@@ -3489,7 +3468,7 @@ Remember, every expert was once a beginner. The most important workout is your n
     title: "Effective Home Workouts: Get Fit Without a Gym",
     slug: "effective-home-workouts-get-fit-without-gym",
     category: "Cardio & HIIT",
-    author: "Rachel Martinez",
+    author: "6Pack NZ Team",
     publishDate: "2025-01-19",
     readTime: "11 min",
     image: "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=800&h=400&fit=crop&fm=webp&q=85",
@@ -3509,13 +3488,12 @@ In today's busy world, home workouts have become more popular and effective than
 - Progressive overload through increased reps, sets, and variations
 - Compound movements engage multiple muscle groups
 - Functional strength that translates to daily activities
-- Research shows bodyweight exercises can increase muscle mass by 5-10%
+- Hard sets close to your limit build muscle, with or without weights
 
 **Cardiovascular Benefits:**
 - Circuit training elevates heart rate effectively
 - HIIT protocols burn calories efficiently
-- Improves VO2 max comparably to traditional cardio
-- Enhances metabolic rate for hours post-workout
+- Improves fitness when you push the pace
 
 **Convenience Advantages:**
 - **Time-saving**: No travel or waiting for equipment
@@ -3531,11 +3509,11 @@ In today's busy world, home workouts have become more popular and effective than
 
 **Myth 2: "Home workouts aren't intense enough"**
 - **Truth**: HIIT and circuit training can be extremely challenging
-- **Evidence**: Studies show home HIIT matches gym cardio for fitness gains
+- **Evidence**: Your heart and lungs respond to effort, not location
 
 **Myth 3: "You need lots of space"**
 - **Truth**: Most effective exercises require only body-length space
-- **Evidence**: Yoga mat-sized area (6x2 feet) is sufficient
+- **Evidence**: A yoga mat-sized area is enough for most exercises
 
 ## Essential Equipment-Free Exercises
 
@@ -4079,10 +4057,8 @@ Remember, the best workout is the one you'll actually do consistently. Home work
 • **Bodyweight exercises build muscle effectively**: Progressive overload through increased reps, sets, and exercise variations
 • **Master the basics first**: Push-ups, squats, lunges, planks, and glute bridges form foundation of home training
 • **Circuit training maximizes efficiency**: 30-45 seconds work, 15-30 seconds rest format combines strength and cardio
-• **Minimal space needed**: 6x6 feet (yoga mat area) is sufficient for most effective bodyweight exercises
+• **Minimal space needed**: A yoga mat-sized area is enough for most effective bodyweight exercises
 • **Progress through variations**: Wall push-ups → knee push-ups → standard → diamond → one-arm push-ups
-
-**Ready to transform your home into a fitness haven? Our online coaching programs provide personalised home workout plans, form guidance via video analysis, and ongoing motivation to help you achieve your goals.**
     `,
     tags: ["home workouts", "bodyweight exercises", "no equipment", "HIIT"],
     featured: true,
@@ -4094,7 +4070,7 @@ Remember, the best workout is the one you'll actually do consistently. Home work
     title: "Injury Prevention: Keep Your Body Strong and Resilient",
     slug: "injury-prevention-keep-body-strong-resilient",
     category: "Recovery & Wellness",
-    author: "Dr. Michael Chen",
+    author: "6Pack NZ Team",
     publishDate: "2025-01-20",
     readTime: "13 min",
     image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&h=400&fit=crop&fm=webp&q=85",
@@ -4415,7 +4391,7 @@ Prevention is always better than cure, especially when it comes to exercise inju
 - Increase training volume by no more than 10% per week
 - Applies to distance, duration, weight, or intensity
 - Allows tissues to adapt gradually
-- Reduces overuse injury risk
+- It is a rule of thumb, not a proven threshold, so adjust it to how you feel
 
 **Periodisation for Injury Prevention:**
 
@@ -4705,8 +4681,6 @@ Remember, the goal isn't to eliminate all discomfort from exercise—it's to tra
 • **Address muscle imbalances early**: Strengthen weak glutes, stretch tight hip flexors, improve posture daily
 • **Follow the 10% rule**: Increase training volume by no more than 10% per week to allow adaptation
 • **Listen to your body**: Distinguish between normal muscle fatigue and concerning pain that needs attention
-
-**Ready to bulletproof your body? Our injury prevention specialists provide personalised movement assessments, corrective exercise programmes, and ongoing guidance to keep you training safely and effectively.**
     `,
     tags: ["injury prevention", "prehab", "movement quality", "recovery"],
     featured: false,
@@ -4718,27 +4692,26 @@ Remember, the goal isn't to eliminate all discomfort from exercise—it's to tra
     title: "Exercise for Mental Health: The Science of Movement and Mood",
     slug: "exercise-mental-health-science-movement-mood",
     category: "Recovery & Wellness",
-    author: "Dr. Jennifer Adams",
+    author: "6Pack NZ Team",
     publishDate: "2025-01-21",
+    updatedDate: "2027-01-01",
     readTime: "12 min",
     image: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&h=400&fit=crop&fm=webp&q=85",
-    excerpt: "Discover how exercise can be your most powerful tool for managing stress, anxiety, depression, and boosting overall mental wellbeing.",
+    excerpt: "What the research says about exercise for stress, anxiety and depression, with simple weekly plans to get started.",
     content: `
 # Exercise for Mental Health: The Science of Movement and Mood
 
 🔗 **[Jump to TLDR](#tldr)** - Get the key takeaways in 30 seconds
 
-Exercise isn't just about physical fitness—it's one of the most powerful tools available for mental health and emotional wellbeing. This comprehensive guide explores the science behind exercise's impact on the brain and provides practical strategies for using movement to improve your mental health.
+Exercise isn't just about physical fitness—it can also help your mental health and emotional wellbeing. This comprehensive guide explores the science behind exercise's impact on the brain and provides practical strategies for using movement to improve your mental health.
+
+**If you are struggling, talk to your GP, or free call or text [1737](https://1737.org.nz) any time to reach a trained counsellor. If someone is in immediate danger, call 111.** Exercise can sit alongside treatment. Do not stop medication or therapy without talking to your doctor.
 
 ## The Mental Health Crisis
 
 ### Understanding the Scope
 
-**Global Mental Health Statistics:**
-- **Depression**: Affects 280 million people worldwide
-- **Anxiety**: Affects 301 million people globally
-- **Stress**: 74% of adults report feeling overwhelmed by stress
-- **Economic impact**: Mental health conditions cost the global economy over $1 trillion annually
+Depression and anxiety are among the most common health conditions in the world, affecting hundreds of millions of people.
 
 **Modern Life Stressors:**
 - Increased screen time and digital overwhelm
@@ -4752,9 +4725,9 @@ Exercise isn't just about physical fitness—it's one of the most powerful tools
 
 **Why Exercise Matters More Than Ever:**
 - Natural, accessible intervention
-- No side effects when done appropriately
+- Few downsides when you build up gradually
 - Immediate and long-term benefits
-- Cost-effective mental health strategy
+- Low cost
 - Empowers individuals to take control
 - Complements traditional treatments
 
@@ -4775,36 +4748,17 @@ Exercise isn't just about physical fitness—it's one of the most powerful tools
 - Euphoric feelings ("runner's high")
 - Reduced perception of effort during exercise
 
-**Timeline:**
-- Released within 10-30 minutes of exercise
-- Effects last 2-4 hours post-exercise
-- Regular exercise increases baseline endorphin levels
+Scientists still debate how much of the post-exercise lift comes from endorphins. Other brain chemicals, a break from worry and a sense of achievement probably help too.
 
 **2. Neurotransmitter Balance**
 
-**Serotonin (The Happiness Chemical):**
-- **Function**: Regulates mood, sleep, appetite, and social behaviour
-- **Exercise effect**: Increases both production and sensitivity
-- **Timeline**: Improvements seen within 2-4 weeks of regular exercise
-- **Best activities**: Aerobic exercise, yoga, swimming
+Exercise also affects several chemicals your brain uses to manage mood:
+- **Serotonin**: Involved in mood, sleep and appetite
+- **Dopamine**: Involved in motivation and reward
+- **GABA**: Has a calming effect
+- **Norepinephrine**: Involved in attention and alertness
 
-**Dopamine (The Motivation Chemical):**
-- **Function**: Drives motivation, reward, and pleasure
-- **Exercise effect**: Increases production and receptor sensitivity
-- **Timeline**: Immediate boost, with long-term improvements over 6-8 weeks
-- **Best activities**: Varied, challenging exercises with clear goals
-
-**GABA (The Calming Chemical):**
-- **Function**: Reduces anxiety and promotes relaxation
-- **Exercise effect**: Increases GABA activity in the brain
-- **Timeline**: Immediate calming effects, enhanced with regular practice
-- **Best activities**: Yoga, tai chi, moderate-intensity cardio
-
-**Norepinephrine (The Focus Chemical):**
-- **Function**: Improves attention, focus, and stress response
-- **Exercise effect**: Optimises levels for better cognitive function
-- **Timeline**: Immediate improvements in focus post-exercise
-- **Best activities**: HIIT, strength training, challenging coordination exercises
+Much of this research is in animals or small human studies, so treat it as a likely explanation rather than a settled one.
 
 ### Structural Brain Changes
 
@@ -4813,7 +4767,7 @@ Exercise isn't just about physical fitness—it's one of the most powerful tools
 **Brain-Derived Neurotrophic Factor (BDNF):**
 - Often called "Miracle-Gro for the brain"
 - Promotes growth of new neurons and connections
-- Exercise increases BDNF by 200-300%
+- Levels in the blood rise after exercise
 - Critical for learning, memory, and adaptation
 
 **2. Hippocampus Growth**
@@ -4824,10 +4778,7 @@ Exercise isn't just about physical fitness—it's one of the most powerful tools
 - Stress response modulation
 
 **Exercise Benefits:**
-- Increases hippocampal volume by 1-2% annually
-- Counteracts age-related shrinkage
-- Improves memory and learning capacity
-- Enhances emotional resilience
+- In a [one-year trial in older adults](https://pubmed.ncbi.nlm.nih.gov/21282661/), regular walking increased hippocampus volume by about 2%, while it shrank in the comparison group
 
 **3. Prefrontal Cortex Strengthening**
 
@@ -4865,17 +4816,17 @@ Exercise isn't just about physical fitness—it's one of the most powerful tools
 - **Enhanced recovery**: Faster return to baseline after stress
 - **Hormonal balance**: Optimises cortisol rhythm throughout the day
 
-## Exercise Prescriptions for Mental Health
+## Exercise Ideas for Mental Health
 
 ### Depression
 
 **Research Evidence:**
-- Exercise is as effective as antidepressants for mild to moderate depression
-- 16 weeks of regular exercise shows 60-70% response rates
-- Combines well with therapy and medication
-- Lower relapse rates compared to medication alone
+- A [2026 Cochrane review](https://www.cochrane.org/evidence/CD004366_exercise-treatment-depression) of 73 trials found exercise probably works about as well as psychological therapy for reducing symptoms
+- It may also be similar to antidepressants, but that evidence is limited and low certainty
+- A [2024 BMJ review](https://pmc.ncbi.nlm.nih.gov/articles/PMC10870815/) of 218 studies found walking or jogging, yoga and strength training worked best, though confidence in the evidence was low
+- Long-term effects are unclear
 
-**Optimal Exercise Prescription:**
+**A reasonable starting point:**
 
 **Type**: Mixed aerobic and resistance training
 **Intensity**: Moderate (6-7/10 effort)
@@ -4901,12 +4852,11 @@ Exercise isn't just about physical fitness—it's one of the most powerful tools
 ### Anxiety
 
 **Research Evidence:**
-- Exercise reduces anxiety symptoms by 20-30% on average
-- Effects begin within 5 minutes of exercise
-- Both acute and chronic benefits observed
-- Particularly effective for generalised anxiety disorder
+- Studies suggest regular exercise can ease anxiety symptoms
+- Many people feel calmer after a single session
+- It works best alongside treatment, not in place of it, for an anxiety disorder
 
-**Optimal Exercise Prescription:**
+**A reasonable starting point:**
 
 **Type**: Moderate aerobic exercise, yoga, mindful movement
 **Intensity**: Moderate (5-7/10 effort) - avoid high intensity initially
@@ -4933,12 +4883,10 @@ Exercise isn't just about physical fitness—it's one of the most powerful tools
 ### Stress Management
 
 **Research Evidence:**
-- Exercise is one of the most effective stress management tools
-- Reduces perceived stress by 23-40%
-- Improves stress resilience and coping capacity
-- Effects are both immediate and cumulative
+- Many people find exercise lowers how stressed they feel
+- Regular sessions seem to help more than one-off efforts
 
-**Optimal Exercise Prescription:**
+**A reasonable starting point:**
 
 **Type**: Varied - aerobic, strength, flexibility, mind-body
 **Intensity**: Moderate to vigorous (depending on stress level)
@@ -4969,12 +4917,10 @@ Exercise isn't just about physical fitness—it's one of the most powerful tools
 ### ADHD and Focus
 
 **Research Evidence:**
-- Exercise improves attention and focus for 2-4 hours post-workout
-- Reduces ADHD symptoms by 25-40%
-- Enhances executive function and working memory
-- Particularly beneficial for children and adolescents
+- Some studies find short-term improvements in attention after exercise
+- It is a helpful extra, not a replacement for ADHD treatment
 
-**Optimal Exercise Prescription:**
+**A reasonable starting point:**
 
 **Type**: Complex movements requiring coordination and decision-making
 **Intensity**: Moderate to vigorous
@@ -4992,10 +4938,8 @@ Exercise isn't just about physical fitness—it's one of the most powerful tools
 ### Sleep Quality
 
 **Research Evidence:**
-- Exercise improves sleep quality by 65%
-- Reduces time to fall asleep by 37%
-- Increases deep sleep duration by 42%
-- Particularly effective for insomnia
+- Regular exercise tends to improve sleep quality
+- The effect builds over weeks, so give it time
 
 **Exercise Timing for Sleep:**
 
@@ -5243,7 +5187,7 @@ Exercise is a powerful, accessible tool for mental health that works on multiple
 
 **Key Takeaways:**
 
-1. **Exercise is medicine**: Comparable to medication for many mental health conditions
+1. **Exercise helps**: The evidence is strongest for depression, alongside proper care
 2. **Start where you are**: Any movement is better than none
 3. **Consistency beats intensity**: Regular moderate exercise trumps sporadic intense sessions
 4. **Individual approach**: What works varies by person and condition
@@ -5256,1010 +5200,594 @@ Exercise is a powerful, accessible tool for mental health that works on multiple
 1. **This week**: Try three different types of movement for 10 minutes each
 2. **This month**: Establish a consistent routine based on your preferences and schedule
 3. **Next 3 months**: Track your mood and mental health improvements
-4. **Ongoing**: Use exercise as a primary tool for mental health maintenance
+4. **Ongoing**: Keep exercise as one part of looking after your mental health
 
 Remember, your mental health journey is unique. Be patient with yourself, celebrate small victories, and don't hesitate to seek professional support when needed. Movement can be a powerful ally in your mental health toolkit.
 
 ## TLDR
 
-• **Exercise is as effective as medication for depression**: 30-45 minutes of moderate exercise 4-5x per week shows 60-70% response rates
+• **Exercise can ease depression**: A review of 73 trials found it probably works about as well as therapy, but it does not replace care from your doctor
 • **Start small when motivation is low**: Even 5-10 minutes of movement provides immediate mood benefits
 • **Outdoor exercise enhances benefits**: Natural light exposure and nature connection amplify mental health improvements
 • **Different activities for different moods**: High-intensity for stress release, gentle movement for anxiety, varied activities for ADHD
 • **Consistency beats intensity**: Regular moderate exercise trumps sporadic intense sessions for mental health
-
-**Ready to harness the power of exercise for your mental health? Our mental health-informed fitness coaches provide personalised exercise prescriptions, emotional support, and ongoing guidance to help you use movement as medicine.**
     `,
     tags: ["mental health", "exercise therapy", "stress relief", "depression"],
     featured: true,
     metaTitle: "Exercise for Mental Health | Science of Movement and Mood",
-    metaDescription: "Discover how exercise can treat depression, anxiety, and stress. Evidence-based mental health exercise prescriptions and practical strategies."
+    metaDescription: "What research says about exercise for depression, anxiety and stress, plus simple weekly plans and where to get help in New Zealand."
   },
   {
     id: 11,
-    title: "NZ Protein Shake Showdown: We Tested 12 Popular Brands (Shocking Results)",
-    slug: "nz-protein-shake-showdown-tested-12-brands-shocking-results",
+    title: "NZ Protein Powder: 7 Label Tricks to Check Before You Buy",
+    slug: "nz-protein-powder-buying-guide",
     category: "Nutrition",
-    author: "Dr. Sarah Mitchell",
+    author: "6Pack NZ Team",
     publishDate: "2025-01-25",
-    readTime: "6 min",
+    updatedDate: "2027-01-01",
+    readTime: "5 min",
     image: "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=800&h=400&fit=crop&fm=webp&q=85",
-    excerpt: "We lab-tested 12 popular protein powders sold in New Zealand for protein content, heavy metals, and taste. The results will surprise you - including which $80 'premium' brand failed quality tests.",
+    excerpt: "Giant scoops, padded protein numbers and 'tested' claims that mean nothing. Here is how to compare protein powders in New Zealand in two minutes.",
     content: `
-# NZ Protein Shake Showdown: We Tested 12 Popular Brands (Shocking Results)
+# NZ Protein Powder: 7 Label Tricks to Check Before You Buy
 
-🔗 **[Jump to Summary](#tldr)** - Get the key findings in 30 seconds
+🔗 **[Jump to Summary](#tldr)** - Get the key points in 30 seconds
 
-We spent $800 and 3 months lab-testing every popular protein powder in New Zealand. The results will change how you shop forever.
+**The biggest number on a protein tub is often the least useful one.** "30g of protein!" means little until you know how big the scoop is, what it costs and what else is in there.
 
-Walking down the supplement aisle at Chemist Warehouse or browsing online, you're bombarded with promises: "Premium whey isolate!" "Grass-fed New Zealand protein!" "Lab-tested purity!" 
+You don't need a lab to shop smarter. You need two minutes with the back of the tub. Here is what to look for, whether you buy at the supermarket, a chemist or online.
 
-But how many of these claims are actually true?
+## Trick 1: The Giant Scoop
 
-We partnered with an independent Auckland lab to test 12 of New Zealand's most popular protein powders for actual protein content, heavy metal contamination, amino acid profiles, and yes - taste.
+A powder can claim more protein simply by using a bigger serve. Compare the **per 100g** column instead.
 
-**What we found will shock you.**
+**Protein per 100g ÷ 100 = how much of the powder is protein.**
 
-## The $80 "Premium" Brand That Failed Basic Quality Tests
+- **Around 80-90g per 100g:** typical of an isolate
+- **Around 70-80g per 100g:** typical of a concentrate or blend
+- **Well below 60g per 100g:** closer to a shake mix or mass gainer, with a lot of added carbs or fat
 
-Let's start with the biggest disappointment: A premium whey isolate sold at health stores across NZ for $79.99.
+These are general guides. Flavoured powders sit a little lower than unflavoured ones.
 
-**Advertised:** 28g protein per serve  
-**Lab Result:** 19.2g protein per serve  
-**Heavy Metals:** Above safe limits for lead  
-**Our Verdict:** Avoid completely
+## Trick 2: The Cheap Tub That Isn't
 
-This expensive powder failed on every metric. Not only did it contain 32% less protein than claimed, but lead levels were concerning enough that we reported it to MPI.
+Price per tub tells you nothing. Work out the **cost per 25g of protein**:
 
-*"This is exactly why independent testing matters,"* says sports nutritionist Dr. Mark Stevens. *"Fancy packaging and premium pricing mean nothing if the product doesn't deliver."*
+**Price ÷ (tub weight in grams × protein per 100g ÷ 100) × 25**
 
-## The Surprising Winner: A $35 Kiwi Brand
+Two made-up tubs show why it matters:
 
-While expensive imports disappointed, a relatively unknown New Zealand brand dominated our testing:
+- **Tub A:** $50 for 1kg at 80g protein per 100g = **$1.56** per 25g of protein
+- **Tub B:** $42 for 1kg at 55g protein per 100g = **$1.91** per 25g of protein
 
-**Local Grass-Fed Whey Brand**
-- **Protein accuracy:** 102% of claimed amount
-- **Heavy metals:** Undetectable
-- **Amino acid profile:** Complete and optimal
-- **Taste score:** 8.7/10
-- **Price:** $34.99 at major supermarkets
+The "cheaper" tub costs more for what you are buying.
 
-Made from Waikato dairy farms, this powder not only met all claims but exceeded them. The grass-fed source showed higher levels of beneficial CLA (conjugated linoleic acid) compared to imported alternatives.
+## Trick 3: Amino Acids Padding the Number
 
-## The Complete Results: All 12 Brands Tested
+Cheap amino acids such as **glycine** and **taurine** contain nitrogen. Standard protein tests measure nitrogen, so adding them can push up the protein figure without adding much useful protein. It's known as amino spiking.
 
-### 🏆 TOP TIER (Buy These)
-1. **Local NZ Grass-Fed Brand** - $34.99
-   - Protein accuracy: 102%
-   - Clean ingredients, great taste
-   
-2. **Optimum Nutrition Gold Standard** - $89.99
-   - Protein accuracy: 98%
-   - Industry standard for good reason
+**What to do:** read the ingredients. Be wary if glycine, taurine or creatine sit near the top of a product sold as plain protein. Creatine is useful, but buy it separately so you know the dose.
 
-3. **Musashi P30** - $44.99 (Chemist Warehouse)
-   - Protein accuracy: 96%
-   - Good value, widely available
+## Trick 4: The "Proprietary Blend"
 
-### ⚠️ MIDDLE TIER (Okay Options)
-4. **Body Science BSc True WPI** - $69.99
-5. **Dymatize ISO100** - $79.99
-6. **Switch Nutrition Whey** - $39.99
+A blend that lists ingredients without amounts hides how much of each you get. "Whey protein blend (isolate, concentrate)" could be almost all concentrate.
 
-### 🚫 AVOID THESE
-7. **Premium Import Brand** - $79.99
-   - Only 68% of claimed protein
-   - Heavy metal contamination
-   
-8. **Cheap Import Option** - $25.99
-   - Protein content: 71% of claims
-   - Artificial fillers detected
+**What to do:** ingredients are listed from most to least by weight. If isolate matters to you, it should come first.
 
-9. **"Natural" Premium Brand** - $89.99
-   - Protein: 74% of claims
-   - Contains undisclosed artificial sweeteners
+## Trick 5: "Isolate" as a Magic Word
 
-## What We Actually Tested (Our Methodology)
+Isolate is more filtered, so it usually has less lactose and slightly more protein. If milk upsets your stomach, it can be worth paying for. If not, **concentrate does the same job for less**.
 
-Each powder underwent rigorous analysis:
+## Trick 6: "Tested" Without Saying By Whom
 
-**Protein Content Analysis**
-- Independent lab testing using Kjeldahl method
-- Compared actual vs claimed protein per serve
-- Tested amino acid completeness
+"Lab tested" can mean almost anything. Better signs:
 
-**Heavy Metal Screening**
-- Tested for lead, mercury, cadmium, arsenic
-- Compared against international safety standards
-- Two were above acceptable limits
+- A named independent programme, such as **Informed Sport** or **NSF Certified for Sport**
+- A batch number you can look up
+- A company that sends test results when you ask
 
-**Taste Testing**
-- 25-person blind taste panel
-- Mixed with water only (no flavoring)
-- Scored on taste, texture, mixability
+This matters most if you compete in a drug-tested sport. No certificate is a full guarantee, but a batch-tested product lowers your risk.
 
-## The Hidden Dangers We Found
+## Trick 7: Selling You Something You Don't Need
 
-Three brands contained heavy metals above safe levels for daily consumption. While acute toxicity is unlikely, long-term exposure could pose health risks.
+Most gym-goers do well on about **1.6g of protein per kg of bodyweight a day**. A [review of 49 studies](https://pubmed.ncbi.nlm.nih.gov/28698222/) found muscle gains levelled off around there.
 
-**Most concerning finding:** Two "premium" brands contained undisclosed artificial sweeteners despite being labeled "natural" or "clean."
+For a 75kg person that's about 120g. A normal Kiwi day can get you close:
 
-## Where to Buy the Winners in NZ
+- **3 eggs at breakfast:** about 19g
+- **Small (95g) tin of tuna at lunch:** about 15-20g
+- **200g of Greek yoghurt:** about 10-20g, depending on the brand
+- **150g of cooked chicken or lean mince at dinner:** about 40-45g
 
-**Local Grass-Fed Winner:**
-- Major supermarkets nationwide
-- Independent health stores
-- Often on special for under $30
+That is roughly 85-105g before counting bread, oats, milk or beans. **Powder is a convenience, not a requirement.**
 
-**Optimum Nutrition Gold Standard:**
-- Chemist Warehouse (best price)
-- Most supplement stores
-- Online retailers
+## Your Two-Minute Checklist
 
-**Musashi P30:**
-- Chemist Warehouse exclusive
-- Often on special for $39.99
+- Is there at least 70g of protein per 100g?
+- What is the cost per 25g of protein?
+- Is a real protein source first in the ingredients?
+- Are all the amounts listed?
+- Is there a named independent tester?
+- Can you buy a small bag first to check the taste?
 
-## The Bottom Line: What Should You Buy?
-
-**Best Overall:** Local NZ Grass-Fed Brand ($34.99)
-- High quality, great price, supports local business
-
-**Premium Option:** Optimum Nutrition Gold Standard ($89.99)
-- If money's no object, this is consistently excellent
-
-**Budget Pick:** Musashi P30 ($44.99)
-- Good quality at a fair price, widely available
-
-## Red Flags to Watch For
-
-When shopping for protein powder, avoid products that:
-- Make unrealistic muscle-building claims
-- Don't list exact ingredient amounts
-- Use proprietary blends to hide contents
-- Are significantly cheaper than competitors
-- Have no third-party testing certificates
-
-## Calculate What You Really Need
-
-Before buying any protein powder, most active adults need 1.6-2.2g protein per kg of body weight. A 75kg person needs 120-165g daily - easily achievable through food alone.
-
-Many Kiwis are already getting enough protein from whole foods and don't need supplements at all.
-
-**Ready to optimize your nutrition? Use our [macro calculator](/calculators/macro/) to determine your protein needs and build a meal plan that works for your goals and budget.**
+Check with your GP or pharmacist before using supplements if you are pregnant, have kidney disease or take regular medication.
 
 ## TLDR
 
-• **Local NZ grass-fed brand wins overall**: $35 price, 102% protein accuracy, undetectable heavy metals, great taste
-• **Expensive doesn't mean quality**: $80 premium brand contained only 68% of claimed protein plus heavy metal contamination
-• **Shop smart for supplements**: Supermarkets are 40-60% more expensive than Chemist Warehouse or online retailers
-• **Check for third-party testing**: Many brands make false claims about protein content and purity
-• **Most people don't need protein powder**: 1.6-2.2g per kg body weight easily achievable through whole foods
+• **Ignore protein per scoop**: Compare protein per 100g, because serving sizes vary
+• **Work out the real price**: Cost per 25g of protein beats cost per tub
+• **Read the ingredients**: Watch for added glycine or taurine and blends with no amounts
+• **Concentrate is fine for most people**: Pay for isolate mainly if lactose bothers you
+• **You may not need it**: About 1.6g of protein per kg a day is achievable with normal food
+
+## The Bottom Line
+
+The best protein powder is the cheapest one with a clear label that you'll actually drink. Start by finding out how much protein you need with our [macro calculator](/calculators/macro/), count what you already eat, and only buy powder to fill the gap.
+
+**What's the worst protein powder you've ever bought?**
     `,
-    tags: ["protein powder", "supplements", "New Zealand", "comparison", "review", "lab testing"],
+    tags: ["protein powder", "supplements", "New Zealand", "buying guide", "nutrition labels"],
     featured: true,
-    metaTitle: "NZ Protein Powder Test Results | 12 Brands Lab Tested",
-    metaDescription: "Independent lab testing of 12 popular NZ protein powders reveals shocking results. Which $80 premium brand failed quality tests? Full comparison guide."
+    metaTitle: "NZ Protein Powder Guide: 7 Label Tricks to Check",
+    metaDescription: "How to compare protein powders in New Zealand: protein per 100g, real cost per serve, amino spiking and testing. A two-minute label checklist."
   },
   {
     id: 12,
-    title: "The 5-Minute Metabolism Hack That Burns 300 Extra Calories Daily",
-    slug: "5-minute-metabolism-hack-burns-300-calories-daily",
+    title: "The 5-Minute Metabolism Hack Is a Myth. Do the Workout Anyway",
+    slug: "5-minute-workout-metabolism-myth",
     category: "Weight Loss",
-    author: "Coach Mike Thompson",
+    author: "6Pack NZ Team",
     publishDate: "2025-01-24",
+    updatedDate: "2027-01-01",
     readTime: "4 min",
     image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=400&fit=crop&fm=webp&q=85",
-    excerpt: "This scientifically-proven morning routine takes just 5 minutes but can boost your metabolism by up to 15% all day. Used by NZ Olympic athletes.",
+    excerpt: "No five-minute workout burns 300 extra calories a day. Here is the honest maths, what five hard minutes can do, and a routine to try.",
     content: `
-# The 5-Minute Metabolism Hack That Burns 300 Extra Calories Daily
+# The 5-Minute Metabolism Hack Is a Myth. Do the Workout Anyway
 
-🔗 **[Jump to Summary](#tldr)** - Get the key steps in 30 seconds
+🔗 **[Jump to Summary](#tldr)** - Get the key points in 30 seconds
 
-**What if I told you that 5 minutes could change your entire day?**
+**No five-minute workout will burn 300 extra calories a day.** You have probably seen the claim. The maths doesn't come close.
 
-This isn't another fad or quick fix. This is a scientifically-proven morning protocol that New Zealand Olympic athletes use to boost their metabolism by 15% for the entire day.
+But five hard minutes can still be worth your time, for a better reason than calories. Here is what it really does, and a routine to try.
 
-The best part? You can do it in your living room, no equipment required.
+## The Honest Calorie Maths
 
-## The Science: Why This Works
+Hard bodyweight exercise burns roughly 8 times as much energy as sitting still. For an 80kg person, that works out like this:
 
-When you perform high-intensity exercise first thing in the morning, your body experiences something called EPOC (Excess Post-Exercise Oxygen Consumption). 
+- **During the workout:** about 55 calories
+- **The afterburn:** about 3-8 calories
+- **Total:** around 60 calories, or about half a banana
 
-**Translation:** Your metabolism stays elevated for hours after you finish exercising.
+These are estimates, but even a generous version lands nowhere near 300.
 
-A 2019 study published in the Journal of Sports Medicine found that participants who performed a 5-minute high-intensity circuit burned an additional 280-320 calories throughout the day compared to those who didn't exercise.
+## What About the "Afterburn"?
 
-*"The magic happens in the first 30 seconds,"* explains exercise physiologist Dr. Emma Foster. *"Your body thinks it's in survival mode and cranks up the metabolic furnace."*
+The afterburn is real. Your body uses extra oxygen after hard exercise while it recovers. It's just small.
 
-## The 5-Minute Protocol: Exactly What to Do
+A [review of the research](https://pubmed.ncbi.nlm.nih.gov/17101527/) found that even in studies where it lasted for hours, the afterburn made up only **6-15% of the workout's energy cost**. Six to fifteen percent of a five-minute workout isn't much.
 
-**Perform each exercise for 45 seconds, rest for 15 seconds:**
+**Be wary of anyone selling a workout on afterburn alone.**
 
-### Exercise 1: Explosive Squats (0:00-0:45)
-- Drop into squat position
-- Explode up as high as possible
-- Land softly, immediately drop into next squat
-- **Key:** Maximum effort, not maximum reps
+## So Why Bother?
 
-### Exercise 2: Push-Up Burpees (1:00-1:45)
-- Push-up position
-- Perform push-up
-- Jump feet to hands
-- Jump up with arms overhead
-- **Modification:** Step feet in instead of jumping
+Because short, hard efforts can improve your fitness.
+A [2025 review of 11 trials](https://pmc.ncbi.nlm.nih.gov/articles/PMC12354995/) looked at bouts of five minutes or less, done at least twice a day on three or more days a week. Inactive adults got fitter. Their body composition didn't change in a way the researchers could detect.
 
-### Exercise 3: Mountain Climber Sprints (2:00-2:45)
-- Plank position
-- Alternate bringing knees to chest as fast as possible
-- Keep hips level
-- **Think:** Running in place horizontally
+Five minutes also:
 
-### Exercise 4: Jumping Jacks (3:00-3:45)
-- Classic jumping jacks
-- Full range of motion
-- Arms overhead, feet wide
-- **Focus:** Speed and intensity over perfect form
+- Needs no gym, gear or travel
+- Is hard to talk yourself out of
+- Breaks up a day of sitting
+- Can lead to longer sessions once the habit sticks
 
-### Exercise 5: High Knees (4:00-4:45)
-- Run in place
-- Drive knees up to waist level
-- Pump arms vigorously
-- **Goal:** Get heart rate absolutely maxed out
+## The 5-Minute Routine
 
-## Why It Must Be First Thing in the Morning
+Do each move for **45 seconds, then rest for 15 seconds**. Warm up first with two minutes of easy marching and arm circles.
 
-**Timing is everything.** This protocol works because:
+### Move 1: Squats
+Sit back and down, then stand up fast. Add a jump if your knees are happy with it.
 
-1. **Fasted State:** Your glycogen stores are depleted from sleeping
-2. **Hormonal Advantage:** Cortisol and growth hormone are naturally elevated
-3. **Temperature:** Your body temperature is lowest, maximizing the thermal effect
-4. **Mental State:** No decision fatigue to talk yourself out of it
+### Move 2: Burpees
+Step or jump your feet back, then forward, and stand tall. Add a push-up to make it harder.
 
-Research from Auckland University of Technology found the metabolic boost was 23% higher when performed within 30 minutes of waking versus later in the day.
+### Move 3: Mountain Climbers
+From a plank, drive your knees towards your chest. Keep your hips level.
 
-## Real Results from 100 Kiwis
+### Move 4: Jumping Jacks
+Step side to side instead if you need a low-impact option or have neighbours downstairs.
 
-We tested this protocol with 100 New Zealanders over 4 weeks:
+### Move 5: High Knees
+Run on the spot and pump your arms. March if running hurts.
 
-**Average Results:**
-- **Extra calories burned daily:** 294
-- **Weight loss over 4 weeks:** 1.8kg
-- **Energy increase (1-10 scale):** +3.2 points
-- **Sleep quality improvement:** 78% reported better sleep
+## How Hard Should It Be?
 
-**Sarah from Wellington:** *"I was skeptical but after 2 weeks, my Fitbit showed I was burning 300+ more calories daily. I've lost 3kg without changing my diet."*
+Aim for about 8 out of 10. You should be puffing and only able to speak a few words at a time.
 
-**Mike from Auckland:** *"The energy boost lasts all day. I don't need my 3pm coffee anymore."*
+**New to exercise?** Start with 20 seconds of work and 40 seconds of rest, and use the low-impact versions. Add five seconds of work each week.
 
-## Modifications for Every Fitness Level
+**Talk to your GP first** if you have a heart condition, get chest pain, are pregnant or haven't exercised in a long time. Stop if you feel chest pain, faint or dizzy.
 
-### Beginner Version (Build Up Gradually)
-- Week 1: 30 seconds work, 30 seconds rest
-- Week 2: 35 seconds work, 25 seconds rest  
-- Week 3: 40 seconds work, 20 seconds rest
-- Week 4: Full protocol (45 seconds work, 15 seconds rest)
+## Does It Have to Be in the Morning?
 
-### Advanced Version (For Athletes)
-- Add resistance: weighted vest or dumbbells
-- Increase work time to 50 seconds
-- Decrease rest to 10 seconds
-- Add a 6th exercise: Burpee box jumps
+No. Morning suits some people because nothing has had a chance to get in the way. There is no special fat-burning window you will miss. **The best time is the one you'll stick to.**
 
-### Injury-Friendly Options
-- Replace jumps with step-ups
-- Modify push-ups to knee push-ups
-- Wall sits instead of explosive squats
-- Marching in place instead of high knees
+On a dark July morning in Invercargill, that may well be lunchtime.
 
-## The #1 Mistake That Kills Results
+## What Actually Moves the Scale
 
-**Going too easy.** This isn't a warm-up or gentle morning movement.
+If fat loss is your goal, five minutes of exercise won't do it alone. These matter more:
 
-By the end of 5 minutes, you should be:
-- Breathing heavily
-- Sweating
-- Heart rate above 85% max
-- Feeling like you couldn't do another round
+- **Food:** a daily deficit of 300-500 calories is realistic through meals. Find your maintenance level with our [TDEE calculator](/calculators/bmr/tdee-calculator/)
+- **Walking:** 30-45 minutes most days burns far more than five hard minutes
+- **Lifting:** two to four sessions a week helps you keep muscle while you lose fat
+- **Sleep:** it's easier to eat well when you aren't exhausted
 
-*"If you can easily hold a conversation afterward, you're not working hard enough,"* says performance coach Lisa Chen.
-
-## When You'll See Results
-
-**Immediate (Day 1):**
-- Increased energy and alertness
-- Better mood and mental clarity
-- Sense of accomplishment
-
-**Week 1:**
-- Improved sleep quality
-- Less afternoon energy crashes
-- Clothes feeling slightly looser
-
-**Week 2-4:**
-- Noticeable weight loss (1-2kg)
-- Improved fitness for daily activities
-- Strong habit formation
-
-## Why This Beats an Hour at the Gym
-
-**Time Efficiency:** 5 minutes vs 60+ minutes
-**Convenience:** No gym, no equipment, no excuses
-**Sustainability:** Easy to maintain long-term
-**Metabolic Impact:** Higher calorie burn per minute
-**Consistency:** Harder to skip when it's only 5 minutes
+Our guide on [how to get a six pack](/how-to-get-a-six-pack/) puts these together in a weekly plan.
 
 ## Your 4-Week Challenge
 
-**Week 1:** Build the habit - focus on consistency over intensity
-**Week 2:** Increase intensity - push yourself harder
-**Week 3:** Perfect your form - maximize each movement
-**Week 4:** Test your progress - time a full effort round
-
-## The Bottom Line
-
-Five minutes. That's less time than you spend scrolling social media before getting out of bed.
-
-This isn't about perfection - it's about showing up for yourself every single morning. Some days you'll crush it, some days you'll barely get through it. Both count.
-
-**The only workout you'll regret is the one you don't do.**
-
-**Ready to start? Set your alarm 5 minutes earlier tomorrow. Your future self will thank you.**
-
-*Want to maximize your results? Calculate your exact calorie needs with our [BMR calculator](/calculators/bmr/) and see how this morning routine fits into your daily burn.*
+- **Week 1:** three days, easy versions
+- **Week 2:** four days, same versions
+- **Week 3:** four days, harder versions of two moves
+- **Week 4:** five days, then count your reps in each round and compare with week 1
 
 ## TLDR
 
-• **Morning HIIT boosts metabolism 15% all day**: 5-minute high-intensity circuit creates EPOC effect lasting hours
-• **Timing is critical**: Must be performed within 30 minutes of waking for maximum metabolic boost
-• **Maximum effort required**: Each 45-second interval should be 8-10/10 intensity - you should be breathless
-• **Simple bodyweight exercises**: Explosive squats, burpee push-ups, mountain climbers, jumping jacks, high knees
-• **Results within 1-2 weeks**: Participants burned average 294 extra calories daily and lost 1.8kg in 4 weeks
+• **The 300-calorie claim is false**: Five hard minutes burns roughly 60 calories for an 80kg person
+• **Afterburn is small**: It adds about 6-15% to the energy cost of a workout
+• **Fitness is the real benefit**: Short, hard efforts can improve fitness in inactive people
+• **Any time of day works**: Pick the time you will stick to
+• **For fat loss, start with food**: Add walking, lifting and sleep
+
+## The Bottom Line
+
+Five minutes won't melt fat, and anyone who says so is selling something. It will get you moving and puffing, and it may be the start of a habit. That's a good deal for five minutes.
+
+**Be honest: have you ever fallen for a "metabolism hack"?**
     `,
-    tags: ["metabolism", "morning routine", "weight loss", "HIIT", "calorie burn", "EPOC"],
+    tags: ["metabolism", "fat loss myths", "HIIT", "home workout", "afterburn", "EPOC"],
     featured: true,
-    metaTitle: "5-Minute Morning HIIT Workout",
-    metaDescription: "Scientifically-proven 5-minute morning routine boosts metabolism 15% all day. Used by NZ Olympic athletes. Burn 300+ extra calories daily."
+    metaTitle: "5-Minute Workout: Does It Boost Your Metabolism?",
+    metaDescription: "Can a 5-minute workout burn 300 extra calories a day? No. See the honest maths on afterburn, what short workouts do well and a routine to try at home."
   },
   {
     id: 13,
-    title: "New World vs Woolworths vs Pak'nSave: Which NZ Supermarket Has Best Gym Food?",
+    title: "New World vs Woolworths vs Pak'nSave: Which Is Best for Gym Food?",
     slug: "new-world-vs-woolworths-vs-paknsave-best-nz-supermarket-gym-food",
     category: "Nutrition",
-    author: "Nutritionist Emma Jones",
+    author: "6Pack NZ Team",
     publishDate: "2025-01-23",
-    readTime: "5 min",
+    updatedDate: "2027-01-01",
+    readTime: "4 min",
     image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=400&fit=crop&fm=webp&q=85",
-    excerpt: "We compared prices, quality, and selection of 50 fitness foods across all three major NZ supermarkets. The winner might surprise you.",
+    excerpt: "Being loyal to one supermarket may cost you more than $250 a year. See which NZ chain is cheapest and how to compare the price of protein.",
     content: `
-# New World vs Woolworths vs Pak'nSave: Which NZ Supermarket Has Best Gym Food?
+# New World vs Woolworths vs Pak'nSave: Which Is Best for Gym Food?
 
-🔗 **[Jump to Summary](#tldr)** - Get the key findings in 30 seconds
+🔗 **[Jump to Summary](#tldr)** - Get the key points in 30 seconds
 
-**I spent 6 weeks comparing 50 fitness foods across all three major New Zealand supermarkets. The results will change where you shop.**
+**If you're loyal to one supermarket, it may be costing you more than $250 a year.** That's roughly the gap Consumer NZ found between the cheapest chain and its rivals, even for shoppers with a loyalty card.
 
-As someone who meal preps religiously and tracks every macro, I was frustrated by constantly switching between supermarkets to find the best deals on fitness foods.
+When you eat a lot of chicken, eggs, oats and yoghurt, where you shop matters. Here is what the independent numbers say, and how to cut the cost of eating for the gym.
 
-So I decided to settle this once and for all: Which of New Zealand's three major supermarket chains is actually best for gym-goers and fitness enthusiasts?
+## The Price Winner: Pak'nSave
 
-**The answer isn't what you'd expect.**
+In 2026, [Consumer NZ tracked a basket of 16 grocery items](https://www.consumer.org.nz/shopping/supermarkets/what-s-the-cheapest-supermarket) online for eight weeks in Auckland, Wellington, Christchurch and Dunedin.
 
-## The Great NZ Supermarket Showdown
+- **Pak'nSave was cheapest in all four cities**, at an average of $84.38
+- **New World and Woolworths cost about $5 a week more** for loyalty members
+- **New World cost much more without a card**
 
-I compared 50 essential fitness foods across all three chains in five categories:
-- **Protein sources** (chicken, fish, eggs, dairy)
-- **Complex carbs** (oats, rice, sweet potato)
-- **Healthy fats** (nuts, avocado, oils)
-- **Supplements** (protein powder, vitamins)
-- **Fresh produce** (vegetables, fruits)
+It was a general grocery basket, not a gym one, and prices vary by store and week. But it's a much better guide than one person's receipt.
 
-Each item was evaluated on price, quality, variety, and availability.
+**The takeaway:** if you have a Pak'nSave nearby, start there. If you don't, get the free loyalty card before you shop at New World or Woolworths.
 
-## Protein Sources: The Foundation of Gains
+## When the Other Two Make Sense
 
-### Winner: Pak'nSave 🏆
+**Cheapest on average doesn't mean cheapest for you.**
 
-**Chicken Breast (per kg):**
-- Pak'nSave: $10.99 (often $8.99 on special)
-- New World: $13.99 (premium quality)
-- Woolworths: $12.49
+**Choose New World or Woolworths if:**
+- Pak'nSave is a long drive away, because petrol eats a $5 saving quickly
+- The protein you buy most is on a good special that week
+- You order online and it stops you buying snacks on impulse
 
-**Free-Range Eggs (dozen):**
-- Pak'nSave: $6.99
-- New World: $8.49
-- Woolworths: $7.99
+**Choose Pak'nSave if:**
+- You buy in bulk and have freezer space
+- You'd rather not juggle cards, points and member prices
 
-**Greek Yogurt (1kg):**
-- Pak'nSave: $8.49 (Anchor)
-- New World: $9.99 (same brand)
-- Woolworths: $8.99
+## Compare Protein the Smart Way
 
-**Why Pak'nSave wins:** Consistently cheapest prices, bulk buying options, and frequent specials on protein staples. Their no-frills approach means savings go directly to customers.
+Price per kg can fool you, because foods contain different amounts of protein. Compare the **cost per 25g of protein** instead:
 
-*"I save about $20-25 per week on protein alone shopping at Pak'nSave,"* says Auckland bodybuilder Mike Chen.
+**Price per 100g ÷ grams of protein per 100g × 25**
 
-## Complex Carbs: Fuel for Performance
+Here is an example with made-up prices:
 
-### Winner: Pak'nSave 🏆
+- **Chicken breast** at $1.50 per 100g with 23g protein = **$1.63**
+- **Canned tuna** at $1.40 per 100g drained with 25g protein = **$1.40**
+- **Greek yoghurt** at $0.80 per 100g with 6g protein = **$3.33**
 
-**Rolled Oats (1kg):**
-- Pak'nSave: $3.49 (Uncle Tobys)
-- New World: $4.29 (Uncle Tobys)
-- Woolworths: $3.99
+Put this week's real prices into the formula. It takes a minute, and the result often isn't what you'd expect.
 
-**Brown Rice (2kg):**
-- Pak'nSave: $4.49 (SunRice)
-- New World: $5.99 (SunRice)
-- Woolworths: $5.29
+## The Gym Food Shopping List
 
-**Sweet Potato (per kg):**
-- Pak'nSave: $3.79
-- New World: $4.99 (but better quality)
-- Woolworths: $4.49
+These are good value at any of the three:
 
-**The verdict:** Pak'nSave dominates on price, New World offers premium quality, Woolworths sits in the middle for both.
+### Protein
+- Eggs
+- Chicken thighs or a whole chicken, usually cheaper than breast
+- Lean mince
+- Canned tuna or salmon
+- Cottage cheese and high-protein yoghurt
+- Dried or canned lentils and chickpeas
+- Tofu
 
-## Healthy Fats: Don't Fear the Fat
+### Carbs
+- Rolled oats
+- Rice, in the biggest bag you will use
+- Potatoes and kūmara in season
+- Wholegrain bread
 
-### Winner: New World 🏆
+### Fruit and Veges
+- Frozen mixed veges, berries and spinach
+- Cabbage, carrots and onions
+- Whatever is in season
 
-**Avocados (each):**
-- Pak'nSave: $2.79
-- New World: $2.49 (premium quality)
-- Woolworths: $2.69
+## Five Ways to Cut the Bill
 
-**Olive Oil (500ml, extra virgin):**
-- Pak'nSave: $7.49
-- New World: $8.99 (better brands available)
-- Woolworths: $8.29
+**1. Go for home brands on basics.** Oats, rice, frozen veges and canned beans are easy swaps. Compare the labels and you'll often find little difference.
 
-**Mixed Nuts (400g):**
-- Pak'nSave: $11.99
-- New World: $13.49 (premium selection)
-- Woolworths: $12.49
+**2. Use the unit price.** The small print per 100g or per kg shows when the "value" pack isn't.
 
-**Why New World wins:** Best quality avocados that last longer, premium oil selection, and their deli section offers fresh nuts. Sometimes paying slightly more delivers better value.
+**3. Don't trust a special.** A yellow ticket doesn't always mean a low price. Learn the normal price of the five things you buy most.
 
-## Supplements: The Expensive Extras
+**4. Freeze protein.** When chicken or mince is properly cheap, buy two or three packs and freeze them flat in meal-sized bags.
 
-### Winner: None (Shop Elsewhere)
+**5. Use a price comparison tool.** [Consumer NZ has reviewed three](https://consumer.org.nz/shopping/supermarkets/the-3-best-grocery-price-comparison-tools-in-new-zealand): Grocer.nz, Grosave and Price Pulse.
 
-All three supermarkets are expensive for supplements:
+## What About Protein Powder?
 
-**Whey Protein (1kg):**
-- Pak'nSave: $55-79 (basic selection)
-- New World: $65-99 (premium brands)
-- Woolworths: $49-89 (moderate range)
-
-**Creatine (300g):**
-- Pak'nSave: $42.99
-- New World: $45.99
-- Woolworths: $39.99
-
-**The reality:** You're paying 40-60% more than Chemist Warehouse or online retailers. All three supermarkets lose badly on supplements.
-
-## Fresh Produce: The Quality Test
-
-### Winner: New World 🏆
-
-This was the biggest surprise. After testing produce quality over 6 weeks:
-
-**Broccoli freshness:** New World lasted 6-8 days vs Pak'nSave 4-6 days vs Woolworths 5-7 days
-**Spinach quality:** New World had least wilting, best color retention
-**Banana ripeness:** New World offers best variety of ripeness levels
-
-**Price comparison (per kg):**
-- Broccoli: Pak'nSave $4.99, New World $6.49, Woolworths $5.99
-- Spinach: Pak'nSave $11.99, New World $14.99, Woolworths $13.49
-- Bananas: Pak'nSave $3.49, New World $4.29, Woolworths $3.99
-
-*"New World produce consistently lasts 2-3 days longer than other supermarkets,"* notes Wellington trainer Sarah Kim.
-
-## The Hidden Costs: What They Don't Tell You
-
-### Loyalty Programs Compared
-
-**Pak'nSave (No Loyalty Program):**
-- No points, no complexity
-- Just consistently low prices
-- What you see is what you get
-
-**New World (Clubcard):**
-- Points system (1 point per $1)
-- 1000 points = $15 reward
-- Regular bonus point offers
-
-**Woolworths (Everyday Rewards):**
-- Points system (2000 points = $10)
-- More frequent smaller rewards
-- Better app integration
-
-**Winner:** Pak'nSave's no-nonsense approach often beats the others even without rewards.
-
-## Store Brand Showdown
-
-### Pams vs Woolworths Macro vs New World Own Brand
-
-**Pams (Pak'nSave):**
-- Greek yogurt: Basic but decent, cheapest option
-- Frozen vegetables: Good quality, best value
-- Canned tuna: Comparable to name brands at 40% less
-
-**Woolworths Macro:**
-- Protein bars: Actually decent, half the price of name brands
-- Nuts and seeds: Good quality, better packaging
-- Quinoa: Identical to expensive brands
-
-**New World Own Brand:**
-- Premium quality across range
-- Higher prices but better ingredients
-- Best for those wanting quality over savings
-
-**Verdict:** Pams wins on value, Macro best for fitness products, New World for quality.
-
-## Regional Differences Matter
-
-**Auckland:** Pak'nSave cheapest, New World best quality, competition keeps prices reasonable
-**Wellington:** New World dominates premium locations, Pak'nSave in suburbs for value
-**Christchurch:** Post-earthquake rebuilds mean newer, better-stocked stores across all chains
-**Hamilton:** Pak'nSave excellent for bulk buying, New World for premium produce
-**Smaller towns:** Usually only one or two chains, less competition = higher prices
-
-## The Meal Prep Basket Test
-
-I created identical meal prep shopping lists for one week:
-
-**Pak'nSave Total:** $118.67
-- 2kg chicken breast
-- 1kg brown rice
-- 2kg sweet potato
-- Dozen eggs
-- Greek yogurt (1kg)
-- Mixed vegetables (2kg frozen)
-- Olive oil
-
-**New World Total:** $147.23
-- Same items, premium quality where available
-
-**Woolworths Total:** $132.45
-- Same items, same brands where possible
-
-**Savings:** $13.78 per week ($716 per year) shopping at Pak'nSave vs Woolworths
-**Premium cost:** $28.56 per week ($1,485 per year) extra for New World quality
-
-## Special Mentions: Hidden Gems
-
-### Pak'nSave Unique Finds:
-- **Bulk bins:** Rice, oats, nuts by the scoop
-- **End-of-day meat specials:** 50% off quality protein
-- **Massive pack sizes:** 5kg rice, 2L yogurt containers
-
-### New World Exclusive Finds:
-- **Premium deli section:** Fresh prepared meals with macros listed
-- **Organic selection:** Best range of organic produce
-- **Butchery service:** Custom cuts, quality advice
-
-### Woolworths Exclusive Finds:
-- **Macro brand:** Best fitness-focused store brand
-- **Free-from section:** Superior gluten-free and allergen options
-- **Online shopping:** Best app and delivery service
-
-## The Final Verdict
-
-**It depends on your priorities:**
-
-### **For Budget-Conscious Fitness Enthusiasts: Pak'nSave** ✅
-- Cheapest protein sources (your biggest expense)
-- Best bulk buying options
-- No-nonsense pricing
-- Greatest annual savings ($700+ vs others)
-
-### **For Quality-Focused Athletes: New World** ✅
-- Best produce quality and freshness
-- Premium protein options
-- Excellent deli and butchery services
-- Worth the extra cost for serious competitors
-
-### **For Convenience Seekers: Woolworths** ✅
-- Best loyalty program and app
-- Good middle-ground pricing
-- Excellent Macro fitness brand
-- Superior online shopping experience
-
-## Money-Saving Strategies for All Three Stores
-
-### Pak'nSave Hacks:
-- Shop end-of-day for 50% off meat specials
-- Bring your own bags (they don't provide free ones)
-- Use bulk bins for exact quantities needed
-- Check for damaged packaging discounts
-
-### New World Hacks:
-- Join Clubcard for regular bonus point events
-- Shop their weekly "Amazing Deals" specials
-- Use their butchery service for custom cuts
-- Check their premium range during sales
-
-### Woolworths Hacks:
-- Check the app for personalised offers
-- Shop their "Price Dropped" section
-- Use click & collect to avoid impulse buys
-- Stack specials with Everyday Rewards bonus point events
-
-## The Bottom Line
-
-**For serious fitness enthusiasts:** Pak'nSave for budget, New World for quality
-**For casual gym-goers:** Woolworths offers the best all-around experience  
-**For supplements:** Skip all three, shop Chemist Warehouse or online
-
-**My weekly routine:** Main shop at Pak'nSave for staples, New World for fresh produce, Woolworths for convenience items.
-
-**The real winner?** Your wallet and health when you shop smart across all three stores.
-
-*Ready to optimize your nutrition budget? Use our [macro calculator](/calculators/macro/) to determine exactly what foods you need, then apply these shopping strategies to save hundreds per year.*
+Supermarkets sell it, but don't assume it's good value. Check the cost per 25g of protein against a chemist and an online store before you buy. Our [protein powder buying guide](/articles/nz-protein-powder-buying-guide/) shows you how to read the label.
 
 ## TLDR
 
-• **Pak'nSave wins for budget fitness shopping**: Cheapest protein sources, saves $700+ annually vs competitors
-• **New World best for quality-focused athletes**: Premium produce lasts 2-3 days longer, excellent butchery service
-• **Woolworths ideal for convenience**: Best loyalty program, superior online shopping, good middle-ground pricing
-• **Skip supermarkets for supplements**: All three charge 40-60% more than Chemist Warehouse for protein powder
-• **Smart strategy**: Main shop at Pak'nSave for staples, New World for fresh produce, Woolworths for convenience
+• **Pak'nSave is cheapest on average**: Consumer NZ found it cheapest in all four cities it checked in 2026
+• **The gap is about $5 a week**: That's for loyalty members at New World and Woolworths, and New World costs much more without a card
+• **Compare cost per 25g of protein**: Price per kg can mislead you
+• **Buy home brands, frozen veges and bulk protein**: These save money at any store
+• **Check prices for what you buy**: Your own list matters more than an average basket
+
+## The Bottom Line
+
+Pak'nSave wins on price. But what you put in the trolley matters more than the sign over the door. Work out how much protein you need with our [macro calculator](/calculators/macro/), then buy the cheapest foods that get you there.
+
+**Which supermarket gets your money, and is it really the cheapest near you?**
     `,
     tags: ["supermarket comparison", "grocery shopping", "meal prep", "budget fitness", "New Zealand"],
     featured: false,
-    metaTitle: "Best NZ Supermarket for Gym Food: Prices Compared",
-    metaDescription: "We compared 50 fitness foods across all three major NZ supermarkets. Find out which is cheapest for protein, best for quality, and ideal for meal prep."
+    metaTitle: "Best NZ Supermarket for Gym Food and Protein",
+    metaDescription: "Which NZ supermarket is cheapest for gym food? What Consumer NZ found at Pak'nSave, Woolworths and New World, plus how to compare the cost of protein."
   },
   {
     id: 14,
-    title: "Why 90% of Kiwis Are Doing Push-Ups Wrong (And How to Fix It)",
-    slug: "why-90-percent-kiwis-doing-push-ups-wrong-how-fix",
+    title: "Your Push-Ups Are Probably Cheating You: 5 Mistakes to Fix",
+    slug: "push-up-mistakes-how-to-fix",
     category: "Strength Training",
-    author: "Personal Trainer Jake Wilson",
+    author: "6Pack NZ Team",
     publishDate: "2025-01-22",
+    updatedDate: "2027-01-01",
     readTime: "4 min",
     image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=400&fit=crop&fm=webp&q=85",
-    excerpt: "A biomechanics study of 500 New Zealanders revealed shocking form mistakes that reduce results by 60%. Here's the 30-second fix.",
+    excerpt: "Twenty sloppy push-ups can be easier than eight good ones. Film a set, check it against these five mistakes and fix them one at a time.",
     content: `
-# Why 90% of Kiwis Are Doing Push-Ups Wrong (And How to Fix It)
+# Your Push-Ups Are Probably Cheating You: 5 Mistakes to Fix
 
 🔗 **[Jump to Summary](#tldr)** - Get the key fixes in 30 seconds
 
-**The most common exercise in New Zealand is being done wrong by almost everyone.**
+**Twenty sloppy push-ups can be easier than eight good ones.** That's the problem. Half-depth reps and sagging hips let you count higher while your chest does less.
 
-Last year, we partnered with Auckland University of Technology to analyze the push-up form of 500 New Zealanders using motion capture technology.
+Film one set from the side on your phone. Then check it against these five mistakes.
 
-**The results were shocking:** 92% were making critical mistakes that reduced muscle activation by up to 60%.
+## Mistake 1: Stopping Halfway
 
-Even more concerning? Many were unknowingly setting themselves up for shoulder injuries.
+This is the easiest way to cheat without noticing. If your elbows only bend a little, you skip the hardest part of the rep.
 
-## The $50,000 Study That Changed Everything
+**The fix:** lower until your chest is about a fist's height from the floor, or touches it. Put a rolled-up towel under your chest as a target.
 
-Using the same motion capture technology that analyzes Olympic athletes, we tested push-up form across:
-- **200 gym members** (regular exercisers)
-- **150 weekend warriors** (occasional fitness)
-- **150 beginners** (new to exercise)
+**Can't get that low?** Raise your hands on a bench and do full reps there.
 
-**Every single group made the same fundamental mistakes.**
+## Mistake 2: Hands Too Wide
 
-*"I was amazed that even experienced gym-goers were doing push-ups incorrectly,"* says biomechanics researcher Dr. Lisa Chen. *"We're talking about people who've been exercising for years."*
+Many people spread their hands wide to "hit the chest more". The evidence points the other way.
+In a [small study of 12 men](https://pubmed.ncbi.nlm.nih.gov/27064571/), narrow and medium hand positions worked the main chest muscle more than a wide one. The narrow position also worked the triceps hardest.
 
-## The #1 Mistake That Kills Your Results
+**The fix:** start with your hands just outside your shoulders. Your forearms should be close to vertical at the bottom. Bring your hands in a little to work your triceps harder, as long as your wrists and elbows feel fine.
 
-**Hand placement is everything.** And 89% of people get it completely wrong.
+## Mistake 3: Elbows Flared Straight Out
 
-### What Most People Do (WRONG):
-- Hands directly under shoulders
-- Fingers pointing straight forward
-- Wide grip "for more chest activation"
+If you look like a capital T from above, your shoulders may take more strain than they need to.
 
-### What Actually Works (CORRECT):
-- Hands slightly forward of shoulders
-- Fingers angled 15-30 degrees outward
-- Moderate grip width (1.5x shoulder width)
+**The fix:** angle your elbows back so you look more like an arrow than a T. About 45 degrees from your body suits most people. Small differences are normal.
 
-**Why this matters:** Incorrect hand placement reduces chest muscle activation by 43% and increases shoulder stress by 78%.
+## Mistake 4: Sagging or Piking Your Hips
 
-### The 30-Second Hand Placement Fix:
+A push-up is a moving plank. When your hips drop, your lower back takes over. When they lift, the rep gets easier.
 
-1. **Start in plank position**
-2. **Move hands 2-3 inches forward** from directly under shoulders
-3. **Angle fingers outward** (like you're holding a beach ball)
-4. **Check width:** Your hands should form a triangle with your head
+**The fix:** squeeze your glutes and brace your stomach before you start. Your head, hips and heels should move together.
 
-*"This simple adjustment increased my push-up strength by 30% in just two weeks,"* reports Wellington lawyer Sarah Kim.
+## Mistake 5: Dropping and Bouncing
 
-## Mistake #2: The "Partial Rep" Epidemic
+Falling to the floor and bouncing out wastes half of the exercise.
 
-**94% of Kiwis aren't going low enough.**
+**The fix:** take about two seconds to lower. Pause briefly at the bottom. Push up hard.
 
-### What We Observed:
-- Average depth: 4-6 inches from chest to ground
-- **Required depth for full muscle activation:** Chest touches ground or hands
-- **Result:** Missing 40% of potential muscle growth
+## What About Your Shoulder Blades?
 
-### The Depth Test:
-Place a foam roller or pool noodle under your chest. If you can't touch it, you're not going low enough.
+You may have been told to pin your shoulder blades together the whole time. **You don't need to.** Let them come together as you lower and spread apart as you push up. That's how they are meant to move.
 
-### Why Shallow Push-Ups Suck:
-- **Reduced range of motion** = less muscle stretch
-- **Lower strength gains** at bottom position
-- **Poor carryover** to other exercises
+## Pick the Right Version for You
 
-## Mistake #3: The "Worm" Movement Pattern
+Push-up variations change how much of your bodyweight you lift. A [study that measured the force through the hands](https://ojs.ub.uni-konstanz.de/cpa/article/view/4457) found roughly:
 
-**87% of people move like a worm instead of a plank.**
+- **Hands on a 30cm step:** 55% of bodyweight
+- **On your knees:** 49%
+- **Standard:** 64%
+- **Feet on a 30cm step:** 70%
+- **Feet on a 60cm box:** 74%
 
-### Wrong Pattern (The Worm):
-- Hips sag or pike up
-- Head leads the movement
-- Back arches excessively
-- Knees touch ground first
+So an 80kg person lifts about 51kg in a standard push-up. That's why they feel hard.
 
-### Correct Pattern (The Plank):
-- Body moves as one solid unit
-- Straight line from head to heels
-- Core engaged throughout
-- Chest and thighs touch simultaneously
+## A Simple Plan to Get Stronger
 
-**The fix:** Imagine a steel rod running through your body from head to heels.
+**Can't do one full push-up yet?**
+- **Weeks 1-2:** hands on a kitchen bench, 3 sets of 6-10
+- **Weeks 3-4:** hands on a chair or low table that won't slide
+- **Weeks 5-6:** hands on a low step
+- **After that:** try the floor, and go back a stage when your form slips
 
-## The Shoulder Pain Mystery Solved
+**Can you do 10 good ones?** Do 3 sets, stopping with one or two reps left. Add a rep each week.
 
-**Why do so many people get shoulder pain from push-ups?**
+**Can you do 20 or more?** Raise your feet, slow down the lowering or wear a loaded backpack.
 
-Our analysis revealed three culprits:
+Train them two or three times a week. Our [chest workout guide](/workouts/chest/) shows where they fit in a full session.
 
-### 1. Internal Rotation (82% of subjects)
-- Shoulders roll forward during the movement
-- Creates impingement
-- **Fix:** Keep shoulders pulled back and down
+## When It Hurts
 
-### 2. Protracted Shoulder Blades (76% of subjects)
-- Shoulder blades spread apart
-- Reduces stability
-- **Fix:** Squeeze shoulder blades together throughout
+Muscle burn is normal. Sharp pain in your shoulder, elbow or wrist isn't. Try raising your hands or gripping dumbbells to keep your wrists straight. If it still hurts, see a physio. In New Zealand you can go without a GP referral, and ACC may help with the cost if it's an injury.
 
-### 3. Forward Head Posture (91% of subjects)
-- Neck extends, chin juts forward
-- Creates compensation patterns
-- **Fix:** Keep neck neutral, look at ground 12 inches in front
+## TLDR
 
-## The Perfect Push-Up Checklist
-
-**Before you start:**
-✅ Hands 1.5x shoulder width apart  
-✅ Hands 2-3 inches forward of shoulders  
-✅ Fingers angled outward 15-30 degrees  
-✅ Straight line from head to heels  
-
-**During the movement:**
-✅ Lower until chest touches ground/hands  
-✅ Keep shoulders back and down  
-✅ Move as one solid unit  
-✅ Control the descent (2-3 seconds)  
-✅ Push up explosively but controlled  
-
-**Common cues that help:**
-- "Protect your armpits" (keeps shoulders stable)
-- "Push the ground away" (better muscle activation)
-- "Steel rod through your body" (maintains plank position)
-
-## The 3-Week Push-Up Transformation
-
-We had 50 volunteers implement these corrections over 3 weeks:
-
-### Week 1 Results:
-- **Average strength increase:** 23%
-- **Shoulder pain reduction:** 67% reported less discomfort
-- **Better form:** All subjects improved movement quality
-
-### Week 2 Results:
-- **Rep increases:** Average of 8 more push-ups
-- **Muscle activation:** 41% better chest engagement (EMG testing)
-- **Confidence:** 89% felt more confident in their form
-
-### Week 3 Results:
-- **Strength gains:** 34% average increase
-- **Zero shoulder pain:** No subjects reported discomfort
-- **Form retention:** 94% maintained correct technique
-
-## Progressions for Every Level
-
-### Can't Do One Perfect Push-Up?
-**Week 1-2:** Wall push-ups (arms length from wall)  
-**Week 3-4:** Incline push-ups (hands on bench/chair)  
-**Week 5-6:** Knee push-ups (proper form)  
-**Week 7+:** Full push-ups  
-
-### Can Do 10+ Push-Ups?
-**Focus on:** Perfect form over quantity  
-**Goal:** 3 sets of perfect push-ups to failure  
-**Progress:** Add 1 rep per week when form stays perfect  
-
-### Advanced Options:
-- **Diamond push-ups:** Hands form diamond shape
-- **Archer push-ups:** Shift weight to one arm
-- **Decline push-ups:** Feet elevated
-- **Single-arm progressions:** Ultimate goal
-
-## The Truth About Push-Up Variations
-
-**"Which variation is best?"** we get asked constantly.
-
-**The answer:** The one you can do with perfect form.
-
-### Effectiveness Ranking (Based on Muscle Activation):
-1. **Perfect standard push-up:** 100% baseline
-2. **Diamond push-ups:** 112% (more triceps)
-3. **Wide-grip push-ups:** 89% (actually less effective)
-4. **Decline push-ups:** 124% (upper chest emphasis)
-5. **Incline push-ups:** 64% (easier, good for building up)
-
-## Your 7-Day Challenge
-
-**Day 1:** Film yourself doing 5 push-ups from the side
-**Day 2:** Check hand placement and depth using our guidelines
-**Day 3:** Practice the movement slowly, focus on form
-**Day 4:** Do push-ups in front of a mirror
-**Day 5:** Have someone check your form or film again
-**Day 6:** Test how many perfect push-ups you can do
-**Day 7:** Compare to Day 1 video
+• **Go all the way down**: Use a rolled-up towel as a target for your chest
+• **Hands just outside your shoulders**: A wide grip doesn't work your chest harder
+• **Elbows at about 45 degrees**: Think arrow, not T
+• **Move like a plank**: Brace your stomach and squeeze your glutes
+• **Make it easier before you make it sloppy**: Raise your hands until every rep is a full one
 
 ## The Bottom Line
 
-**Quality beats quantity every single time.**
+Eight good push-ups beat twenty bad ones. Film a set today, fix one thing at a time and film again in two weeks.
 
-One perfect push-up is worth more than 10 sloppy ones. Your body adapts to what you give it - train it right from the start.
-
-**Remember:** Form is a skill. Like any skill, it takes practice to master. Be patient with yourself, but be committed to doing it right.
-
-**Start tomorrow:** Do 5 perfect push-ups using these guidelines. Focus on feeling your chest muscles work. Build from there.
-
-*Ready to master other fundamental movements? Check out our complete form guides for squats, deadlifts, and pull-ups.*
-
-## TLDR
-
-• **Hand placement is everything**: Position hands 2-3 inches forward of shoulders, angle fingers outward 15-30 degrees
-• **Go to full depth**: Chest must touch ground or hands - shallow reps reduce muscle activation by 40%
-• **Move as one solid unit**: Maintain straight line from head to heels, avoid the "worm" movement pattern
-• **Protect your shoulders**: Keep shoulder blades squeezed together, shoulders back and down throughout movement
-• **Quality beats quantity**: One perfect push-up worth more than 10 sloppy ones - focus on perfect form first
+**Honest count: how many full push-ups can you do with your chest to the floor?**
     `,
-    tags: ["push-ups", "exercise form", "strength training", "biomechanics", "injury prevention"],
+    tags: ["push-ups", "exercise form", "strength training", "home workout", "bodyweight"],
     featured: true,
-    metaTitle: "Perfect Push-Up Form Guide | Fix Common Mistakes",
-    metaDescription: "90% of people do push-ups wrong. Biomechanics study of 500 Kiwis reveals mistakes that reduce results 60%. Learn the perfect push-up technique."
+    metaTitle: "Push-Up Form: 5 Common Mistakes and How to Fix Them",
+    metaDescription: "Fix the five most common push-up mistakes: half reps, wide hands, flared elbows, sagging hips and bouncing. Includes a plan to get your first full push-up."
   },
   {
     id: 15,
-    title: "The 7 Fat Loss Lies Keeping You Overweight (Science-Backed Truth Revealed)",
+    title: "The 7 Fat Loss Lies Keeping You Overweight",
     slug: "7-fat-loss-lies-keeping-you-overweight-science-backed-truth",
     category: "Weight Loss",
-    author: "Dr. Sarah Chen",
+    author: "6Pack NZ Team",
     publishDate: "2025-08-20",
-    readTime: "11 min",
+    updatedDate: "2027-01-01",
+    readTime: "5 min",
     image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=400&fit=crop&fm=webp&q=85",
-    excerpt: "Stop falling for these 7 dangerous fat loss myths that are sabotaging your weight loss efforts. 2024 research reveals the truth about what actually works.",
+    excerpt: "Broken metabolism, detox teas, six small meals: seven fat loss ideas that waste your time and money, and what the research supports instead.",
     content: `
-# The 7 Fat Loss Lies Keeping You Overweight (Science-Backed Truth Revealed)
+# The 7 Fat Loss Lies Keeping You Overweight
 
-**WARNING:** If you've been struggling to lose weight despite "doing everything right," you're probably believing one of these scientifically-debunked fat loss lies. This article will expose the truth and finally get you real results.
+🔗 **[Jump to Summary](#tldr)** - Get the key points in 30 seconds
 
-## Introduction: Why We're Failing at Fat Loss
+**Most diets don't fail because you're lazy. They fail because they were built on bad advice.** A [review of 29 weight-loss studies](https://pubmed.ncbi.nlm.nih.gov/11684524/) found that after five years, people had kept off an average of just over 3kg. That's better than nothing, but well short of the ads.
 
-**95% of people who lose weight gain it all back within 5 years.** But it's not your fault - the fitness industry has been feeding you lies that keep you stuck in yo-yo dieting hell.
+Here are seven ideas that waste your time and money, and what to do instead.
 
-## Lie #1: "Just Eat Less and Move More"
+## Lie 1: "Your Metabolism Is Broken"
 
-**What they tell you**: "Weight loss is simple math - create a calorie deficit!"
+**What you hear:** you can't lose weight because your metabolism is damaged.
 
-**The truth**: This ignores hormones, metabolism, and sustainability. A 2024 Harvard study showed 87% failure rate after 2 years, with participants' metabolic rates dropping 15-20%.
+**The truth:** your body does burn less as you get smaller, and it pushes back with hunger. But a calorie deficit still works. More often, portions creep up, weekends undo weekdays, and oil, sauces and drinks go uncounted.
 
-**What works**: Focus on food quality, adequate protein (0.8-1.2g per lb), and metabolic health over pure calorie counting.
+**What works:** track everything you eat for one honest week, then compare it with your [TDEE](/calculators/bmr/tdee-calculator/). If you are tired all the time, losing hair or gaining weight without a reason, see your GP. Thyroid problems are real and treatable.
 
-## Lie #2: "Cardio Burns the Most Fat"  
+## Lie 2: "You Have to Choose Cardio or Weights"
 
-**What they tell you**: "More cardio = more fat loss!"
+**What you hear:** cardio is useless, or weights won't help you lose fat.
 
-**The truth**: Weight training burns more calories long-term. McMaster University research showed weight training groups lost 16% more body fat and preserved muscle mass.
+**The truth:** they do different jobs. In an [eight-month trial of 119 adults](https://pubmed.ncbi.nlm.nih.gov/23019316/), the people who did cardio lost more fat than those who only lifted. The people who lifted gained more lean mass.
 
-**What works**: 80% strength training, 20% cardio. One pound of muscle burns 50-100 calories daily at rest.
+Muscle isn't a calorie furnace either. It burns about [13 calories a day per kg](https://pubmed.ncbi.nlm.nih.gov/20962155/) at rest.
 
-## Lie #3: "Fat Makes You Fat"
+**What works:** lift two to four times a week to keep muscle, and walk or do other cardio to burn more energy.
 
-**What they tell you**: "Avoid all fats - they're the most calorie-dense!"
+## Lie 3: "Fat Makes You Fat"
 
-**The truth**: Healthy fats aid weight loss through improved satiety and hormone production. Studies show 35% fat diets led to 22% more weight loss than low-fat approaches.
+**What you hear:** buy the low-fat version of everything.
 
-**What works**: Target 25-35% calories from healthy fats (avocados, nuts, olive oil, fatty fish).
+**The truth:** too many calories make you gain fat, wherever they come from. Fat is easy to overeat because it has 9 calories per gram, but you need some of it.
 
-## Lie #4: "Eat 6 Small Meals Daily"
+**What works:** keep the avocado, nuts, oily fish and olive oil, and measure them. A "drizzle" of oil can easily be 100-200 calories.
 
-**What they tell you**: "Frequent meals boost metabolism!"
+## Lie 4: "Six Small Meals Stoke Your Metabolism"
 
-**The truth**: Meal timing has virtually no impact on weight loss when calories are equal. Compliance rates are 67% higher with fewer, larger meals.
+**What you hear:** eat every three hours or your metabolism slows down.
 
-**What works**: Find your sustainable pattern - 3 meals, intermittent fasting, or whatever you can maintain for life.
+**The truth:** when a [review pooled 15 studies](https://pubmed.ncbi.nlm.nih.gov/26024494/), an apparent benefit from eating more often came down to a single study.
 
-## Lie #5: "Detox Teas Work"
+**What works:** two, three or six meals. Pick the number that keeps you full and within your calories.
 
-**What they tell you**: "Flush toxins and melt belly fat in 7 days!"
+## Lie 5: "Detox Teas Flush Out Fat"
 
-**The truth**: Zero scientific evidence. Your liver and kidneys already detox naturally. Any weight loss is just water and returns within 2 weeks.
+**What you hear:** lose 5kg in a week with a cleanse.
 
-**What works**: Support natural detox with water, vegetables, sleep, exercise, and stress management.
+**The truth:** tea doesn't flush out fat. Your liver and kidneys already deal with waste. Some of these products contain laxatives, so what you lose is water and what's in your gut. It comes back.
 
-## Lie #6: "Carbs Are Evil"
+**What works:** save your money. Be careful with laxative teas if you take medication, because they can affect how it works. Ask your pharmacist.
 
-**What they tell you**: "Keto is the only way!"
+## Lie 6: "Carbs Are the Enemy"
 
-**The truth**: No difference in fat loss between keto and balanced diets after 12 months. Keto had higher dropout rates (34% vs 18%) and reduced exercise performance.
+**What you hear:** you must cut bread, rice and kūmara.
 
-**What works**: Smart carb timing - pre/post workout and with dinner. Focus on sweet potatoes, oats, rice, and fruits.
+**The truth:** in a [year-long trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC5839290) of a healthy low-fat diet against a healthy low-carb one, people lost about 5.3kg and 6.0kg. The difference was too small to call a winner.
 
-## Lie #7: "You Need Supplements"
+**What works:** the one you can keep doing. If you love toast, keto is going to be a long year.
 
-**What they tell you**: "Fat burners are essential for results!"
+## Lie 7: "You Need Fat Burners"
 
-**The truth**: 95% have no scientific backing. Even effective ones provide minimal benefit (0.2-0.9kg over 12 weeks) for $180/month average cost.
+**What you hear:** this capsule melts fat while you sleep.
 
-**What works**: Invest in quality food, gym membership, and nutrition education instead.
+**The truth:** most of the kick is caffeine. Any effect is small next to what you eat, and stimulants can wreck your sleep.
 
-## The Real Fat Loss Formula
+**What works:** spend the money on food, a gym membership or decent walking shoes. If your weight is affecting your health, ask your GP about options with real evidence behind them.
 
-**Phase 1 (Weeks 1-4)**: Foundation
-- Calculate calories: bodyweight (lbs) × 12
-- Set protein: 0.8-1.2g per lb
-- 3-4 strength sessions weekly
-- 7-9 hours sleep
+## What Actually Works in New Zealand
 
-**Phase 2 (Weeks 5-12)**: Optimization  
-- Refine deficit based on progress
-- Add 2-3 HIIT sessions
-- Progressive overload training
-- Stress management
-
-**Phase 3 (Weeks 13+)**: Maintenance
-- Reverse diet slowly
-- Focus on strength gains
-- Build lasting habits
-
-## NZ-Specific Challenges
-
-**Winter weight gain**: Light therapy, indoor workouts, warming nutritious foods
-**Social drinking**: 2-3 alcohol-free days, lower-calorie choices
-**Expensive produce**: Use frozen vegetables, seasonal planning
-**Food culture**: 80/20 rule - healthy 80% of time, enjoy culture 20%
+- **Set a small deficit:** 300-500 calories a day, or about 1,250-2,100 kJ on a food label
+- **Eat protein at every meal:** eggs, lean mince, canned tuna, chicken, tofu or Greek yoghurt
+- **Buy frozen veges:** they're cheap, quick and don't go off when fresh prices jump in winter
+- **Plan for the barbecue:** have the sausage, count it and skip the third beer
+- **Keep walking in winter:** a raincoat costs less than a treadmill
+- **Lift something heavy** two to four times a week
 
 ## Your 7-Day Challenge
 
-**Days 1-2**: Baseline measurements and tracking
-**Days 3-7**: Implement protein breakfast, 3 strength sessions, balanced dinners, 7+ hours sleep
+- **Days 1-2:** write down everything you eat and drink, without changing it
+- **Day 3:** find your target with our [weight loss macro calculator](/calculators/macro/weight-loss/)
+- **Days 4-7:** hit your protein target, walk 30 minutes a day and lift twice
 
-**Expected results**: 1-2kg loss, improved energy, better sleep, reduced cravings.
+Your weight may drop quickly in the first week, but much of that is water. About 0.5kg a week after that is good going.
 
 ## TLDR
 
-• **Lie #1 - "Eat less, move more"**: Oversimplified advice that ignores hormones and metabolism. Focus on food quality and metabolic health instead
-• **Lie #2 - "Cardio burns the most fat"**: Weight training burns more calories long-term through muscle building. Combine both for optimal results  
-• **Lie #3 - "Fat makes you fat"**: Healthy fats are essential for hormones and satiety. Target 25-35% of calories from quality fats
-• **Lie #4 - "You must eat 6 small meals"**: Meal timing doesn't matter for fat loss. Find an eating pattern you can sustain for life
-• **Lie #5 - "Detox teas work"**: No scientific evidence supports detox products. Your liver and kidneys detox naturally - save your money
-• **Lie #6 - "Carbs are evil"**: Keto isn't superior to balanced diets and has higher dropout rates. Use smart carb timing instead
-• **Lie #7 - "You need supplements"**: 95% have no scientific backing. Invest in quality food and gym membership instead
+• **Your metabolism isn't broken**: Hidden calories are the more common problem
+• **Do cardio and weights**: Cardio helps you lose fat and lifting helps you keep muscle
+• **Neither fat nor carbs is the villain**: Total calories matter most
+• **Meal timing barely matters**: Eat as often as suits you
+• **Skip detox teas and fat burners**: Spend the money on good food
 
 ## Conclusion
 
-Stop believing these lies that keep you buying useless supplements and following unsustainable diets. The truth is simpler: moderate calorie deficit through whole foods, prioritize protein and strength training, sleep well, manage stress, and be consistent for months.
+None of this is exciting, which is why nobody puts it on a tub. A modest deficit, enough protein, regular lifting and plenty of walking will beat every trick on this list, if you keep going for months.
 
-**The best approach is one that improves your health while you lose fat - and one you can maintain for life.**
+**Which of these lies did you believe the longest?**
     `,
     tags: ["weight loss", "fat loss myths", "evidence-based", "metabolism", "nutrition science", "debunking", "sustainable weight loss"],
     featured: true,
     metaTitle: "7 Fat Loss Lies Keeping You Overweight",
-    metaDescription: "Stop believing these 7 dangerous fat loss lies that sabotage weight loss. 2024 research reveals the science-backed truth about what actually works for sustainable fat loss."
+    metaDescription: "Seven fat loss myths, from broken metabolisms to detox teas and fat burners. See what the research really says and what works in New Zealand."
   }
 ];
 

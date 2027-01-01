@@ -27,7 +27,7 @@ export default function AboutPage() {
           <div className="prose prose-lg max-w-none text-gray-700">
             <h2 className="text-3xl font-bold text-gray-900 mt-8 mb-4">Our Mission</h2>
             <p className="text-lg">
-              6Pack NZ is dedicated to making evidence-based fitness guidance accessible to all New Zealanders. We believe everyone deserves access to quality fitness tools and expert advice, regardless of their budget or location.
+              6Pack NZ is dedicated to making evidence-based fitness guidance accessible to all New Zealanders. We believe everyone deserves access to quality fitness tools and clear advice, regardless of their budget or location.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 my-12">
@@ -75,7 +75,7 @@ export default function AboutPage() {
                 </div>
                 <div>
                   <h3 className="text-xl font-semibold mb-2">Science-Backed</h3>
-                  <p>All our calculators use validated formulas and our content is based on peer-reviewed research. No fads or gimmicks.</p>
+                  <p>All our calculators use validated formulas and we link to the research behind key claims where we can. No fads or gimmicks.</p>
                 </div>
               </div>
               
