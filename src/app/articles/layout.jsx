@@ -1,6 +1,6 @@
 export const metadata = {
-  title: "Expert Fitness Articles & Guides | Science-Backed Training Content | 6Pack NZ",
-  description: "📚 Discover 29+ expert-written fitness articles covering muscle building, weight loss, nutrition, and training strategies. Science-backed content from New Zealand's top fitness professionals. Free access to premium workout guides and health tips.",
+  title: "Fitness Articles: Fat Loss, Muscle, Nutrition & Recovery",
+  description: "Practical fitness guides for New Zealanders: losing fat, building muscle, eating well on a budget, training at home and recovering properly.",
   keywords: [
     'fitness articles New Zealand',
     'workout guides NZ',
@@ -12,7 +12,7 @@ export const metadata = {
     'strength training guides',
     'bodybuilding articles',
     'health and fitness blog NZ',
-    'expert fitness advice',
+    'fitness advice',
     'New Zealand fitness content',
     'workout plans articles',
     'fitness motivation',
@@ -21,20 +21,20 @@ export const metadata = {
     'Kiwi fitness blog',
     'NZ health articles',
     'fitness research New Zealand',
-    'expert workout advice'
+    'workout advice'
   ],
   openGraph: {
-    title: "Expert Fitness Articles & Guides | Science-Backed Content | 6Pack NZ",
-    description: "📚 Discover 29+ expert-written fitness articles covering muscle building, weight loss, nutrition, and training. Science-backed content from New Zealand's fitness professionals.",
+    title: "Fitness Articles | 6Pack NZ",
+    description: "Practical fitness guides for New Zealanders: losing fat, building muscle, eating well on a budget, training at home and recovering properly.",
     images: [
       {
         url: "https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?w=1200&h=630&fit=crop&fm=webp&q=85",
         width: 1200,
         height: 630,
-        alt: "6Pack NZ Fitness Articles - Expert Training Guides and Workout Content for New Zealand",
+        alt: "6Pack NZ Fitness Articles - Training Guides and Workout Content for New Zealand",
       },
     ],
-    url: "https://www.6pack.co.nz/articles",
+    url: "https://www.6pack.co.nz/articles/",
     type: "website",
     siteName: "6Pack NZ",
     locale: "en_NZ",
@@ -43,8 +43,8 @@ export const metadata = {
     card: "summary_large_image",
     site: "@6pack_nz",
     creator: "@6pack_nz",
-    title: "Expert Fitness Articles & Guides | 6Pack NZ",
-    description: "📚 Discover 29+ expert-written fitness articles. Science-backed content from New Zealand's fitness professionals.",
+    title: "Fitness Articles | 6Pack NZ",
+    description: "Practical fitness guides for New Zealanders: losing fat, building muscle, eating well on a budget, training at home and recovering properly.",
     images: ["https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?w=1200&h=630&fit=crop&fm=webp&q=85"],
   },
   alternates: {

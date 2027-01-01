@@ -3,12 +3,12 @@ import { ArrowRight, Clock, Target, Users, Zap, Heart, Dumbbell } from 'lucide-r
 import BlurIn from '../../components/blurText';
 
 export const metadata = {
-  title: 'Complete Workout Programs NZ | Home Fitness Routines | 6Pack',
-  description: 'Complete workout programs for New Zealanders. Build muscle at home with our chest, leg, and core workouts. Expert fitness routines for all levels - no gym required!',
+  title: 'Complete Workout Programs NZ | Home Fitness Routines',
+  description: 'Complete workout programs for New Zealanders. Build muscle at home with our chest, leg, and core workouts. Fitness routines for all levels - no gym required!',
   keywords: 'workout programs NZ, home workouts New Zealand, fitness routines, chest workout, leg workout, core workout, bodyweight exercises, home gym NZ',
   openGraph: {
     title: 'Complete Workout Programs | Home Fitness Routines',
-    description: 'Transform your body with our complete workout programs. Expert fitness routines for chest, legs, and core - all levels welcome.',
+    description: 'Transform your body with our complete workout programs. Fitness routines for chest, legs, and core - all levels welcome.',
     images: [
       {
         url: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1200&h=600&fit=crop&fm=webp&q=85',
@@ -17,7 +17,7 @@ export const metadata = {
         alt: 'Complete fitness workout programs',
       },
     ],
-    url: 'https://www.6pack.co.nz/workouts',
+    url: 'https://www.6pack.co.nz/workouts/',
     type: 'website',
   },
   twitter: {
@@ -82,7 +82,7 @@ export default function WorkoutsIndex() {
             "@type": "CollectionPage",
             "name": "Complete Workout Programs",
             "description": "Comprehensive workout programs for building muscle and strength at home",
-            "url": "https://www.6pack.co.nz/workouts",
+            "url": "https://www.6pack.co.nz/workouts/",
             "publisher": {
               "@type": "Organization",
               "name": "6Pack",
@@ -119,7 +119,7 @@ export default function WorkoutsIndex() {
                 word="Complete Workout Programs"
               />
               <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto leading-relaxed">
-                Transform your body with our expertly designed workout programs. From beginner-friendly routines to advanced challenges - build strength, muscle, and confidence at home.
+                Transform your body with our workout programs. From beginner-friendly routines to advanced challenges - build strength, muscle, and confidence at home.
               </p>
               
               <div className="flex flex-wrap justify-center gap-4 text-sm mb-8">
@@ -133,7 +133,7 @@ export default function WorkoutsIndex() {
                 </div>
                 <div className="flex items-center bg-white/20 rounded-full px-4 py-2">
                   <Target className="mr-2" size={16} />
-                  Proven results
+                  Clear progressions
                 </div>
               </div>
 
@@ -252,7 +252,7 @@ export default function WorkoutsIndex() {
                 Why Choose Our Workout Programs?
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Designed by fitness experts specifically for New Zealanders who want to build muscle and strength at home.
+                For New Zealanders who want to build muscle and strength at home.
               </p>
             </div>
 
@@ -285,7 +285,7 @@ export default function WorkoutsIndex() {
                 <div className="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Target className="text-red-600" size={32} />
                 </div>
-                <h3 className="font-semibold text-gray-900 mb-2">Proven Results</h3>
+                <h3 className="font-semibold text-gray-900 mb-2">Clear Progressions</h3>
                 <p className="text-gray-600 text-sm">Science-backed exercises that deliver results</p>
               </div>
             </div>
@@ -299,7 +299,7 @@ export default function WorkoutsIndex() {
               Ready to Transform Your Body?
             </h2>
             <p className="text-xl mb-8 text-blue-100">
-              Join thousands of Kiwis who are building strength and confidence with our workout programs.
+              Pick a muscle group and start with the level that suits you today.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link

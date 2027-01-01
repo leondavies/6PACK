@@ -1,6 +1,6 @@
 export const metadata = {
-  title: "Free BMR Calculator | Basal Metabolic Rate Calculator New Zealand | 6Pack NZ",
-  description: "Calculate your BMR (Basal Metabolic Rate) with our free, science-based calculator. Discover your daily calorie needs and optimize your nutrition for New Zealanders.",
+  title: "BMR Calculator NZ: Your Basal Metabolic Rate",
+  description: "Free BMR calculator using the Mifflin-St Jeor equation. See the calories you burn at rest and in a normal day, and how to turn them into a goal.",
   keywords: "BMR calculator, basal metabolic rate calculator, calorie calculator, metabolism calculator, daily calories, TDEE calculator New Zealand",
   openGraph: {
     title: "Free BMR Calculator | Basal Metabolic Rate Calculator New Zealand",
@@ -13,7 +13,7 @@ export const metadata = {
         alt: "BMR Calculator",
       },
     ],
-    url: "https://www.6pack.co.nz/calculators/bmr",
+    url: "https://www.6pack.co.nz/calculators/bmr/",
     type: "website",
   },
   twitter: {

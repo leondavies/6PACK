@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { ArrowLeft, Heart, Target, Users, Award } from 'lucide-react';
 
 export const metadata = {
-  title: 'About Us | 6Pack NZ',
+  title: 'About Us',
   description: 'Learn about 6Pack NZ - a New Zealand fitness and nutrition platform offering free calculators, science-backed guides, and a NZ gym finder.',
   alternates: {
     canonical: 'https://www.6pack.co.nz/about/',
@@ -21,13 +21,13 @@ export default function AboutPage() {
         <div className="bg-white rounded-lg shadow-sm p-8 md:p-12">
           <h1 className="text-5xl font-bold text-gray-900 mb-6">About 6Pack NZ</h1>
           <p className="text-xl text-gray-600 mb-12">
-            New Zealand's Premier Fitness & Training Platform
+            Free fitness tools and guides for New Zealanders
           </p>
 
           <div className="prose prose-lg max-w-none text-gray-700">
             <h2 className="text-3xl font-bold text-gray-900 mt-8 mb-4">Our Mission</h2>
             <p className="text-lg">
-              6Pack NZ is dedicated to making evidence-based fitness guidance accessible to all New Zealanders. We believe everyone deserves access to quality fitness tools and expert advice, regardless of their budget or location.
+              6Pack NZ is dedicated to making evidence-based fitness guidance accessible to all New Zealanders. We believe everyone deserves access to quality fitness tools and clear advice, regardless of their budget or location.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 my-12">
@@ -57,8 +57,8 @@ export default function AboutPage() {
               </div>
               
               <div className="bg-gray-50 p-6 rounded-lg">
-                <h3 className="text-xl font-semibold mb-3">Expert Content</h3>
-                <p>29+ comprehensive articles covering muscle building, weight loss, nutrition, and training strategies written by fitness professionals.</p>
+                <h3 className="text-xl font-semibold mb-3">Articles</h3>
+                <p>Articles covering muscle building, weight loss, nutrition, and training strategies.</p>
               </div>
               
               <div className="bg-gray-50 p-6 rounded-lg">
@@ -75,7 +75,7 @@ export default function AboutPage() {
                 </div>
                 <div>
                   <h3 className="text-xl font-semibold mb-2">Science-Backed</h3>
-                  <p>All our calculators use validated formulas and our content is based on peer-reviewed research. No fads or gimmicks.</p>
+                  <p>All our calculators use validated formulas and we link to the research behind key claims where we can. No fads or gimmicks.</p>
                 </div>
               </div>
               
@@ -107,7 +107,7 @@ export default function AboutPage() {
 
             <div className="bg-primary-50 border-l-4 border-primary-600 p-6 mt-8">
               <p className="text-lg font-semibold text-gray-900">
-                Join thousands of Kiwis already transforming their fitness journey with 6Pack NZ.
+                New here? Start with our guide to getting a six pack, or find your body fat percentage.
               </p>
             </div>
           </div>

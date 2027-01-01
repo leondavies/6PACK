@@ -1,6 +1,6 @@
 export const metadata = {
-  title: "Free Macro Calculator | Macronutrient Calculator New Zealand | 6Pack NZ",
-  description: "Calculate your daily macronutrient needs with our free macro calculator. Get personalized protein, carbs, and fat targets for your fitness goals in New Zealand.",
+  title: "Macro Calculator NZ: Free Protein, Carb & Fat Targets",
+  description: "Free macro calculator for New Zealanders. Get daily calories, protein, carbs and fat for losing fat, maintaining or building muscle.",
   keywords: "macro calculator, macronutrient calculator, protein calculator, carbs calculator, diet calculator, nutrition calculator New Zealand",
   openGraph: {
     title: "Free Macro Calculator | Macronutrient Calculator New Zealand",
@@ -13,7 +13,7 @@ export const metadata = {
         alt: "Macro Calculator",
       },
     ],
-    url: "https://www.6pack.co.nz/calculators/macro",
+    url: "https://www.6pack.co.nz/calculators/macro/",
     type: "website",
   },
   twitter: {

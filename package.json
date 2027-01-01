@@ -16,10 +16,9 @@
     "@vercel/analytics": "^1.5.0",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.1",
-    "framer-motion": "^11.9.0",
     "lucide-react": "^0.525.0",
     "marked": "^16.1.1",
-    "next": "^14.2.5",
+    "next": "^14.2.35",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-hook-form": "^7.61.1",
@@ -37,5 +36,8 @@
     "lighthouse": "^12.8.0",
     "postcss": "^8.4.47",
     "tailwindcss": "^3.4.13"
+  },
+  "engines": {
+    "node": "22.x"
   }
 }

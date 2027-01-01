@@ -8,7 +8,7 @@ import '../index.css'
 export const metadata = {
   metadataBase: new URL('https://www.6pack.co.nz'),
   title: {
-    default: '6Pack NZ - New Zealand Fitness & Nutrition Platform | Free Calculators & Expert Guides',
+    default: '6Pack NZ - New Zealand Fitness & Nutrition Platform | Free Calculators & Guides',
     template: '%s | 6Pack NZ'
   },
   description: 'Free fitness tools for New Zealanders: BMI, BMR, macro, body fat, 1RM and ideal weight calculators, plus science-backed workout and nutrition guides and a NZ gym finder.',
@@ -64,7 +64,7 @@ export const metadata = {
         url: '/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: '6Pack NZ - New Zealand\'s Premier Fitness Platform with Free Calculators and Expert Guides',
+        alt: '6Pack NZ - free fitness calculators, workouts and guides',
         type: 'image/jpeg',
       },
     ],
@@ -91,19 +91,11 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="en-NZ" className="scroll-smooth">
       <head>
         {/* Preconnect to external domains for performance */}
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://images.unsplash.com" />
-        <link rel="preconnect" href="https://www.googletagmanager.com" />
         
-        {/* DNS prefetch for faster loading */}
-        <link rel="dns-prefetch" href="//fonts.googleapis.com" />
-        <link rel="dns-prefetch" href="//fonts.gstatic.com" />
-        <link rel="dns-prefetch" href="//images.unsplash.com" />
-        <link rel="dns-prefetch" href="//www.google-analytics.com" />
 
         {/* Google Tag Manager - Loaded via CookieConsent component after user consent */}
 
@@ -157,7 +149,7 @@ export default function RootLayout({ children }) {
               '@context': 'https://schema.org',
               '@type': 'WebSite',
               name: '6Pack NZ',
-              alternateName: '6Pack New Zealand',
+              alternateName: ['6Pack New Zealand', '6pack.co.nz'],
               url: 'https://www.6pack.co.nz',
               description: 'New Zealand fitness platform with free calculators, workout plans, and science-backed nutrition guides.',
               publisher: {
@@ -167,14 +159,6 @@ export default function RootLayout({ children }) {
                   '@type': 'ImageObject',
                   url: 'https://www.6pack.co.nz/og-image.jpg'
                 }
-              },
-              potentialAction: {
-                '@type': 'SearchAction',
-                target: {
-                  '@type': 'EntryPoint',
-                  urlTemplate: 'https://www.6pack.co.nz/articles?search={search_term_string}'
-                },
-                'query-input': 'required name=search_term_string'
               },
               inLanguage: 'en-NZ'
             })
@@ -190,11 +174,9 @@ export default function RootLayout({ children }) {
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="default" />
         <meta name="apple-mobile-web-app-title" content="6Pack NZ" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         
         {/* Microsoft specific */}
         <meta name="msapplication-TileColor" content="#22c55e" />
-        <meta name="msapplication-config" content="/browserconfig.xml" />
         
         {/* Performance hints */}
         <meta httpEquiv="X-UA-Compatible" content="IE=edge" />

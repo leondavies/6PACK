@@ -1,18 +1,14 @@
 'use client';
 
-import { useState, useEffect, Suspense } from "react";
-import { useSearchParams } from "next/navigation";
+import { useState, useEffect } from "react";
 import { Info } from "lucide-react";
 import ShareResults from "../ui/ShareResults";
 import MedicalDisclaimer from "../MedicalDisclaimer";
 
-// Interactive one-rep-max calculator widget, extracted from
-// /calculators/one-rep-max/page.jsx for reuse by landing pages. Owns its own
-// Suspense boundary (uses useSearchParams). `prefill` optionally overrides
-// initial inputs ({ weight, reps, unit, exercise, experience }) — landing pages
-// use it to preselect an exercise.
-function OneRepMaxCalculatorInner({ prefill = {} }) {
-  const searchParams = useSearchParams();
+// Interactive widget. Reads shared results from the URL in an effect rather than
+// with useSearchParams, so the whole form is prerendered for search engines.
+// `prefill` optionally overrides initial inputs; landing pages use it.
+export default function OneRepMaxCalculator({ prefill = {} }) {
   const [weight, setWeight] = useState(prefill.weight ?? "");
   const [reps, setReps] = useState(prefill.reps ?? "");
   const [unit, setUnit] = useState(prefill.unit ?? "metric");
@@ -25,6 +21,7 @@ function OneRepMaxCalculatorInner({ prefill = {} }) {
 
   // Load shared results from URL parameters
   useEffect(() => {
+    const searchParams = new URLSearchParams(window.location.search);
     const sharedWeight = searchParams.get('weight');
     const sharedReps = searchParams.get('reps');
     const sharedUnit = searchParams.get('unit');
@@ -45,7 +42,7 @@ function OneRepMaxCalculatorInner({ prefill = {} }) {
       calculateTrainingZones(orm);
       generateRecommendations(orm, sharedExercise || 'bench-press', sharedExperience || 'intermediate');
     }
-  }, [searchParams]);
+  }, []);
 
   const exercises = {
     "bench-press": "Bench Press",
@@ -451,13 +448,5 @@ function OneRepMaxCalculatorInner({ prefill = {} }) {
         </div>
       </div>
     </div>
-  );
-}
-
-export default function OneRepMaxCalculator({ prefill }) {
-  return (
-    <Suspense fallback={<div className="max-w-4xl mx-auto px-4 py-12">Loading calculator…</div>}>
-      <OneRepMaxCalculatorInner prefill={prefill} />
-    </Suspense>
   );
 }

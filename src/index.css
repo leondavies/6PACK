@@ -25,6 +25,17 @@
     }
   }
 
+  @keyframes blur-in {
+    from {
+      filter: blur(8px);
+      opacity: 0.4;
+    }
+  }
+
+  .animate-blur-in {
+    animation: blur-in 0.8s ease-out;
+  }
+
   .animate-hero-rise {
     animation: hero-rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
   }
@@ -34,6 +45,7 @@
   }
 
   @media (prefers-reduced-motion: reduce) {
+    .animate-blur-in,
     .animate-hero-rise,
     .animate-hero-glow {
       animation: none;

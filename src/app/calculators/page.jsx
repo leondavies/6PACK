@@ -3,8 +3,8 @@ import { Calculator, Heart, Scale, Dumbbell, Apple, Target, TrendingUp, Activity
 import BlurIn from "../../components/blurText";
 
 export const metadata = {
-  title: "Free Fitness Calculators | BMI, BMR, Body Fat & Macro Calculators | 6Pack NZ",
-  description: "Use our free, science-backed fitness calculators. Calculate BMI, BMR, body fat percentage, macros, and more. Trusted by thousands of New Zealanders.",
+  title: "Free Fitness Calculators NZ: BMI, TDEE, Macros & More",
+  description: "Six free fitness calculators for New Zealanders: BMI, BMR and TDEE, macros, body fat, one rep max and ideal weight. No sign-up needed.",
   keywords: "fitness calculators, BMI calculator, BMR calculator, body fat calculator, macro calculator, 1RM calculator, ideal weight calculator",
   openGraph: {
     title: "Free Fitness Calculators | BMI, BMR, Body Fat & Macro Calculators",
@@ -17,7 +17,7 @@ export const metadata = {
         alt: "Fitness Calculators",
       },
     ],
-    url: "https://www.6pack.co.nz/calculators",
+    url: "https://www.6pack.co.nz/calculators/",
   },
   twitter: {
     card: "summary_large_image",
@@ -112,59 +112,6 @@ export default function CalculatorsPage() {
         }}
       />
 
-      {/* Structured Data - FAQPage */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "Are the fitness calculators free to use?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Yes! All 6Pack NZ fitness calculators are completely free to use with no sign-up required. We offer BMI, BMR, body fat, macro, 1RM, and ideal weight calculators at no cost."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "How accurate are the fitness calculators?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Our calculators use scientifically validated formulas and peer-reviewed research. While they provide accurate estimates, individual results may vary. For precise measurements, consult with a healthcare or fitness professional."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Which calculator should I use first?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Start with the BMI calculator to understand your weight status, then use the BMR calculator to determine your calorie needs. For nutrition planning, the macro calculator is essential. Body fat calculator helps track composition changes."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Do I need to create an account to use the calculators?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "No account is needed! All calculators are accessible instantly without any registration. Simply enter your information and get immediate results. You can also share your results via URL."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Can I use these calculators on my mobile phone?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Yes! All 6Pack NZ calculators are fully mobile-responsive and work on smartphones, tablets, and desktop computers. They're optimized for ease of use on any device."
-                }
-              }
-            ]
-          })
-        }}
-      />
-
       <div className="min-h-screen bg-gray-50">
       {/* Hero Section */}
       <div className="relative bg-gradient-to-r from-gray-900 to-gray-700 text-white overflow-hidden">
@@ -243,7 +190,7 @@ export default function CalculatorsPage() {
               Why Use Our Calculators?
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Our calculators use scientifically proven formulas to give you accurate, personalised results
+              Our calculators use established formulas to give you personalised estimates
             </p>
           </div>
           
@@ -264,7 +211,7 @@ export default function CalculatorsPage() {
               </div>
               <h3 className="text-xl font-semibold mb-2">Science-Based</h3>
               <p className="text-gray-600">
-                Based on peer-reviewed research and validated formulas used by fitness professionals.
+                Based on published formulas that are widely used in fitness.
               </p>
             </div>
             

@@ -367,11 +367,13 @@ export function buildLandingMetadata(calculator, slug) {
       description: page.metaDescription,
       url,
       type: 'website',
+      images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: page.h1 }],
     },
     twitter: {
       card: 'summary_large_image',
       title: page.metaTitle,
       description: page.metaDescription,
+      images: ['/og-image.jpg'],
     },
     alternates: { canonical: url },
   };

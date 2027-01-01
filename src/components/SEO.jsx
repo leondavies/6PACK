@@ -214,7 +214,7 @@ export function GymFinderSEO({
         data: {
           name: '6Pack Gym Finder',
           description: 'Find the best gyms and fitness centers across New Zealand',
-          url: 'https://www.6pack.co.nz/gym-finder',
+          url: 'https://www.6pack.co.nz/gym-finder/',
           applicationCategory: 'HealthApplication',
           operatingSystem: 'Web Browser',
           browserRequirements: 'JavaScript',

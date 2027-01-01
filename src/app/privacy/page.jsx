@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { ArrowLeft, Shield, Eye, Lock, Bell } from 'lucide-react';
 
 export const metadata = {
-  title: 'Privacy Policy | 6Pack NZ',
+  title: 'Privacy Policy',
   description: 'Learn how 6Pack NZ collects, uses, and protects your personal information. We are committed to protecting your privacy and complying with New Zealand privacy laws.',
   robots: {
     index: true,

@@ -1,6 +1,6 @@
 export const metadata = {
-  title: "Free 1RM Calculator | One Rep Max Calculator New Zealand | 6Pack NZ",
-  description: "Calculate your one rep max with our free, accurate 1RM calculator. Plan your strength training with multiple proven formulas for New Zealand lifters.",
+  title: "1RM Calculator NZ: Free One Rep Max Estimate",
+  description: "Free one rep max calculator for squat, bench, deadlift and more. Enter a weight and reps to get your estimated max and training weights.",
   keywords: "1RM calculator, one rep max calculator, strength calculator, powerlifting calculator, bench press calculator, squat calculator New Zealand",
   openGraph: {
     title: "Free 1RM Calculator | One Rep Max Calculator New Zealand",
@@ -13,7 +13,7 @@ export const metadata = {
         alt: "1RM Calculator",
       },
     ],
-    url: "https://www.6pack.co.nz/calculators/one-rep-max",
+    url: "https://www.6pack.co.nz/calculators/one-rep-max/",
     type: "website",
   },
   twitter: {

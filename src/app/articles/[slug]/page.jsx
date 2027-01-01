@@ -1,12 +1,13 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { ArrowLeft, Clock, User, Eye, Calendar } from 'lucide-react';
+import { ArrowLeft, Clock, User, Calendar } from 'lucide-react';
 import { marked } from 'marked';
 import { articles } from '../../../data/products';
 import ArticleShare from '../../../components/ui/ArticleShare';
 import TableOfContents from '../../../components/ui/TableOfContents';
 import ClientArticle from '../../../components/ClientArticle';
 import AuthorBio from '../../../components/AuthorBio';
+import RelatedTools from '../../../components/RelatedTools';
 
 export async function generateStaticParams() {
   return articles.map((article) => ({
@@ -24,8 +25,8 @@ export async function generateMetadata({ params }) {
   }
 
   return {
-    title: `${article.title} | 6Pack NZ`,
-    description: article.excerpt,
+    title: `${article.metaTitle || article.title} | 6Pack NZ`,
+    description: article.metaDescription || article.excerpt,
     keywords: article.tags.join(', '),
     openGraph: {
       title: article.title,
@@ -42,6 +43,7 @@ export async function generateMetadata({ params }) {
       type: 'article',
       authors: [article.author],
       publishedTime: article.publishDate,
+      modifiedTime: article.updatedDate || article.publishDate,
     },
     twitter: {
       card: 'summary_large_image',
@@ -61,7 +63,8 @@ export default function ArticlePage({ params }) {
   
   // Process content to add IDs to headings and format TLDR
   const processedContent = article ? (() => {
-    let html = marked(article.content);
+    // The page renders its own <h1>, so drop the title heading from the content
+    let html = marked(article.content.replace(/^\s*# .+\n/, ''));
     
     // Add IDs to h2 and h3 tags
     html = html.replace(/<h([23])>([^<]+)<\/h[23]>/g, (match, level, text) => {
@@ -103,7 +106,8 @@ export default function ArticlePage({ params }) {
   }
 
   const relatedArticles = articles
-    .filter(a => a.id !== article.id && a.category === article.category)
+    .filter(a => a.id !== article.id)
+    .sort((a, b) => (b.category === article.category) - (a.category === article.category))
     .slice(0, 3);
 
   return (
@@ -124,8 +128,9 @@ export default function ArticlePage({ params }) {
               height: 630,
             },
             author: {
-              "@type": "Person",
+              "@type": "Organization",
               name: article.author,
+              url: "https://www.6pack.co.nz/about/",
             },
             publisher: {
               "@type": "Organization",
@@ -136,7 +141,7 @@ export default function ArticlePage({ params }) {
               },
             },
             datePublished: article.publishDate,
-            dateModified: article.publishDate,
+            dateModified: article.updatedDate || article.publishDate,
             mainEntityOfPage: {
               "@type": "WebPage",
               "@id": `https://www.6pack.co.nz/articles/${article.slug}/`,
@@ -163,7 +168,7 @@ export default function ArticlePage({ params }) {
                 "@type": "ListItem",
                 "position": 2,
                 "name": "Articles",
-                "item": "https://www.6pack.co.nz/articles"
+                "item": "https://www.6pack.co.nz/articles/"
               },
               {
                 "@type": "ListItem",
@@ -183,6 +188,7 @@ export default function ArticlePage({ params }) {
             src={article.image}
             alt={article.title}
             className="w-full h-full object-cover opacity-60"
+            fetchPriority="high"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-gray-900/80 to-transparent" />
           
@@ -204,10 +210,6 @@ export default function ArticlePage({ params }) {
                   <Clock className="mr-1" size={16} />
                   {article.readTime}
                 </div>
-                <div className="flex items-center">
-                  <Eye className="mr-1" size={16} />
-                  {article.views.toLocaleString()} views
-                </div>
               </div>
               
               <h1 className="text-4xl md:text-5xl font-bold text-white mb-4 leading-tight">
@@ -221,7 +223,8 @@ export default function ArticlePage({ params }) {
                 </div>
                 <div className="flex items-center">
                   <Calendar className="mr-2" size={16} />
-                  {new Date(article.publishDate).toLocaleDateString()}
+                  {article.updatedDate && 'Updated '}
+                  {new Date(article.updatedDate || article.publishDate).toLocaleDateString('en-NZ', { day: 'numeric', month: 'long', year: 'numeric' })}
                 </div>
               </div>
             </div>
@@ -240,8 +243,10 @@ export default function ArticlePage({ params }) {
                 />
               </article>
 
-              {/* Author Bio */}
-              <AuthorBio authorName={article.author} />
+              <RelatedTools category={article.category} />
+
+              {/* About this article */}
+              <AuthorBio />
 
               {/* Tags */}
               <div className="mt-8 pt-8 border-t border-gray-200">
@@ -269,6 +274,7 @@ export default function ArticlePage({ params }) {
                         <img
                           src={relatedArticle.image}
                           alt={relatedArticle.title}
+                          loading="lazy"
                           className="w-full h-48 object-cover rounded-lg mb-3 group-hover:opacity-90 transition-opacity"
                         />
                         <h4 className="font-semibold group-hover:text-primary-600 transition-colors line-clamp-2">
