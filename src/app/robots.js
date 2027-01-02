@@ -6,7 +6,6 @@ export default function robots() {
       disallow: [
         '/api/',
         '/admin/',
-        '/_next/',
       ],
     },
     sitemap: 'https://www.6pack.co.nz/sitemap.xml',
