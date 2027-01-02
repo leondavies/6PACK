@@ -134,6 +134,9 @@ export default function SupplementPricesPage() {
           <p className="text-lg font-bold">{autoShops} prices update daily. The rest are checked by hand, with the date beside each one. No shop paid to be here.</p>
 
           <h2 className="display mt-10 text-4xl sm:text-5xl">Best prices at a glance</h2>
+          <p className="mt-4 text-lg text-gray-700">
+            For more brands, see our full lists of <Link href="/supplement-prices/whey-protein/" data-cta="prices_whey" className="link">whey protein</Link> and <Link href="/supplement-prices/creatine/" data-cta="prices_creatine_top" className="link">creatine</Link>, ranked by cost.
+          </p>
           {sections.map((group) => (
             <div key={group.title} className="mt-6 overflow-x-auto" tabIndex={0} role="region" aria-label={`Best ${group.title.toLowerCase()} prices`}>
               <table className="w-full table-fixed text-left">

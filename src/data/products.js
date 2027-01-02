@@ -184,7 +184,7 @@ These are rough rules of thumb, not guarantees. Genetics, food, sleep and traini
 While whole foods should be your priority, these supplements have strong scientific backing:
 
 1. **Creatine Monohydrate** - 3-5g daily, any time ([compare NZ prices](/supplement-prices/creatine/))
-2. **Whey Protein** - 20-40g post-workout or as needed
+2. **Whey Protein** - 20-40g post-workout or as needed ([compare NZ prices](/supplement-prices/whey-protein/))
 3. **Vitamin D3** - 2000-4000 IU daily if deficient
 4. **Magnesium** - 200-400mg before bed
 5. **Caffeine** - 100-200mg pre-workout (if tolerated)
@@ -5252,7 +5252,7 @@ We read the labels and did the maths. We haven't taste-tested or lab-tested anyt
 
 Labels are from [Mighty Ape](https://www.mightyape.co.nz/mn/buy/mighty-ape-optimum-nutrition-gold-standard-100-whey-double-rich-chocolate-227kg-21513026/), [Musashi NZ](https://nz.musashi.com/products/100-whey-protein-powder) and [NZProtein](https://www.nzprotein.co.nz/product/nz-whey-1kg-2-2lbs) on 2 January 2027. So are the Optimum and NZProtein prices. The Musashi price is a sale price from [Sprint Fit](https://www.sprintfit.co.nz/product/3619/musashi-100-whey-protein) the same day. All are non-member prices before delivery. Other flavours and shops will differ.
 
-**Prices move a lot.** The same Optimum tub cost $199.95 at another NZ shop, or $2.81 per 25g of protein. Musashi lists its tub at $202.90 on its own site, or $3.26. See our [NZ supplement price comparison](/supplement-prices/) before you buy.
+**Prices move a lot.** The same Optimum tub cost $199.95 at another NZ shop, or $2.81 per 25g of protein. Musashi lists its tub at $202.90 on its own site, or $3.26. See [NZ whey prices, updated daily](/supplement-prices/whey-protein/) before you buy.
 
 ## Optimum Nutrition vs Musashi
 

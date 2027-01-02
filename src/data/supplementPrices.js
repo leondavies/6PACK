@@ -151,10 +151,51 @@ export const creatineTubs = [
   { id: 'pvl-creatine-300', name: 'PVL 100% Pure Creatine', size: '300g', amount: 300, tested: 'Informed Choice' },
 ];
 
-// Creatine tubs in stock somewhere, cheapest per 5g first.
-export function rankCreatine(now = Date.now(), source = offers) {
-  return creatineTubs
-    .map((tub) => ({ ...tub, best: rankOffers(tub, creatine.dose, now, source).best }))
+// Every powder on /supplement-prices/whey-protein/. `type` comes from the ingredients or shop description,
+// not the name on the tub: 'whey' has no other protein source, 'isolate' is whey isolate or
+// hydrolysate, and 'blend' adds milk protein, caseinate, plant protein or creamer.
+// Protein is serves x grams per serve from the label or shop page.
+const wheyTypes = {
+  'optimum-whey': { type: 'whey', tested: 'Informed Choice' },
+  'musashi-whey': { type: 'whey', tested: 'Informed Sport' },
+  'muscletech-whey-gold': { type: 'whey' },
+  'musashi-high-protein': { type: 'blend', tested: 'Informed Sport' },
+  'optimum-isolate': { type: 'isolate', tested: 'Informed Choice' },
+  'rule1-isolate': { type: 'isolate', tested: 'Informed Choice' },
+};
+export const wheyTubs = [
+  ...groups.flatMap((g) => g.products)
+    .filter((p) => wheyTypes[p.id])
+    .flatMap((p) => p.sizes.map((s) => ({ ...s, name: p.name, ...wheyTypes[p.id] }))),
+  { id: 'balance-whey-2000', type: 'whey', name: 'Balance 100% Whey', size: '2kg', amount: 71 * 21 },
+  { id: 'balance-whey-1000', type: 'whey', name: 'Balance 100% Whey', size: '1kg', amount: 35 * 21 },
+  { id: 'basic-whey-2270', type: 'whey', name: 'Basic Supplements Basic Whey', size: '5lb', amount: 64 * 24 },
+  { id: 'musclepharm-whey-2270', type: 'whey', name: 'MusclePharm Combat 100% Whey', size: '5lb', amount: 67 * 24, tested: 'Informed Choice' },
+  { id: 'rule1-whey-2270', type: 'whey', name: 'Rule 1 Whey', size: '5lb', amount: 68 * 24, tested: 'Informed Choice' },
+  { id: 'rule1-whey-907', type: 'whey', name: 'Rule 1 Whey', size: '2lb', amount: 28 * 24, tested: 'Informed Choice' },
+  { id: 'ghost-whey-907', type: 'whey', name: 'Ghost Whey', size: '2lb', amount: 26 * 25 },
+  { id: 'nothing-naughty-whey-1000', type: 'whey', name: 'Nothing Naughty Whey', size: '1kg', amount: 40 * 17.7 },
+  { id: 'eat-me-whey-1000', type: 'whey', name: 'Eat Me Premium 100% Whey', size: '1kg', amount: (1000 * 23) / 31 },
+  { id: 'xplosiv-whey-2270', type: 'whey', name: 'Xplosiv NZ Whey', size: '5lb', amount: 75 * 22, tested: 'HASTA' },
+  { id: 'dymatize-isolate-2270', type: 'isolate', name: 'Dymatize ISO100', size: '5lb', amount: 70 * 25, tested: 'Informed Choice' },
+  { id: 'dymatize-isolate-1360', type: 'isolate', name: 'Dymatize ISO100', size: '3lb', amount: 42 * 25, tested: 'Informed Choice' },
+  { id: 'athletech-isolate-2270', type: 'isolate', name: 'Athletech ISO 27', size: '5lb', amount: (2270 * 27.1) / 34 },
+  { id: 'athletech-isolate-907', type: 'isolate', name: 'Athletech ISO 27', size: '2lb', amount: (907 * 27.1) / 34 },
+  { id: 'pvl-isolate-2270', type: 'isolate', name: 'PVL IsoGold', size: '5lb', amount: 76 * 27, tested: 'Informed Choice' },
+  { id: 'basic-isolate-2270', type: 'isolate', name: 'Basic Supplements Isolate', size: '5lb', amount: 72 * 26 },
+  { id: 'feral-blend-2270', type: 'blend', name: 'Pack Nutrition Feral Whey Protein', size: '5lb', amount: 58 * 21.7 },
+  { id: 'xplosiv-blend-2270', type: 'blend', name: 'Xplosiv NZ Whey Blend', size: '5lb', amount: 58 * 22.4 },
+  { id: 'optimum-performance-1950', type: 'blend', name: 'Optimum Nutrition Performance Whey', size: '1.95kg', amount: 50 * 22 },
+  { id: 'athletech-purest-2270', type: 'blend', name: 'Athletech Pürest NZ Whey+', size: '5lb', amount: 57 * 25 },
+];
+
+export const rankCreatine = (now, source) => rankTubs(creatineTubs, creatine.dose, now, source);
+export const rankWhey = (now, source) => rankTubs(wheyTubs, protein.dose, now, source);
+
+// Tubs in stock somewhere, cheapest per dose first.
+function rankTubs(tubs, dose, now = Date.now(), source = offers) {
+  return tubs
+    .map((tub) => ({ ...tub, best: rankOffers(tub, dose, now, source).best }))
     .filter((tub) => tub.best)
     .sort((a, b) => a.best.rank / a.amount - b.best.rank / b.amount);
 }

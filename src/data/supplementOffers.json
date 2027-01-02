@@ -205,6 +205,13 @@
       "price": 199.95,
       "checked": "2027-01-02",
       "url": "https://www.sportsfuel.co.nz/products/nitro-tech-100-whey-gold-5-5lb"
+    },
+    {
+      "shop": "sprintFit",
+      "price": 159.95,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/5980/muscletech-nitro-tech-100-whey-gold",
+      "variant": "5Lb"
     }
   ],
   "optimum-isolate-2270": [
@@ -669,6 +676,204 @@
       "checked": "2027-01-02",
       "url": "https://www.sprintfit.co.nz/product/5457/pvl-100-pure-creatine",
       "variant": "300G"
+    }
+  ],
+  "balance-whey-2000": [
+    {
+      "shop": "sprintFit",
+      "price": 119.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/715/balance-sports-nutrition-100-whey-protein",
+      "variant": "2 Kg"
+    }
+  ],
+  "balance-whey-1000": [
+    {
+      "shop": "sprintFit",
+      "price": 67.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/715/balance-sports-nutrition-100-whey-protein",
+      "variant": "1 Kg"
+    }
+  ],
+  "basic-whey-2270": [
+    {
+      "shop": "sprintFit",
+      "price": 131.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/6243/basic-supplements-basic-whey",
+      "variant": "5Lb"
+    }
+  ],
+  "musclepharm-whey-2270": [
+    {
+      "shop": "sprintFit",
+      "price": 139.95,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/2761/musclepharm-combat-5lb-100-whey",
+      "variant": "5Lb"
+    },
+    {
+      "shop": "xplosiv",
+      "price": 166.45,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/musclepharm-combat-100-whey-5lb.html"
+    }
+  ],
+  "rule1-whey-2270": [
+    {
+      "shop": "sprintFit",
+      "price": 183.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/2656/rule-1-whey-protein",
+      "variant": "5Lb"
+    },
+    {
+      "shop": "xplosiv",
+      "price": 183.96,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/rule-1-whey-blend-5lb.html"
+    }
+  ],
+  "rule1-whey-907": [
+    {
+      "shop": "sprintFit",
+      "price": 79.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/2656/rule-1-whey-protein",
+      "variant": "2Lb"
+    }
+  ],
+  "ghost-whey-907": [
+    {
+      "shop": "xplosiv",
+      "price": 94.45,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/ghost-whey-protein-2lb.html"
+    },
+    {
+      "shop": "sprintFit",
+      "price": 95.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/3343/ghost-lifestyle-whey",
+      "variant": "2Lb"
+    }
+  ],
+  "nothing-naughty-whey-1000": [
+    {
+      "shop": "xplosiv",
+      "price": 64.75,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/nothing-naughty-whey-protein-1kg.html"
+    }
+  ],
+  "eat-me-whey-1000": [
+    {
+      "shop": "xplosiv",
+      "price": 62.95,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/eat-me-premium-100-whey-protein-1kg.html"
+    }
+  ],
+  "xplosiv-whey-2270": [
+    {
+      "shop": "xplosiv",
+      "price": 152.96,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/xplosiv-nz-whey-premium-protein-tested-5lb.html"
+    }
+  ],
+  "dymatize-isolate-2270": [
+    {
+      "shop": "sprintFit",
+      "price": 219.95,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/199/dymatize-iso-100",
+      "variant": "5Lb"
+    }
+  ],
+  "dymatize-isolate-1360": [
+    {
+      "shop": "sprintFit",
+      "price": 149.95,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/199/dymatize-iso-100",
+      "variant": "3Lb"
+    }
+  ],
+  "athletech-isolate-2270": [
+    {
+      "shop": "sprintFit",
+      "price": 207.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/6560/athletech-iso-27-protein-isolate-hydrolysate",
+      "variant": "5Lb"
+    }
+  ],
+  "athletech-isolate-907": [
+    {
+      "shop": "sprintFit",
+      "price": 91.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/6560/athletech-iso-27-protein-isolate-hydrolysate",
+      "variant": "2Lb"
+    },
+    {
+      "shop": "xplosiv",
+      "price": 91.96,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/athletech-iso-27-whey-protein-isolate-2lb.html"
+    }
+  ],
+  "pvl-isolate-2270": [
+    {
+      "shop": "sprintFit",
+      "price": 239.92,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/5169/pvl-gold-series-isogold",
+      "variant": "5Lb"
+    }
+  ],
+  "basic-isolate-2270": [
+    {
+      "shop": "sprintFit",
+      "price": 191.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/6512/basic-supplements-isolate",
+      "variant": "5Lb"
+    }
+  ],
+  "feral-blend-2270": [
+    {
+      "shop": "xplosiv",
+      "price": 89.95,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/pack-nutrition-feral-whey-protein-5lb.html"
+    }
+  ],
+  "xplosiv-blend-2270": [
+    {
+      "shop": "xplosiv",
+      "price": 115,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/xplosiv-nz-whey-blend-5lb.html"
+    }
+  ],
+  "optimum-performance-1950": [
+    {
+      "shop": "sprintFit",
+      "price": 127.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/5205/optimum-nutrition-performance-whey",
+      "variant": "50 Serves"
+    }
+  ],
+  "athletech-purest-2270": [
+    {
+      "shop": "xplosiv",
+      "price": 135.96,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/athletech-purest-nz-whey-5lb-athpurestwhey5lb.html"
     }
   ]
 }

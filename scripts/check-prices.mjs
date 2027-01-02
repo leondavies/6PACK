@@ -1,11 +1,11 @@
 // Tests for the price page. Run with `npm run check:prices`.
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { groups, cheapCreatine, creatineTubs, rankCreatine, rankOffers, shops, MAX_AGE_DAYS } from '../src/data/supplementPrices.js';
+import { groups, cheapCreatine, creatineTubs, wheyTubs, rankCreatine, rankOffers, rankWhey, shops, MAX_AGE_DAYS } from '../src/data/supplementPrices.js';
 import { applyReading, readPrice } from './update-prices.mjs';
 
 const data = JSON.parse(fs.readFileSync(new URL('../src/data/supplementOffers.json', import.meta.url), 'utf8'));
-const all = [...groups.flatMap((g) => g.products).flatMap((p) => p.sizes), ...cheapCreatine, ...creatineTubs];
+const all = [...groups.flatMap((g) => g.products).flatMap((p) => p.sizes), ...cheapCreatine, ...creatineTubs, ...wheyTubs];
 const sizes = [...new Map(all.map((s) => [s.id, s])).values()];
 all.forEach((s) => assert.equal(s.amount, sizes.find((x) => x.id === s.id).amount, `${s.id} has two amounts`));
 
@@ -70,9 +70,11 @@ const { rows } = rankOffers({ id: 't', amount: 100 }, 5, now, source);
 assert.deepEqual(rows.map((r) => r.shop), ['nzMuscle', 'xplosiv']);
 assert.equal(rankOffers({ id: 't', amount: 100 }, 5, now, { t: [] }).best, null);
 
-const creatineNow = Date.parse(Object.values(data).flat().map((x) => x.checked).sort().at(-1));
-const ranked = rankCreatine(creatineNow, data);
-assert.ok(ranked.length >= 5, 'too few creatine prices to publish');
-assert.ok(ranked.every((t, i) => !i || ranked[i - 1].best.rank / ranked[i - 1].amount <= t.best.rank / t.amount));
+const latest = Date.parse(Object.values(data).flat().map((x) => x.checked).sort().at(-1));
+for (const ranked of [rankCreatine(latest, data), rankWhey(latest, data)]) {
+  assert.ok(ranked.length >= 5, 'too few prices to publish');
+  assert.ok(ranked.every((t, i) => !i || ranked[i - 1].best.rank / ranked[i - 1].amount <= t.best.rank / t.amount));
+}
+assert.ok(wheyTubs.every((t) => ['whey', 'isolate', 'blend'].includes(t.type)));
 
 console.log(`Price checks passed: ${sizes.length} sizes, ${Object.values(data).flat().length} prices.`);
