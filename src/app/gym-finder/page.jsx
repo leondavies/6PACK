@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import { gyms, getUniqueCities, getUniqueChains, calculateDistance } from '../../data/gyms';
 import { geocodeAddress, searchGymsNearby } from '../../services/googlePlaces';
 import { GymFinderSEO } from '../../components/SEO';
+import { track } from '../../utils/analytics';
 import PageHeader from '../../components/PageHeader';
 
 const field = 'block w-full border border-gray-400 bg-white px-3 py-3';
@@ -102,6 +103,8 @@ export default function GymFinderPage() {
         if (nearbyGyms && nearbyGyms.length > 0) {
           setDisplayedGyms(nearbyGyms);
           setUseGooglePlaces(true);
+          // No location: only whether the search worked
+          track('gym_search', { results: nearbyGyms.length, live: true });
           setLoading(false);
           return;
         }
@@ -122,6 +125,7 @@ export default function GymFinderPage() {
 
       setDisplayedGyms(gymsWithDistance);
       setUseGooglePlaces(false);
+      track('gym_search', { results: 0, live: false });
     } catch (error) {
       console.error('Error fetching nearby gyms:', error);
       setLocationError('Error loading gyms. Showing all available gyms.');
@@ -338,6 +342,7 @@ export default function GymFinderPage() {
                   </p>
                   <p className="mt-3 flex gap-6">
                     <a
+                      data-cta="gym_website"
                       href={gym.website || `https://www.google.com/search?q=${encodeURIComponent(`${gym.name} ${gym.address}`)}`}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -345,7 +350,7 @@ export default function GymFinderPage() {
                     >
                       {gym.website ? 'Website' : 'Look it up'}
                     </a>
-                    {useGooglePlaces && gym.phone && <a href={`tel:${gym.phone}`} className="link">Call</a>}
+                    {useGooglePlaces && gym.phone && <a data-cta="gym_call" href={`tel:${gym.phone}`} className="link">Call</a>}
                   </p>
                 </div>
               </li>
@@ -373,7 +378,7 @@ export default function GymFinderPage() {
         )}
 
         <p className="mt-10 max-w-2xl text-gray-700">
-          Run a gym? <a href="mailto:info@6pack.co.nz?subject=Gym%20listing%20on%206Pack" className="link">Email us about a sponsored spot</a> at
+          Run a gym? <a data-cta="gym_sponsor_enquiry" href="mailto:info@6pack.co.nz?subject=Gym%20listing%20on%206Pack" className="link">Email us about a sponsored spot</a> at
           the top of these results.
         </p>
       </div>

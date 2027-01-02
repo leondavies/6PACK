@@ -15,7 +15,7 @@ export const metadata = {
 export default function PrivacyPage() {
   return (
     <>
-      <PageHeader title="Privacy policy" intro="Last updated 1 January 2025." />
+      <PageHeader title="Privacy policy" intro="Last updated 2 January 2027." />
       <div className="wrap pb-20 pt-4">
 
           <div className="prose prose-lg max-w-2xl">
@@ -75,10 +75,20 @@ export default function PrivacyPage() {
               Your calculator results and preferences are stored locally in your browser using localStorage technology. This means:
             </p>
             <ul className="list-disc pl-6 mb-4 text-gray-700">
-              <li>Data stays on your device and is not transmitted to our servers</li>
+              <li>Saved results stay on your device and are not sent to our servers</li>
               <li>Clearing your browser data will delete saved results</li>
               <li>We cannot access or recover your locally stored data</li>
             </ul>
+            <p>
+              The workout planner saves your answers and plan in the same way. It does not save your answers to the
+              safety questions at all.
+            </p>
+            <p>
+              If you accept analytics cookies, we record which tools you use, what you share and which of our buttons you
+              click. For the workout planner this includes your goal, experience, training days, session length,
+              equipment, extra focus and any exercises you swap. We never send analytics your body measurements,
+              calculator results, answers to the safety questions or the movements you leave out.
+            </p>
             <p>
               For data we do collect (analytics, emails), we implement industry-standard security measures including encryption, secure servers, and regular security audits.
             </p>

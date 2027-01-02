@@ -8,6 +8,7 @@ import Logo from './Logo';
 const links = [
   { href: '/how-to-get-a-six-pack/', label: 'Six pack guide' },
   { href: '/calculators/', label: 'Calculators' },
+  { href: '/workout-planner/', label: 'Planner' },
   { href: '/workouts/', label: 'Workouts' },
   { href: '/articles/', label: 'Articles' },
   { href: '/gym-finder/', label: 'Gym finder' },
@@ -22,13 +23,13 @@ export default function Header() {
   const isActive = (href) => `${pathname}/`.replace('//', '/').startsWith(href);
 
   return (
-    <header className="sticky top-0 z-40 border-b-2 border-ink bg-white">
+    <header className="sticky top-0 z-40 border-b-2 border-ink bg-white print:hidden">
       <div className="wrap flex h-16 items-center justify-between">
         <Link href="/" aria-label="6Pack NZ home">
           <Logo />
         </Link>
 
-        <nav aria-label="Main" className="hidden h-full gap-7 md:flex">
+        <nav aria-label="Main" className="hidden h-full gap-4 md:flex lg:gap-7">
           {links.map(({ href, label }) => (
             <Link
               key={href}

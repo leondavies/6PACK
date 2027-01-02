@@ -85,7 +85,7 @@ const faqs = [
 ];
 
 const A = ({ href, children }) => (
-  <Link href={href} className="link">
+  <Link href={href} data-cta="guide_link" className="link">
     {children}
   </Link>
 );
@@ -242,7 +242,8 @@ export default function SixPackGuidePage() {
               <li><strong>Walking:</strong> the easiest way to burn more energy without wrecking your recovery</li>
             </ul>
             <p>
-              For full routines from beginner to advanced, at home or in the gym, use the{' '}
+              To get this as a full plan for your days and gear, use the free{' '}
+              <A href="/workout-planner/">workout planner</A>. For ab routines from beginner to advanced, at home or in the gym, use the{' '}
               <A href="/workouts/core/">core and abs workout guide</A>. If you want to train somewhere with weights, try
               the <A href="/gym-finder/">NZ gym finder</A>.
             </p>

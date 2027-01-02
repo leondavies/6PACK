@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import { shareUrl, track } from '../../utils/analytics';
 import { Share2, Facebook, Twitter, Copy, Check } from 'lucide-react';
 
 const ArticleShare = ({ 
@@ -15,9 +16,12 @@ const ArticleShare = ({
   const fullUrl = url || window.location.href;
   const shareText = `${title}\n\n${excerpt}`;
 
+  const trackShare = (method) => track('share', { method, content_type: 'article', item_id: window.location.pathname });
+
   const handleCopyLink = async () => {
     try {
-      await navigator.clipboard.writeText(fullUrl);
+      await navigator.clipboard.writeText(shareUrl(fullUrl, 'copy_link'));
+      trackShare('copy_link');
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch (err) {
@@ -26,13 +30,15 @@ const ArticleShare = ({
   };
 
   const handleFacebookShare = () => {
-    const facebookUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(fullUrl)}`;
+    const facebookUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl(fullUrl, 'facebook'))}`;
+    trackShare('facebook');
     window.open(facebookUrl, '_blank', 'width=600,height=400');
   };
 
   const handleTwitterShare = () => {
     const tweetText = `${shareText}\n\nRead more at 6Pack.co.nz #Fitness #6PackNZ`;
-    const twitterUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(tweetText)}&url=${encodeURIComponent(fullUrl)}`;
+    const twitterUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(tweetText)}&url=${encodeURIComponent(shareUrl(fullUrl, 'twitter'))}`;
+    trackShare('twitter');
     window.open(twitterUrl, '_blank', 'width=600,height=400');
   };
 

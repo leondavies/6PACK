@@ -1,7 +1,7 @@
 # Workout planner: questionnaire-based plans
 
 **Date:** 2027-01-02
-**Status:** Proposed, not approved
+**Status:** Free version built. Trainer review and the paid version are still to do.
 
 ## Recommendation
 

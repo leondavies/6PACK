@@ -9,8 +9,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `npm run dev` - dev server on http://localhost:3000
 - `npm run build` - production build; the main verification step. Its route table lists the prerendered articles and calculator variants.
 - `npm start` - serve the production build
+- `npm run check:planner` - builds a workout plan for every combination of answers and fails if one breaks a rule. Run it after any change to the planner.
 
-There is no test suite. Verify with a build plus a manual check in the browser.
+There is no other test suite. Verify with a build plus a manual check in the browser.
 
 There is no linter. Do not add `output: 'export'` to the config; the gym finder needs its API routes.
 
@@ -57,13 +58,29 @@ To add a landing page for one of those four, add an entry to `calculatorLandingP
 
 The data for the chest, legs and core guides is inline in `src/app/workouts/[slug]/page.jsx`. New guides must also be added by hand to `src/app/sitemap.js`.
 
+### Workout planner
+
+`src/app/workout-planner/page.jsx` renders `src/components/planner/WorkoutPlanner.jsx`. The questions and plan rules are pure functions in `src/utils/buildPlan.js`; the exercise library is `src/data/exercises.js`. The design is in `docs/plans/2027-01-02-workout-planner-design.md`.
+
+- Plans come from fixed rules, not AI, so every combination can be checked.
+- Answers and swaps are saved in `localStorage` only. Do not put them in the URL or in analytics events, and do not save the answers to the health questions.
+- Any yes to the health question, or an age under 18, must stop the plan from being built.
+- Do not say a trainer reviewed the plans unless one has.
+
+The macro and BMR calculators do not give weight-loss targets below a BMI of 18.5 (`src/utils/bodyWeight.js`).
+
 ### Gym finder
 
 `src/app/gym-finder/page.jsx` calls `src/services/googlePlaces.js`, which calls the proxies in `src/app/api/` (`geocode`, `autocomplete`, `gyms/nearby`, `gyms/photo`), which call Google. If that fails, the page falls back to the static list in `src/data/gyms.js`, whose ratings, hours, phone numbers and photos are unchecked, so the page shows only names, addresses and websites from it. The photo route must never send the Google URL to the browser, because it contains the API key. Each API route repeats its own CORS origin allowlist, so change all four together.
 
 ### Analytics
 
-Google Tag Manager is loaded only after the visitor accepts cookies, in `src/components/CookieConsent.jsx`. Do not add it to the root layout.
+`src/utils/analytics.js` is the only code that loads or sends to Google, and only after the visitor accepts cookies. Do not add tags to the root layout. Events, setup and what to watch are in `docs/analytics.md`.
+
+- Count an action with `track('event_name', { ... })`. Count a link with `data-cta="name"`; `src/components/SiteAnalytics.jsx` picks up the click.
+- `NEXT_PUBLIC_GA_ID` switches from the Tag Manager container to GA4 directly. It is public and needs a redeploy to take effect.
+- Never send body measurements, calculator results, health answers or locations. Shared calculator links carry measurements in the URL, so page addresses must go through `safeUrl()`.
+- If you track something new about a person, update the privacy page.
 
 ## SEO conventions
 

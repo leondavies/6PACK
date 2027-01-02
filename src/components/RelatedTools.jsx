@@ -8,18 +8,18 @@ const tools = {
   macroGain: { href: '/calculators/macro/muscle-gain/', label: 'Muscle-gain macro calculator', text: 'Get calorie and protein targets for a bulk.' },
   macro: { href: '/calculators/macro/', label: 'Macro calculator', text: 'Set your protein, carbs and fat.' },
   oneRepMax: { href: '/calculators/one-rep-max/', label: '1RM calculator', text: 'Estimate your max and training weights.' },
+  planner: { href: '/workout-planner/', label: 'Workout planner', text: 'Build a free 8-week plan for home or the gym.' },
   core: { href: '/workouts/core/', label: 'Core and abs workouts', text: 'Home and gym routines for every level.' },
-  workouts: { href: '/workouts/', label: 'Workout guides', text: 'Chest, legs and core routines.' },
   gyms: { href: '/gym-finder/', label: 'NZ gym finder', text: 'Find a gym near you.' },
 };
 
 const byCategory = {
-  'Muscle Building': ['macroGain', 'oneRepMax', 'workouts'],
+  'Muscle Building': ['planner', 'macroGain', 'oneRepMax'],
   'Weight Loss': ['sixPack', 'tdee', 'macroLoss'],
-  'Strength Training': ['oneRepMax', 'workouts', 'gyms'],
+  'Strength Training': ['planner', 'oneRepMax', 'gyms'],
   Nutrition: ['macro', 'tdee', 'sixPack'],
-  'Cardio & HIIT': ['tdee', 'sixPack', 'core'],
-  'Recovery & Wellness': ['workouts', 'tdee', 'gyms'],
+  'Cardio & HIIT': ['planner', 'tdee', 'sixPack'],
+  'Recovery & Wellness': ['planner', 'tdee', 'gyms'],
 };
 
 // Links from an article to the most relevant tools for its category.
@@ -31,7 +31,7 @@ export default function RelatedTools({ category }) {
       <ul className="mt-2">
         {keys.map((key) => (
           <li key={key} className="border-b border-gray-200">
-            <Link href={tools[key].href} className="group block py-4 sm:flex sm:items-baseline sm:gap-6">
+            <Link href={tools[key].href} data-cta={`related_${key}`} className="group block py-4 sm:flex sm:items-baseline sm:gap-6">
               <span className="block text-lg font-bold group-hover:text-primary-700 sm:w-72 sm:flex-shrink-0">{tools[key].label}</span>
               <span className="block text-gray-700">{tools[key].text}</span>
             </Link>

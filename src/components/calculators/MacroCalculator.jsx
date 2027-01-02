@@ -2,7 +2,10 @@
 
 import { useState, useEffect } from "react";
 import ShareResults from "../ui/ShareResults";
+import { track } from "../../utils/analytics";
 import MedicalDisclaimer from "../MedicalDisclaimer";
+import UnderweightNotice from "./UnderweightNotice";
+import { isUnderweight } from "../../utils/bodyWeight";
 
 // Interactive widget. Reads shared results from the URL in an effect rather than
 // with useSearchParams, so the whole form is prerendered for search engines.
@@ -20,6 +23,7 @@ export default function MacroCalculator({ prefill = {} }) {
   const [carbs, setCarbs] = useState(null);
   const [fat, setFat] = useState(null);
   const [recommendations, setRecommendations] = useState([]);
+  const [underweight, setUnderweight] = useState(false);
   const [isSharedResult, setIsSharedResult] = useState(false);
 
   // Load shared results from URL parameters
@@ -44,7 +48,9 @@ export default function MacroCalculator({ prefill = {} }) {
       setUnit(sharedUnit || 'metric');
       setIsSharedResult(true);
 
-      if (sharedCalories) {
+      if (sharedGoal === 'lose' && isUnderweight(sharedHeight, sharedWeight, sharedUnit)) {
+        setUnderweight(true);
+      } else if (sharedCalories) {
         const cal = parseInt(sharedCalories);
         setCalories(cal);
         calculateMacrosFromCalories(cal, sharedGoal || 'maintain');
@@ -96,6 +102,15 @@ export default function MacroCalculator({ prefill = {} }) {
 
   const calculateMacros = () => {
     if (!validateInputs()) return;
+
+    // No weight-loss targets for anyone already below a healthy weight
+    const blocked = goal === "lose" && isUnderweight(height, weight, unit);
+    setUnderweight(blocked);
+    if (blocked) {
+      setCalories(null);
+      return;
+    }
+    track('calculator_complete', { calculator: 'macro' });
 
     const ageNum = parseInt(age);
     let heightCm = parseFloat(height);
@@ -215,6 +230,7 @@ export default function MacroCalculator({ prefill = {} }) {
     setCarbs(null);
     setFat(null);
     setRecommendations([]);
+    setUnderweight(false);
     setIsSharedResult(false);
 
     window.history.replaceState({}, '', '/calculators/macro');
@@ -374,6 +390,7 @@ export default function MacroCalculator({ prefill = {} }) {
 
         {/* Results */}
         <div className="space-y-6">
+          {underweight && <UnderweightNotice />}
           {calories && protein && carbs && fat && (
             <>
               <div className="border-t-2 border-ink pt-5">

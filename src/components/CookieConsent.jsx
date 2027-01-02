@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
+import { setConsent } from '../utils/analytics';
 
 const CookieConsent = () => {
   const [showBanner, setShowBanner] = useState(false);
@@ -17,37 +18,16 @@ const CookieConsent = () => {
         setShowBanner(true);
         setTimeout(() => setIsVisible(true), 100); // Trigger animation
       }, 1000);
-    } else if (consent === 'accepted') {
-      // Load GTM if previously accepted
-      loadGTM();
     }
   }, []);
 
-  const loadGTM = () => {
-    // Only load GTM if it hasn't been loaded yet
-    if (window.dataLayer) return;
-
-    // Google Tag Manager
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){window.dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'GTM-P7M9CTMZ');
-
-    // Load GTM script
-    const script = document.createElement('script');
-    script.async = true;
-    script.src = 'https://www.googletagmanager.com/gtag/js?id=GTM-P7M9CTMZ';
-    document.head.appendChild(script);
-  };
-
   const handleAccept = () => {
-    localStorage.setItem('cookie-consent', 'accepted');
-    loadGTM();
+    setConsent(true);
     closeBanner();
   };
 
   const handleReject = () => {
-    localStorage.setItem('cookie-consent', 'rejected');
+    setConsent(false);
     closeBanner();
   };
 
@@ -62,7 +42,7 @@ const CookieConsent = () => {
     <div
       role="region"
       aria-label="Cookie preferences"
-      className={`fixed bottom-0 left-0 right-0 z-50 border-t-2 border-ink bg-white transition-transform duration-300 ${
+      className={`fixed bottom-0 left-0 right-0 z-50 border-t-2 border-ink bg-white print:hidden transition-transform duration-300 ${
         isVisible ? 'translate-y-0' : 'translate-y-full'
       }`}
     >

@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import ShareResults from "../ui/ShareResults";
+import { track } from "../../utils/analytics";
 import MedicalDisclaimer from "../MedicalDisclaimer";
 
 // Interactive widget. Reads shared results from the URL in an effect rather than
@@ -86,6 +87,7 @@ export default function OneRepMaxCalculator({ prefill = {} }) {
 
   const calculateOneRepMax = () => {
     if (!validateInputs()) return;
+    track('calculator_complete', { calculator: 'one-rep-max' });
 
     const weightNum = parseFloat(weight);
     const repsNum = parseInt(reps);
