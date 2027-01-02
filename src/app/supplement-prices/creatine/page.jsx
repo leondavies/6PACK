@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import PageHeader from '../../../components/PageHeader';
+import { PriceRanking, ShopLink, cost } from '../../../components/PriceRanking';
 import SEO, { FAQPageSchema } from '../../../components/SEO';
 import { MAX_AGE_DAYS, rankCreatine, shops } from '../../../data/supplementPrices';
 
@@ -27,8 +28,6 @@ export const metadata = {
   twitter: { card: 'summary_large_image', title, description, images: ['/og-image.jpg'] },
 };
 
-const day = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-NZ', { day: 'numeric', month: 'short', timeZone: 'UTC' });
-const money = (n) => `$${n.toFixed(2)}`;
 const cents = (n) => `${Math.round(n * 100)}c`;
 const autoShops = Object.values(shops).filter((s) => s.auto).map((s) => s.name).join(' and ');
 
@@ -59,18 +58,8 @@ const faqs = [
   },
 ];
 
-const th = 'py-2 pr-3 align-bottom font-bold';
-const td = 'py-3 pr-3 align-top';
 const h2 = 'display mt-14 text-4xl sm:text-5xl';
 const p = 'mt-4 text-lg leading-relaxed text-gray-700';
-
-function ShopLink({ tub, children }) {
-  return (
-    <a href={tub.best.url} target="_blank" rel="nofollow noopener noreferrer" data-cta={`creatine_${tub.best.shop}`} className="link">{children}</a>
-  );
-}
-
-const cost = (tub) => `${money(tub.best.total)}${tub.best.delivery === null ? ' plus delivery' : ' delivered'}`;
 
 export default function CreatinePricesPage() {
   const tubs = rankCreatine();
@@ -104,18 +93,18 @@ export default function CreatinePricesPage() {
               <h2 className="display text-4xl sm:text-5xl">Our picks today</h2>
               <ul className="mt-4 list-disc space-y-3 pl-6 text-lg text-gray-700">
                 <li>
-                  <strong className="text-ink">Cheapest per serve:</strong> <ShopLink tub={cheapest}>{cheapest.name} {cheapest.size}</ShopLink> from {cheapest.best.name}.
+                  <strong className="text-ink">Cheapest per serve:</strong> <ShopLink cta="creatine" tub={cheapest}>{cheapest.name} {cheapest.size}</ShopLink> from {cheapest.best.name}.
                   It’s {cost(cheapest)}, or <strong className="text-ink">{cents(cheapest.best.perDose)} per 5g</strong>. That’s about ${Math.round(cheapest.best.perDose * 365)} for a year.
                 </li>
                 {starter && starter.id !== cheapest.id && (
                   <li>
-                    <strong className="text-ink">Lowest price for two months or more:</strong> <ShopLink tub={starter}>{starter.name} {starter.size}</ShopLink> from {starter.best.name}.
+                    <strong className="text-ink">Lowest price for two months or more:</strong> <ShopLink cta="creatine" tub={starter}>{starter.name} {starter.size}</ShopLink> from {starter.best.name}.
                     It’s {cost(starter)}, or {cents(starter.best.perDose)} per 5g, and lasts about {Math.round(starter.amount / 5 / 30)} months.
                   </li>
                 )}
                 {tested && (
                   <li>
-                    <strong className="text-ink">Cheapest tested for banned substances:</strong> <ShopLink tub={tested}>{tested.name} {tested.size}</ShopLink> from {tested.best.name}.
+                    <strong className="text-ink">Cheapest tested for banned substances:</strong> <ShopLink cta="creatine" tub={tested}>{tested.name} {tested.size}</ShopLink> from {tested.best.name}.
                     It’s {cost(tested)}, or {cents(tested.best.perDose)} per 5g. <a href="#tested" className="link">What tested means</a>.
                   </li>
                 )}
@@ -128,34 +117,7 @@ export default function CreatinePricesPage() {
 
           <h2 className={h2}>Every tub, cheapest first</h2>
           <p className={p}>All of these are unflavoured creatine monohydrate powder. Delivery is the shop’s standard fee for one tub, and rural delivery can cost more.</p>
-          <div className="mt-6 overflow-x-auto" tabIndex={0} role="region" aria-label="Creatine prices, cheapest first">
-            <table className="w-full text-left">
-              <thead>
-                <tr className="border-b-2 border-ink">
-                  <th scope="col" className={th}>Creatine</th>
-                  <th scope="col" className={th}>Cheapest shop</th>
-                  <th scope="col" className={th}>Delivered</th>
-                  <th scope="col" className="py-2 align-bottom font-bold">Per 5g</th>
-                </tr>
-              </thead>
-              <tbody>
-                {tubs.map((tub) => (
-                  <tr key={tub.id} className="border-b border-gray-200">
-                    <th scope="row" className={`${td} font-medium`}>
-                      {tub.name}
-                      <span className="block text-sm font-normal text-gray-600">{tub.size}{tub.tested && `, ${tub.tested}`}</span>
-                    </th>
-                    <td className={td}>
-                      <ShopLink tub={tub}>{tub.best.name}</ShopLink>
-                      <span className="block text-sm text-gray-600">{day(tub.best.checked)}</span>
-                    </td>
-                    <td className={td}>{tub.best.delivery === null ? `${money(tub.best.total)} plus delivery` : money(tub.best.total)}</td>
-                    <td className="py-3 align-top font-bold">{tub.best.delivery === null && 'from '}{cents(tub.best.perDose)}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <PriceRanking tubs={tubs} cta="creatine" heading="Creatine" per="5g" format={cents} />
           <p className={p}>
             Want to see what each shop charges for Optimum Nutrition or Musashi creatine? See the <Link href="/supplement-prices/#optimum-creatine" data-cta="creatine_all_prices" className="link">full price comparison</Link>.
           </p>
