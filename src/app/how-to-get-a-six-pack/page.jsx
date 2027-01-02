@@ -243,7 +243,8 @@ export default function SixPackGuidePage() {
             </ul>
             <p>
               To get this as a full plan for your days and gear, use the free{' '}
-              <A href="/workout-planner/">workout planner</A>. For ab routines from beginner to advanced, at home or in the gym, use the{' '}
+              <A href="/workout-planner/">workout planner</A>. Or try the <A href="/six-pack-program/">free first week</A> of our
+              12-week six pack program. For ab routines from beginner to advanced, at home or in the gym, use the{' '}
               <A href="/workouts/core/">core and abs workout guide</A>. If you want to train somewhere with weights, try
               the <A href="/gym-finder/">NZ gym finder</A>.
             </p>

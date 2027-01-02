@@ -7,6 +7,7 @@ const columns = [
     links: [
       ['/how-to-get-a-six-pack/', 'How to get a six pack'],
       ['/workout-planner/', 'Workout planner'],
+      ['/six-pack-program/', '12-week program'],
       ['/workouts/', 'Workouts'],
       ['/articles/', 'Articles'],
       ['/supplement-prices/', 'Supplement prices'],

@@ -27,10 +27,10 @@ export async function POST(request) {
 
   const swaps = body.swaps && typeof body.swaps === 'object' ? body.swaps : {};
   // After the #, so the token stays out of server logs and analytics
-  const confirmUrl = body.join === true ? `${request.headers.get('origin')}/email-confirm/#${confirmToken(email)}` : null;
+  const confirmUrl = body.join === true ? `${request.headers.get('origin')}/email-confirm/#${confirmToken(email, 'newsletter')}` : null;
 
   try {
-    await sendEmail(email, planEmail(body.answers, swaps, confirmUrl));
+    await sendEmail(email, planEmail(body.answers, swaps, confirmUrl), 'workout-plan');
   } catch (error) {
     console.error('Plan email:', error.message);
     return fail('We couldn’t send the email. Please try again later, or print your plan instead.', 502);

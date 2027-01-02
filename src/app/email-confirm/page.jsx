@@ -11,7 +11,7 @@ export const metadata = {
 export default function ConfirmEmailPage() {
   return (
     <>
-      <PageHeader title="Confirm your email" intro="New plans, articles and the occasional offer from 6Pack NZ. You can unsubscribe at any time." />
+      <PageHeader title="Confirm your email" intro="One click and you’re on the list you asked to join. You can unsubscribe at any time." />
       <ConfirmEmail />
     </>
   );

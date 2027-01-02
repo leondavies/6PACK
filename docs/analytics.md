@@ -30,7 +30,8 @@ own tags and triggers before it records them.
 | `planner_swap` | exercise swapped | new exercise |
 | `planner_print` | print or PDF button | none |
 | `planner_email` | plan emailed | whether they asked to join the list |
-| `email_confirmed` | joined the mailing list | none |
+| `program_signup` | asked to hear when the six pack program is ready, before confirming | none |
+| `email_confirmed` | joined a list from the emailed link | which list: `newsletter` or `program` |
 | `planner_reopen` | came back to a saved plan | none |
 | `calculator_complete` | result calculated | which calculator |
 | `share` | copy link, Facebook, Twitter | method, page |
@@ -53,7 +54,7 @@ counts page views without cookies, so use it for total traffic.
 | Which pages start the most plans? | `planner_start` by landing page |
 | How many who start finish? | `planner_complete` / `planner_start` |
 | Do people come back? | `planner_reopen` |
-| How many plans turn into subscribers? | `email_confirmed` / `planner_complete` |
+| How many plans turn into subscribers? | `email_confirmed` with list `newsletter` / `planner_complete` |
 | What would they buy? | `planner_complete` by goal and equipment |
 | Which links move people along? | `cta_click` by `cta` and page |
 | Are gyms getting leads from us? | `cta_click` for `gym_website` and `gym_call` |
