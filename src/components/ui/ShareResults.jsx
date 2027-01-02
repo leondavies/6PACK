@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { shareUrl, track } from '../../utils/analytics';
 import { Share2, Facebook, Twitter, Link2, Download, Bookmark, BookmarkCheck, Copy, Check } from 'lucide-react';
 
 const ShareResults = ({ 
@@ -32,6 +33,9 @@ const ShareResults = ({
   const shareText = `${title}\n${results}\n\nCalculated with 6Pack NZ`;
   const fullUrl = generateResultUrl();
 
+  // Which calculator, never the result itself
+  const trackShare = (method) => track('share', { method, content_type: 'calculator', item_id: window.location.pathname });
+
   const handleSaveResults = () => {
     const savedResults = JSON.parse(localStorage.getItem('6pack-saved-results') || '[]');
     const newResult = {
@@ -52,7 +56,8 @@ const ShareResults = ({
 
   const handleCopyLink = async () => {
     try {
-      await navigator.clipboard.writeText(fullUrl);
+      await navigator.clipboard.writeText(shareUrl(fullUrl, 'copy_link'));
+      trackShare('copy_link');
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch (err) {
@@ -61,18 +66,20 @@ const ShareResults = ({
   };
 
   const handleFacebookShare = () => {
-    const facebookUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(fullUrl)}`;
+    const facebookUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl(fullUrl, 'facebook'))}`;
+    trackShare('facebook');
     window.open(facebookUrl, '_blank', 'width=600,height=400');
   };
 
   const handleTwitterShare = () => {
     const tweetText = `${shareText}\n${hashtags.map(tag => `#${tag}`).join(' ')}`;
-    const twitterUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(tweetText)}&url=${encodeURIComponent(fullUrl)}`;
+    const twitterUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(tweetText)}&url=${encodeURIComponent(shareUrl(fullUrl, 'twitter'))}`;
+    trackShare('twitter');
     window.open(twitterUrl, '_blank', 'width=600,height=400');
   };
 
   const handleDownloadResults = () => {
-    const dataStr = `${title}\n${'='.repeat(title.length)}\n\n${results}\n\nCalculated: ${new Date().toLocaleDateString()}\nSource: ${fullUrl}\n\n6Pack.co.nz - New Zealand's Premier Fitness Hub`;
+    const dataStr = `${title}\n${'='.repeat(title.length)}\n\n${results}\n\nCalculated: ${new Date().toLocaleDateString()}\nSource: ${fullUrl}\n\nwww.6pack.co.nz`;
     const dataBlob = new Blob([dataStr], { type: 'text/plain' });
     const url = URL.createObjectURL(dataBlob);
     const link = document.createElement('a');

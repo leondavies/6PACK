@@ -89,6 +89,10 @@ export default function WorkoutsIndex() {
       />
 
       <div className="wrap pb-20">
+        <p className="mb-8 max-w-2xl text-lg">
+          Want a full week instead? The <Link href="/workout-planner/" data-cta="workouts_planner" className="link">workout planner</Link> builds an 8-week
+          plan around your days and gear.
+        </p>
         <ul className="border-t-2 border-ink">
           {workoutCategories.map((workout) => (
             <li key={workout.slug} className="border-b border-gray-200">

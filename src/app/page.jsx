@@ -59,7 +59,7 @@ const homeFaqs = [
   },
   {
     question: "Do I need a gym?",
-    answer: "No. Our chest, leg and core guides all include home workouts. If you want a gym, the gym finder can show you what is nearby."
+    answer: "No. The workout planner can build a plan with no gym gear, and our chest, leg and core guides all include home workouts. If you want a gym, the gym finder can show you what is nearby."
   }
 ];
 
@@ -168,9 +168,12 @@ function HomePage() {
               Find out how lean you are, how much to eat and how to train. Free, no sign-up, and written for
               New Zealand.
             </p>
-            <Link href="/how-to-get-a-six-pack/" className="mt-8 inline-block bg-white px-6 py-4 text-lg font-bold text-ink hover:bg-ink hover:text-white">
+            <Link href="/how-to-get-a-six-pack/" data-cta="home_guide" className="mt-8 inline-block bg-white px-6 py-4 text-lg font-bold text-ink hover:bg-ink hover:text-white">
               Read the six pack guide
             </Link>
+            <p className="mt-5 text-lg">
+              Or <Link href="/workout-planner/" data-cta="home_hero_planner" className="font-bold underline decoration-2 underline-offset-4 hover:no-underline">build a free workout plan</Link>.
+            </p>
           </div>
 
           {/* Six calculators, laid out as the logo: two columns, three rows */}
@@ -179,6 +182,7 @@ function HomePage() {
               <Link
                 key={calc.id}
                 href={`/calculators/${calc.id}/`}
+                data-cta={`home_calculator_${calc.id}`}
                 className="flex min-h-32 flex-col justify-between rounded-[18px] bg-ink p-4 hover:bg-white hover:text-ink sm:min-h-40 sm:p-5"
               >
                 <span className="display text-2xl sm:text-4xl">{calc.short}</span>
@@ -229,7 +233,7 @@ function HomePage() {
             </li>
             <li className="flex gap-5 py-5">
               <span className="display w-8 flex-shrink-0 text-5xl text-ink" aria-hidden="true">3</span>
-              <p>Lift two to four times a week and finish with one of the <Link href="/workouts/core/" className="link">core and ab workouts</Link>.</p>
+              <p>Lift two to four times a week. The <Link href="/workout-planner/" data-cta="home_steps_planner" className="link">workout planner</Link> builds you a plan for home or the gym.</p>
             </li>
           </ol>
         </div>
@@ -273,7 +277,7 @@ function HomePage() {
               ))}
             </ul>
             <p className="mt-5 text-gray-700">
-              Need somewhere to lift? <Link href="/gym-finder/" className="link">Find a gym near you</Link>.
+              Want the whole week planned? <Link href="/workout-planner/" data-cta="home_workouts_planner" className="link">Build a plan</Link>. Need somewhere to lift? <Link href="/gym-finder/" className="link">Find a gym near you</Link>.
             </p>
           </div>
           <div>

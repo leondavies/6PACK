@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import ShareResults from "../ui/ShareResults";
+import { track } from "../../utils/analytics";
 import MedicalDisclaimer from "../MedicalDisclaimer";
 
 // Interactive widget. Reads shared results from the URL in an effect rather than
@@ -222,7 +223,10 @@ export default function BmiCalculator() {
             {/* Calculate Button */}
             <div className="flex space-x-4">
               <button
-                onClick={calculateBMI}
+                onClick={() => {
+                  if (height && weight) track('calculator_complete', { calculator: 'bmi' });
+                  calculateBMI();
+                }}
                 className="btn flex-1 text-lg"
               >
                 Calculate BMI

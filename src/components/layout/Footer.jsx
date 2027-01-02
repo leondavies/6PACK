@@ -6,6 +6,7 @@ const columns = [
     title: 'Train and eat',
     links: [
       ['/how-to-get-a-six-pack/', 'How to get a six pack'],
+      ['/workout-planner/', 'Workout planner'],
       ['/workouts/', 'Workouts'],
       ['/articles/', 'Articles'],
       ['/gym-finder/', 'Gym finder'],
@@ -42,7 +43,7 @@ const legal = [
 
 export default function Footer() {
   return (
-    <footer className="bg-ink text-white">
+    <footer className="bg-ink text-white print:hidden">
       <div className="wrap grid gap-10 py-14 sm:grid-cols-3 lg:grid-cols-[2fr_1fr_1fr_1fr]">
         <div className="sm:col-span-3 lg:col-span-1">
           <Mark className="h-12 w-auto text-primary-500" />

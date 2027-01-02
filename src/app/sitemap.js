@@ -59,6 +59,11 @@ export default function sitemap() {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/workout-planner/`,
+      changeFrequency: 'monthly',
+      priority: 0.9,
+    },
+    {
       url: `${baseUrl}/workouts/`,
       changeFrequency: 'weekly',
       priority: 0.7,

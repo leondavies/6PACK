@@ -2,7 +2,9 @@
 
 import { useState, useEffect } from "react";
 import ShareResults from "../ui/ShareResults";
+import { track } from "../../utils/analytics";
 import MedicalDisclaimer from "../MedicalDisclaimer";
+import { isUnderweight } from "../../utils/bodyWeight";
 
 // Interactive widget. Reads shared results from the URL in an effect rather than
 // with useSearchParams, so the whole form is prerendered for search engines.
@@ -43,7 +45,7 @@ export default function BmrCalculator({ prefill = {} }) {
       if (sharedBMR && sharedTDEE) {
         setBMR(parseInt(sharedBMR));
         setTDEE(parseInt(sharedTDEE));
-        generateRecommendations(parseInt(sharedTDEE), sharedGender);
+        generateRecommendations(parseInt(sharedTDEE), sharedGender, isUnderweight(sharedHeight, sharedWeight, sharedUnit));
       }
     }
   }, []);
@@ -86,6 +88,7 @@ export default function BmrCalculator({ prefill = {} }) {
 
   const calculateBMR = () => {
     if (!validateInputs()) return;
+    track('calculator_complete', { calculator: 'bmr' });
 
     const ageNum = parseInt(age);
     let heightCm = parseFloat(height);
@@ -110,14 +113,16 @@ export default function BmrCalculator({ prefill = {} }) {
 
     setBMR(bmrRounded);
     setTDEE(tdeeCalc);
-    generateRecommendations(tdeeCalc, gender);
+    generateRecommendations(tdeeCalc, gender, isUnderweight(height, weight, unit));
   };
 
-  const generateRecommendations = (tdeeValue, genderValue) => {
+  const generateRecommendations = (tdeeValue, genderValue, underweight) => {
     const recs = [
       `Your BMR represents calories burned at complete rest`,
       `Your TDEE (${tdeeValue} calories) includes your activity level`,
-      `For weight loss: aim for ${Math.round(tdeeValue * 0.8)}-${Math.round(tdeeValue * 0.9)} calories daily`,
+      underweight
+        ? `Your weight is already below the healthy range for your height, so do not aim to lose weight. Talk to your GP if you are unsure`
+        : `For weight loss: aim for ${Math.round(tdeeValue * 0.8)}-${Math.round(tdeeValue * 0.9)} calories daily`,
       `For weight gain: aim for ${Math.round(tdeeValue * 1.1)}-${Math.round(tdeeValue * 1.2)} calories daily`,
       `For maintenance: stick close to your TDEE of ${tdeeValue} calories`
     ];

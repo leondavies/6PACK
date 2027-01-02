@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import ShareResults from "../ui/ShareResults";
+import { track } from "../../utils/analytics";
 import MedicalDisclaimer from "../MedicalDisclaimer";
 
 // Interactive widget. Reads shared results from the URL in an effect rather than
@@ -60,7 +61,7 @@ export default function IdealWeightCalculator() {
   // Takes the inputs as an argument so shared links can calculate before the
   // matching state updates have been applied.
   const calculateIdealWeight = ({ height, age, gender, unit }) => {
-    if (!validateInputs(height, age)) return;
+    if (!validateInputs(height, age)) return false;
 
     let heightCm = parseFloat(height);
     const ageNum = parseInt(age);
@@ -138,6 +139,7 @@ export default function IdealWeightCalculator() {
 
     setResults(calculatedResults);
     generateRecommendations(calculatedResults, ageNum, gender);
+    return true;
   };
 
   const generateRecommendations = (res, ageNum, genderType) => {
@@ -287,7 +289,9 @@ export default function IdealWeightCalculator() {
 
             {/* Calculate Button */}
             <button
-              onClick={() => calculateIdealWeight({ height, age, gender, unit })}
+              onClick={() => {
+                if (calculateIdealWeight({ height, age, gender, unit })) track('calculator_complete', { calculator: 'ideal-weight' });
+              }}
               className="btn w-full text-lg"
             >
               Calculate Ideal Weight

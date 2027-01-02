@@ -1,4 +1,4 @@
-import { Analytics } from '@vercel/analytics/react'
+import SiteAnalytics from '../components/SiteAnalytics'
 import { Toaster } from 'sonner'
 import { Archivo } from 'next/font/google'
 import Header from '../components/layout/Header'
@@ -100,7 +100,7 @@ export default function RootLayout({ children }) {
         <link rel="preconnect" href="https://images.unsplash.com" />
         
 
-        {/* Google Tag Manager - Loaded via CookieConsent component after user consent */}
+        {/* Google analytics loads from src/utils/analytics.js, only after cookie consent */}
 
         {/* Global Structured Data - Organization */}
         <script
@@ -202,7 +202,7 @@ export default function RootLayout({ children }) {
           <Footer />
         </div>
         <Toaster position="top-right" />
-        <Analytics />
+        <SiteAnalytics />
         <CookieConsent />
       </body>
     </html>
