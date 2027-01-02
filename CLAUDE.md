@@ -59,7 +59,7 @@ The data for the chest, legs and core guides is inline in `src/app/workouts/[slu
 
 ### Gym finder
 
-`src/app/gym-finder/page.jsx` calls `src/services/googlePlaces.js`, which calls the proxies in `src/app/api/` (`geocode`, `autocomplete`, `gyms/nearby`, `gyms/photo`), which call Google. If that fails, the page falls back to the static list in `src/data/gyms.js`. Each API route repeats its own CORS origin allowlist, so change all four together.
+`src/app/gym-finder/page.jsx` calls `src/services/googlePlaces.js`, which calls the proxies in `src/app/api/` (`geocode`, `autocomplete`, `gyms/nearby`, `gyms/photo`), which call Google. If that fails, the page falls back to the static list in `src/data/gyms.js`, whose ratings, hours, phone numbers and photos are unchecked, so the page shows only names, addresses and websites from it. The photo route must never send the Google URL to the browser, because it contains the API key. Each API route repeats its own CORS origin allowlist, so change all four together.
 
 ### Analytics
 
@@ -76,6 +76,17 @@ Google Tag Manager is loaded only after the visitor accepts cookies, in `src/com
 - FAQ schema must match questions that are visible on the page.
 - `src/data/products.js` holds all article text, so import it only from server components. Client components should receive trimmed props, as in `src/app/articles/page.jsx`.
 - Do not add unverifiable marketing claims; they were deliberately removed.
+
+## Design
+
+The look is black, white and one red, set in condensed Archivo, with rules and rows instead of cards. It is deliberately plain so it does not read as a generated template.
+
+- Use the shared pieces: `PageHeader` for inner-page headings, and `.wrap`, `.display`, `.section-title`, `.btn`, `.btn-line` and `.link` from `src/index.css`.
+- Do not add gradients, shadows, glows, pill badges, icon tiles, emoji, entrance animations, photo-overlay heroes or three-across card grids.
+- The logo is a 2×3 six pack (`src/components/layout/Logo.jsx`), repeated by the calculators on the homepage. Labels for the calculators are in `src/data/calculators.js`.
+- Red (`primary`) is for the brand, links and hover. Calculator results are black, because red reads as a warning.
+- Write plain, specific copy. Avoid lines such as "transform your body", "fitness journey", "science-backed" and "comprehensive".
+- Do not reuse a photo that another article already has.
 
 ## Legacy code
 

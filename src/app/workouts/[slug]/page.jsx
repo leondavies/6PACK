@@ -1,16 +1,14 @@
 import Link from "next/link";
-import { ArrowLeft, Clock, Target, Users } from "lucide-react";
 import { notFound } from "next/navigation";
-import BlurIn from "../../../components/blurText";
+import PageHeader from "../../../components/PageHeader";
 import RelatedTools from "../../../components/RelatedTools";
 import WorkoutClient from "./WorkoutClient";
 
 const workoutData = {
   chest: {
-    title: "Build a Powerful Chest",
-    description: "Transform your chest with our complete workout guide. From beginner-friendly exercises to advanced techniques - build strength and muscle at home, no gym required.",
+    title: "Chest workouts",
+    description: "Six chest sessions, from wall push-ups to one-arm work at home, and from machines to heavy pressing at the gym.",
     image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1200&h=600&fit=crop&fm=webp&q=85",
-    color: "from-blue-600 to-purple-700",
     workouts: {
       beginner: {
         home: {
@@ -281,10 +279,9 @@ const workoutData = {
     }
   },
   legs: {
-    title: "Build Unstoppable Leg Strength",
-    description: "Develop powerful legs with our comprehensive training guide. From beginner squats to advanced movements - build lower body strength that translates to real-world power.",
+    title: "Leg workouts",
+    description: "Six leg sessions for home or the gym, from first squats to hard single-leg and loaded work.",
     image: "https://images.unsplash.com/photo-1434608519344-49d77a699e1d?w=1200&h=600&fit=crop&fm=webp&q=85",
-    color: "from-red-600 to-orange-600",
     workouts: {
       beginner: {
         home: {
@@ -603,10 +600,9 @@ const workoutData = {
     }
   },
   core: {
-    title: "Build Six-Pack Abs & Core Stability",
-    description: "Develop a strong, stable core with our comprehensive ab training guide. From basic planks to advanced movements - build the foundation for total body strength.",
+    title: "Core and ab workouts",
+    description: "Six core sessions for home or the gym. They build your abs, and your body fat decides how much of them you see.",
     image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1200&h=600&fit=crop&fm=webp&q=85",
-    color: "from-emerald-600 to-teal-600",
     workouts: {
       beginner: {
         home: {
@@ -1059,56 +1055,11 @@ export default async function WorkoutPage(props) {
         }}
       />
 
-      <div className="min-h-screen bg-gray-50">
-        {/* Hero Section */}
-        <div className={`relative bg-gradient-to-r ${workout.color} text-white overflow-hidden`}>
-          <div className="absolute inset-0">
-            <img
-              src={workout.image}
-              alt={`${params.slug} workout`}
-              className="w-full h-full object-cover opacity-20"
-            />
-          </div>
-          <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
-            <Link
-              href="/workouts"
-              className="inline-flex items-center text-blue-200 hover:text-white mb-6 transition-colors"
-            >
-              <ArrowLeft className="mr-2" size={20} />
-              Back to Workouts
-            </Link>
-            
-            <BlurIn
-              className="text-5xl md:text-6xl font-bold mb-6"
-              word={workout.title}
-            />
-            <p className="text-xl md:text-2xl mb-8 max-w-3xl leading-relaxed">
-              {workout.description}
-            </p>
-            
-            <div className="flex flex-wrap gap-4 text-sm">
-              <div className="flex items-center bg-white/20 rounded-full px-4 py-2">
-                <Clock className="mr-2" size={16} />
-                15-60 min workouts
-              </div>
-              <div className="flex items-center bg-white/20 rounded-full px-4 py-2">
-                <Target className="mr-2" size={16} />
-                All fitness levels
-              </div>
-              <div className="flex items-center bg-white/20 rounded-full px-4 py-2">
-                <Users className="mr-2" size={16} />
-                No equipment needed
-              </div>
-            </div>
-          </div>
-        </div>
+      <PageHeader title={workout.title} intro={workout.description} back={{ href: '/workouts/', label: 'All workouts' }} />
+      <WorkoutClient workout={workout} params={params} />
 
-        {/* Client Components with interactivity */}
-        <WorkoutClient workout={workout} params={params} />
-
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
-          <RelatedTools category={params.slug === 'core' ? 'Weight Loss' : 'Muscle Building'} />
-        </div>
+      <div className="wrap pb-10">
+        <RelatedTools category={params.slug === 'core' ? 'Weight Loss' : 'Muscle Building'} />
       </div>
     </>
   );

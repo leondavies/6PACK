@@ -21,7 +21,7 @@ export async function searchGymsNearby(lat, lng, radius = 10000) {
   });
 
   try {
-    const response = await fetch(`/api/gyms/nearby?${params}`);
+    const response = await fetch(`/api/gyms/nearby/?${params}`);
     
     // Check if we're in development and getting HTML/text instead of JSON
     const contentType = response.headers.get('content-type');
@@ -141,7 +141,7 @@ export async function geocodeAddress(address) {
   });
 
   try {
-    const response = await fetch(`/api/geocode?${params}`);
+    const response = await fetch(`/api/geocode/?${params}`);
     
     // Check if we're in development and getting HTML/text instead of JSON
     const contentType = response.headers.get('content-type');
@@ -198,7 +198,7 @@ export async function getAutocompleteSuggestions(input) {
   });
 
   try {
-    const response = await fetch(`/api/autocomplete?${params}`);
+    const response = await fetch(`/api/autocomplete/?${params}`);
     
     // Check if we're in development and getting HTML/text instead of JSON
     const contentType = response.headers.get('content-type');

@@ -1,7 +1,6 @@
 'use client';
 
 import { useState, useEffect } from "react";
-import { Scale, Info, Target, TrendingUp, Heart } from "lucide-react";
 import ShareResults from "../ui/ShareResults";
 import MedicalDisclaimer from "../MedicalDisclaimer";
 
@@ -147,23 +146,23 @@ export default function BmiCalculator() {
   };
 
   const getCategoryColor = () => {
-    if (category === "Underweight") return "text-blue-600 bg-blue-100";
-    if (category === "Normal weight") return "text-green-600 bg-green-100";
-    if (category === "Overweight") return "text-yellow-600 bg-yellow-100";
-    if (category === "Obese") return "text-red-600 bg-red-100";
+    if (category === "Underweight") return "bg-gray-200";
+    if (category === "Normal weight") return "bg-ink text-white";
+    if (category === "Overweight") return "bg-gray-200";
+    if (category === "Obese") return "bg-gray-200";
     return "text-gray-600 bg-gray-100";
   };
 
   return (
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <div className="wrap py-10 sm:py-12">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14">
           {/* Calculator Form */}
-          <div className="bg-white rounded-lg shadow-sm p-6">
+          <div className="self-start bg-gray-100 p-5 sm:p-8">
             <h2 className="text-2xl font-bold mb-6">Calculate Your BMI</h2>
             
             {/* Unit Selection */}
             <div className="mb-6">
-              <label className="block text-sm font-medium text-gray-700 mb-2">
+              <label className="block mb-1.5 font-medium">
                 Units
               </label>
               <div className="flex space-x-4">
@@ -192,7 +191,7 @@ export default function BmiCalculator() {
 
             {/* Height Input */}
             <div className="mb-4">
-              <label className="block text-sm font-medium text-gray-700 mb-2">
+              <label className="block mb-1.5 font-medium">
                 Height {unit === "metric" ? "(cm)" : "(feet.inches)"}
               </label>
               <input
@@ -201,13 +200,13 @@ export default function BmiCalculator() {
                 onChange={(e) => setHeight(e.target.value)}
                 placeholder={unit === "metric" ? "170" : "5.8"}
                 step={unit === "metric" ? "1" : "0.1"}
-                className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-primary-500 focus:border-primary-500"
+                className="w-full border border-gray-400 bg-white px-3 py-3 text-lg"
               />
             </div>
 
             {/* Weight Input */}
             <div className="mb-6">
-              <label className="block text-sm font-medium text-gray-700 mb-2">
+              <label className="block mb-1.5 font-medium">
                 Weight {unit === "metric" ? "(kg)" : "(lbs)"}
               </label>
               <input
@@ -216,7 +215,7 @@ export default function BmiCalculator() {
                 onChange={(e) => setWeight(e.target.value)}
                 placeholder={unit === "metric" ? "70" : "154"}
                 step="0.1"
-                className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-primary-500 focus:border-primary-500"
+                className="w-full border border-gray-400 bg-white px-3 py-3 text-lg"
               />
             </div>
 
@@ -224,13 +223,13 @@ export default function BmiCalculator() {
             <div className="flex space-x-4">
               <button
                 onClick={calculateBMI}
-                className="flex-1 bg-primary-600 text-white py-2 px-4 rounded-md hover:bg-primary-700 transition-colors"
+                className="btn flex-1 text-lg"
               >
                 Calculate BMI
               </button>
               <button
                 onClick={clearForm}
-                className="px-4 py-2 border border-gray-300 rounded-md hover:bg-gray-50 transition-colors"
+                className="btn-line"
               >
                 Clear
               </button>
@@ -239,19 +238,18 @@ export default function BmiCalculator() {
 
           {/* Results */}
           {bmi && (
-            <div className="bg-white rounded-lg shadow-sm p-6">
+            <div className="border-t-2 border-ink pt-5">
               <h2 className="text-2xl font-bold mb-6">Your Results</h2>
               
               <div className="text-center mb-6">
-                <div className="text-4xl font-bold text-primary-600 mb-2">{bmi}</div>
-                <div className={`inline-block px-3 py-1 rounded-full font-medium ${getCategoryColor()}`}>
+                <div className="display text-5xl mb-2">{bmi}</div>
+                <div className={`inline-block px-3 py-1 font-medium ${getCategoryColor()}`}>
                   {category}
                 </div>
               </div>
 
               <div className="mb-6">
                 <div className="flex items-center mb-2">
-                  <Info className="text-primary-500 mr-2" size={16} />
                   <span className="font-medium">Health Risk Assessment</span>
                 </div>
                 <p className="text-gray-600">{healthRisk}</p>
@@ -259,15 +257,11 @@ export default function BmiCalculator() {
 
               <div className="mb-6">
                 <div className="flex items-center mb-2">
-                  <Target className="text-green-500 mr-2" size={16} />
                   <span className="font-medium">Recommendations</span>
                 </div>
-                <ul className="space-y-2">
+                <ul className="list-disc space-y-2 pl-5 text-gray-700">
                   {recommendations.map((rec, index) => (
-                    <li key={index} className="text-gray-600 text-sm flex items-start">
-                      <span className="text-green-500 mr-2">•</span>
-                      {rec}
-                    </li>
+                    <li key={index}>{rec}</li>
                   ))}
                 </ul>
               </div>
@@ -289,35 +283,34 @@ export default function BmiCalculator() {
         </div>
 
         {/* BMI Chart */}
-        <div className="mt-12 bg-white rounded-lg shadow-sm p-6">
+        <div className="mt-12 border-t-2 border-ink pt-5">
           <h3 className="text-xl font-bold mb-6">BMI Categories</h3>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
-            <div className="text-center p-4 bg-blue-50 rounded-lg">
-              <div className="text-blue-600 font-bold">Under 18.5</div>
+            <div className="text-center p-4 border border-gray-300">
+              <div className="text-ink font-bold">Under 18.5</div>
               <div className="text-sm text-gray-600">Underweight</div>
             </div>
-            <div className="text-center p-4 bg-green-50 rounded-lg">
-              <div className="text-green-600 font-bold">18.5 - 24.9</div>
+            <div className="text-center p-4 border border-gray-300">
+              <div className="text-ink font-bold">18.5 - 24.9</div>
               <div className="text-sm text-gray-600">Normal weight</div>
             </div>
-            <div className="text-center p-4 bg-yellow-50 rounded-lg">
-              <div className="text-yellow-600 font-bold">25.0 - 29.9</div>
+            <div className="text-center p-4 border border-gray-300">
+              <div className="text-ink font-bold">25.0 - 29.9</div>
               <div className="text-sm text-gray-600">Overweight</div>
             </div>
-            <div className="text-center p-4 bg-red-50 rounded-lg">
-              <div className="text-red-600 font-bold">30.0+</div>
+            <div className="text-center p-4 border border-gray-300">
+              <div className="text-ink font-bold">30.0+</div>
               <div className="text-sm text-gray-600">Obese</div>
             </div>
           </div>
         </div>
 
         {/* Additional Info */}
-        <div className="mt-8 bg-primary-50 rounded-lg p-6">
+        <div className="mt-8 border-t border-gray-300 pt-4">
           <div className="flex items-start">
-            <Info className="text-primary-600 mr-3 mt-1" size={20} />
             <div>
-              <h4 className="font-semibold text-primary-900 mb-2">Important Note</h4>
-              <p className="text-primary-800 text-sm">
+              <h4 className="font-semibold mb-2">Important Note</h4>
+              <p className="text-gray-700 text-sm">
                 BMI is a screening tool and doesn't directly measure body fat. It may not be accurate for athletes
                 with high muscle mass, pregnant women, or elderly individuals. Consult a healthcare provider for
                 personalized health assessment.
@@ -327,7 +320,7 @@ export default function BmiCalculator() {
         </div>
 
         {/* Medical Disclaimer */}
-        <div className="mt-8">
+        <div className="lg:col-span-2">
           <MedicalDisclaimer calculatorType="BMI calculator" />
         </div>
       </div>

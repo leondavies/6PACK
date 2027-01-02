@@ -1,7 +1,6 @@
 'use client';
 
 import { useState, useEffect } from "react";
-import { Info } from "lucide-react";
 import ShareResults from "../ui/ShareResults";
 import MedicalDisclaimer from "../MedicalDisclaimer";
 
@@ -329,34 +328,34 @@ export default function BodyFatCalculator({ prefill = {} }) {
   };
 
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+    <div className="wrap py-10 sm:py-12">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14">
         {/* Calculator Form */}
-        <div className="bg-white rounded-2xl shadow-lg p-8">
+        <div className="self-start bg-gray-100 p-5 sm:p-8">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">Calculate Your Body Fat</h2>
 
           {/* Unit Toggle */}
           <div className="mb-6">
-            <label className="block text-sm font-medium text-gray-700 mb-2">
+            <label className="block mb-1.5 font-medium">
               Measurement System
             </label>
-            <div className="flex gap-4">
+            <div className="flex">
               <button
                 onClick={() => setUnit("metric")}
-                className={`px-4 py-2 rounded-lg font-medium transition-colors ${
+                className={`border border-ink px-4 py-2.5 font-medium ${
                   unit === "metric"
-                    ? "bg-primary-600 text-white"
-                    : "bg-gray-200 text-gray-700 hover:bg-gray-300"
+                    ? "bg-ink text-white"
+                    : "bg-white text-ink hover:bg-gray-200"
                 }`}
               >
                 Metric
               </button>
               <button
                 onClick={() => setUnit("imperial")}
-                className={`px-4 py-2 rounded-lg font-medium transition-colors ${
+                className={`border border-ink px-4 py-2.5 font-medium ${
                   unit === "imperial"
-                    ? "bg-primary-600 text-white"
-                    : "bg-gray-200 text-gray-700 hover:bg-gray-300"
+                    ? "bg-ink text-white"
+                    : "bg-white text-ink hover:bg-gray-200"
                 }`}
               >
                 Imperial
@@ -366,26 +365,26 @@ export default function BodyFatCalculator({ prefill = {} }) {
 
           {/* Gender Selection */}
           <div className="mb-6">
-            <label className="block text-sm font-medium text-gray-700 mb-2">
+            <label className="block mb-1.5 font-medium">
               Gender
             </label>
-            <div className="flex gap-4">
+            <div className="flex">
               <button
                 onClick={() => setGender("male")}
-                className={`px-4 py-2 rounded-lg font-medium transition-colors ${
+                className={`border border-ink px-4 py-2.5 font-medium ${
                   gender === "male"
-                    ? "bg-primary-600 text-white"
-                    : "bg-gray-200 text-gray-700 hover:bg-gray-300"
+                    ? "bg-ink text-white"
+                    : "bg-white text-ink hover:bg-gray-200"
                 }`}
               >
                 Male
               </button>
               <button
                 onClick={() => setGender("female")}
-                className={`px-4 py-2 rounded-lg font-medium transition-colors ${
+                className={`border border-ink px-4 py-2.5 font-medium ${
                   gender === "female"
-                    ? "bg-primary-600 text-white"
-                    : "bg-gray-200 text-gray-700 hover:bg-gray-300"
+                    ? "bg-ink text-white"
+                    : "bg-white text-ink hover:bg-gray-200"
                 }`}
               >
                 Female
@@ -395,13 +394,13 @@ export default function BodyFatCalculator({ prefill = {} }) {
 
           {/* Fitness Level Selection */}
           <div className="mb-6">
-            <label className="block text-sm font-medium text-gray-700 mb-2">
+            <label className="block mb-1.5 font-medium">
               Fitness Level
             </label>
             <select
               value={fitnessLevel}
               onChange={(e) => setFitnessLevel(e.target.value)}
-              className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
+              className="w-full border border-gray-400 bg-white px-3 py-3 text-lg"
             >
               {Object.entries(fitnessLevels).map(([key, level]) => (
                 <option key={key} value={key}>
@@ -409,21 +408,21 @@ export default function BodyFatCalculator({ prefill = {} }) {
                 </option>
               ))}
             </select>
-            <p className="text-xs text-gray-500 mt-1">
+            <p className="text-xs text-gray-600 mt-1">
               {fitnessLevels[fitnessLevel]?.description}
             </p>
           </div>
 
           {/* Height Input */}
           <div className="mb-6">
-            <label className="block text-sm font-medium text-gray-700 mb-2">
+            <label className="block mb-1.5 font-medium">
               Height ({unit === "metric" ? "cm" : "inches"})
             </label>
             <input
               type="number"
               value={height}
               onChange={(e) => setHeight(e.target.value)}
-              className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
+              className="w-full border border-gray-400 bg-white px-3 py-3 text-lg"
               placeholder={unit === "metric" ? "e.g., 175" : "e.g., 69"}
               step="0.1"
             />
@@ -431,34 +430,34 @@ export default function BodyFatCalculator({ prefill = {} }) {
 
           {/* Neck Input */}
           <div className="mb-6">
-            <label className="block text-sm font-medium text-gray-700 mb-2">
+            <label className="block mb-1.5 font-medium">
               Neck Circumference ({unit === "metric" ? "cm" : "inches"})
             </label>
             <input
               type="number"
               value={neck}
               onChange={(e) => setNeck(e.target.value)}
-              className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
+              className="w-full border border-gray-400 bg-white px-3 py-3 text-lg"
               placeholder={unit === "metric" ? "e.g., 37" : "e.g., 14.5"}
               step="0.1"
             />
-            <p className="text-xs text-gray-500 mt-1">Measure just below the Adam's apple</p>
+            <p className="text-xs text-gray-600 mt-1">Measure just below the Adam's apple</p>
           </div>
 
           {/* Waist Input */}
           <div className="mb-6">
-            <label className="block text-sm font-medium text-gray-700 mb-2">
+            <label className="block mb-1.5 font-medium">
               Waist Circumference ({unit === "metric" ? "cm" : "inches"})
             </label>
             <input
               type="number"
               value={waist}
               onChange={(e) => setWaist(e.target.value)}
-              className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
+              className="w-full border border-gray-400 bg-white px-3 py-3 text-lg"
               placeholder={unit === "metric" ? "e.g., 84" : "e.g., 33"}
               step="0.1"
             />
-            <p className="text-xs text-gray-500 mt-1">
+            <p className="text-xs text-gray-600 mt-1">
               {gender === "male" ? "Measure at navel level" : "Measure at narrowest point"}
             </p>
           </div>
@@ -466,25 +465,25 @@ export default function BodyFatCalculator({ prefill = {} }) {
           {/* Hip Input (Female only) */}
           {gender === "female" && (
             <div className="mb-6">
-              <label className="block text-sm font-medium text-gray-700 mb-2">
+              <label className="block mb-1.5 font-medium">
                 Hip Circumference ({unit === "metric" ? "cm" : "inches"})
               </label>
               <input
                 type="number"
                 value={hip}
                 onChange={(e) => setHip(e.target.value)}
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
+                className="w-full border border-gray-400 bg-white px-3 py-3 text-lg"
                 placeholder={unit === "metric" ? "e.g., 95" : "e.g., 37"}
                 step="0.1"
               />
-              <p className="text-xs text-gray-500 mt-1">Measure at widest point</p>
+              <p className="text-xs text-gray-600 mt-1">Measure at widest point</p>
             </div>
           )}
 
           {/* Calculate Button */}
           <button
             onClick={calculateBodyFat}
-            className="w-full bg-primary-600 text-white py-3 px-6 rounded-lg font-semibold hover:bg-primary-700 transition-colors"
+            className="btn w-full text-lg"
           >
             Calculate Body Fat
           </button>
@@ -492,7 +491,7 @@ export default function BodyFatCalculator({ prefill = {} }) {
           {bodyFat && (
             <button
               onClick={resetCalculator}
-              className="w-full mt-3 bg-gray-500 text-white py-3 px-6 rounded-lg font-semibold hover:bg-gray-600 transition-colors"
+              className="btn-line mt-3 w-full"
             >
               Reset Calculator
             </button>
@@ -503,31 +502,28 @@ export default function BodyFatCalculator({ prefill = {} }) {
         <div className="space-y-6">
           {bodyFat && (
             <>
-              <div className="bg-white rounded-2xl shadow-lg p-8">
+              <div className="border-t-2 border-ink pt-5">
                 <h3 className="text-2xl font-bold text-gray-900 mb-6">Your Results</h3>
 
                 <div className="space-y-4">
-                  <div className="bg-primary-50 border border-primary-200 rounded-lg p-4">
+                  <div className="bg-ink text-white p-4">
                     <div className="flex items-center justify-between">
                       <div>
-                        <h4 className="font-semibold text-primary-900">Body Fat Percentage</h4>
-                        <p className="text-sm text-primary-700">{category}</p>
+                        <h4 className="font-semibold">Body Fat Percentage</h4>
+                        <p className="text-sm">{category}</p>
                       </div>
-                      <div className="text-3xl font-bold text-primary-600">{bodyFat}%</div>
+                      <div className="display text-5xl">{bodyFat}%</div>
                     </div>
                   </div>
                 </div>
               </div>
 
               {/* Recommendations */}
-              <div className="bg-white rounded-2xl shadow-lg p-8">
-                <h3 className="text-xl font-bold text-gray-900 mb-4">Personalised Recommendations</h3>
-                <ul className="space-y-3">
+              <div className="border-t-2 border-ink pt-5">
+                <h3 className="text-xl font-bold text-gray-900 mb-4">What to do with this</h3>
+                <ul className="list-disc space-y-2 pl-5 text-gray-700">
                   {recommendations.map((rec, index) => (
-                    <li key={index} className="flex items-start">
-                      <Info className="text-primary-500 mr-2 mt-0.5 flex-shrink-0" size={16} />
-                      <span className="text-gray-700 text-sm">{rec}</span>
-                    </li>
+                    <li key={index}>{rec}</li>
                   ))}
                 </ul>
               </div>
@@ -542,13 +538,13 @@ export default function BodyFatCalculator({ prefill = {} }) {
           )}
 
           {/* Information */}
-          <div className="bg-white rounded-2xl shadow-lg p-8">
+          <div className="border-t-2 border-ink pt-5">
             <h3 className="text-xl font-bold text-gray-900 mb-4">Understanding Body Fat</h3>
             <div className="space-y-4 text-gray-700">
               <p>
                 This calculator uses the <strong>U.S. Navy method</strong>, which estimates body fat percentage based on circumference measurements.
               </p>
-              <div className="bg-gray-50 rounded-lg p-4">
+              <div className="">
                 <h4 className="font-semibold mb-2">Measurement Tips:</h4>
                 <ul className="text-sm space-y-1">
                   <li><strong>Neck:</strong> Just below the Adam's apple</li>
@@ -558,7 +554,7 @@ export default function BodyFatCalculator({ prefill = {} }) {
                   <li><strong>Tips:</strong> Measure in the morning, use a flexible tape measure</li>
                 </ul>
               </div>
-              <div className="bg-gray-50 rounded-lg p-4">
+              <div className="">
                 <h4 className="font-semibold mb-2">Body Fat Ranges:</h4>
                 <div className="grid grid-cols-2 gap-4 text-sm">
                   <div>
@@ -586,7 +582,7 @@ export default function BodyFatCalculator({ prefill = {} }) {
         </div>
 
         {/* Medical Disclaimer */}
-        <div className="mt-8">
+        <div className="lg:col-span-2">
           <MedicalDisclaimer calculatorType="Body Fat calculator" />
         </div>
       </div>

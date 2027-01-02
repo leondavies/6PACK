@@ -85,7 +85,7 @@ const faqs = [
 ];
 
 const A = ({ href, children }) => (
-  <Link href={href} className="text-primary-700 underline">
+  <Link href={href} className="link">
     {children}
   </Link>
 );
@@ -136,17 +136,16 @@ export default function SixPackGuidePage() {
       />
       <FAQPageSchema faqs={faqs} />
 
-      <div className="min-h-screen bg-gray-50">
+      <div>
         <CalculatorHero
-          eyebrow="The 6Pack guide"
           title="How to Get a Six Pack"
           subtitle="The body fat you need, how long it will take you, and a simple plan that works with normal Kiwi food."
           backHref="/"
           backLabel="Home"
         />
 
-        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-          <article className="prose prose-lg prose-gray max-w-none">
+        <div className="wrap py-10">
+          <article className="prose prose-lg max-w-2xl">
             <p>
               <strong>To get a six pack, lower your body fat until your abs show, and build the muscle so there is
               something to see.</strong> For most men that means about 10–12% body fat, and for most women about

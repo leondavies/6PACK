@@ -89,7 +89,7 @@ const ShareResults = ({
       {/* Share Button */}
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="inline-flex items-center px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
+        className="btn-line w-full"
       >
         <Share2 size={16} className="mr-2" />
         Share Results
@@ -97,7 +97,7 @@ const ShareResults = ({
 
       {/* Share Options Dropdown */}
       {isOpen && (
-        <div className="absolute top-full left-0 mt-2 w-64 bg-white rounded-lg shadow-lg border border-gray-200 z-50">
+        <div className="absolute top-full left-0 mt-2 w-64 bg-white border-2 border-ink z-50">
           <div className="p-4">
             <h3 className="font-semibold text-gray-900 mb-3">Share Your Results</h3>
             
@@ -108,11 +108,11 @@ const ShareResults = ({
                 className="w-full flex items-center px-3 py-2 text-left hover:bg-gray-50 rounded-md transition-colors"
               >
                 {isSaved ? (
-                  <BookmarkCheck size={16} className="mr-3 text-green-600" />
+                  <BookmarkCheck size={16} className="mr-3 text-ink font-bold" />
                 ) : (
                   <Bookmark size={16} className="mr-3 text-gray-600" />
                 )}
-                <span className={isSaved ? 'text-green-600' : 'text-gray-700'}>
+                <span className={isSaved ? 'text-ink font-bold' : 'text-gray-700'}>
                   {isSaved ? 'Saved!' : 'Save Results'}
                 </span>
               </button>
@@ -123,11 +123,11 @@ const ShareResults = ({
                 className="w-full flex items-center px-3 py-2 text-left hover:bg-gray-50 rounded-md transition-colors"
               >
                 {copied ? (
-                  <Check size={16} className="mr-3 text-green-600" />
+                  <Check size={16} className="mr-3 text-ink font-bold" />
                 ) : (
                   <Copy size={16} className="mr-3 text-gray-600" />
                 )}
-                <span className={copied ? 'text-green-600' : 'text-gray-700'}>
+                <span className={copied ? 'text-ink font-bold' : 'text-gray-700'}>
                   {copied ? 'Copied!' : 'Copy Link'}
                 </span>
               </button>
@@ -137,7 +137,7 @@ const ShareResults = ({
                 onClick={handleFacebookShare}
                 className="w-full flex items-center px-3 py-2 text-left hover:bg-gray-50 rounded-md transition-colors"
               >
-                <Facebook size={16} className="mr-3 text-blue-600" />
+                <Facebook size={16} className="mr-3 text-gray-600" />
                 <span className="text-gray-700">Share on Facebook</span>
               </button>
 
@@ -145,7 +145,7 @@ const ShareResults = ({
                 onClick={handleTwitterShare}
                 className="w-full flex items-center px-3 py-2 text-left hover:bg-gray-50 rounded-md transition-colors"
               >
-                <Twitter size={16} className="mr-3 text-sky-500" />
+                <Twitter size={16} className="mr-3 text-gray-600" />
                 <span className="text-gray-700">Share on Twitter</span>
               </button>
 

@@ -1,9 +1,12 @@
 import { Analytics } from '@vercel/analytics/react'
 import { Toaster } from 'sonner'
+import { Archivo } from 'next/font/google'
 import Header from '../components/layout/Header'
 import Footer from '../components/layout/Footer'
 import CookieConsent from '../components/CookieConsent'
 import '../index.css'
+
+const archivo = Archivo({ subsets: ['latin'], axes: ['wdth'], variable: '--font-archivo', display: 'swap' })
 
 export const metadata = {
   metadataBase: new URL('https://www.6pack.co.nz'),
@@ -11,7 +14,7 @@ export const metadata = {
     default: '6Pack NZ - New Zealand Fitness & Nutrition Platform | Free Calculators & Guides',
     template: '%s | 6Pack NZ'
   },
-  description: 'Free fitness tools for New Zealanders: BMI, BMR, macro, body fat, 1RM and ideal weight calculators, plus science-backed workout and nutrition guides and a NZ gym finder.',
+  description: 'Free fitness tools for New Zealanders: BMI, BMR, macro, body fat, 1RM and ideal weight calculators, plus workout and nutrition guides and a NZ gym finder.',
   keywords: [
     'fitness New Zealand',
     'BMI calculator NZ',
@@ -58,7 +61,7 @@ export const metadata = {
     url: 'https://www.6pack.co.nz',
     siteName: '6Pack NZ',
     title: '6Pack NZ - New Zealand Fitness & Nutrition Platform',
-    description: 'Free BMI, BMR & macro calculators, science-backed workout and nutrition guides, and a New Zealand gym finder. Practical fitness for Kiwis.',
+    description: 'Free BMI, BMR & macro calculators, workout and nutrition guides, and a New Zealand gym finder. Practical fitness for Kiwis.',
     images: [
       {
         url: '/og-image.jpg',
@@ -74,7 +77,7 @@ export const metadata = {
     site: '@6pack_nz',
     creator: '@6pack_nz',
     title: '6Pack NZ - New Zealand Fitness Platform',
-    description: 'Free BMI, BMR & macro calculators, science-backed workout and nutrition guides, and a NZ gym finder.',
+    description: 'Free BMI, BMR & macro calculators, workout and nutrition guides, and a NZ gym finder.',
     images: ['/og-image.jpg'],
   },
   // To verify the site in Google Search Console, add your verification token below.
@@ -91,7 +94,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en-NZ" className="scroll-smooth">
+    <html lang="en-NZ" className={`${archivo.variable} scroll-smooth`}>
       <head>
         {/* Preconnect to external domains for performance */}
         <link rel="preconnect" href="https://images.unsplash.com" />
@@ -115,7 +118,7 @@ export default function RootLayout({ children }) {
                 width: 1200,
                 height: 630
               },
-              description: 'New Zealand fitness and nutrition platform offering free calculators, science-backed workout and nutrition guides, and a gym finder.',
+              description: 'New Zealand fitness and nutrition platform offering free calculators, workout and nutrition guides, and a gym finder.',
               foundingDate: '2024',
               address: {
                 '@type': 'PostalAddress',
@@ -151,7 +154,7 @@ export default function RootLayout({ children }) {
               name: '6Pack NZ',
               alternateName: ['6Pack New Zealand', '6pack.co.nz'],
               url: 'https://www.6pack.co.nz',
-              description: 'New Zealand fitness platform with free calculators, workout plans, and science-backed nutrition guides.',
+              description: 'New Zealand fitness platform with free calculators, workout plans, and nutrition guides.',
               publisher: {
                 '@type': 'Organization',
                 name: '6Pack NZ',
@@ -167,7 +170,7 @@ export default function RootLayout({ children }) {
 
         {/* Optimize rendering */}
         <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-        <meta name="theme-color" content="#22c55e" />
+        <meta name="theme-color" content="#c4201d" />
         <meta name="color-scheme" content="light" />
         
         {/* Apple specific optimizations */}
@@ -176,24 +179,24 @@ export default function RootLayout({ children }) {
         <meta name="apple-mobile-web-app-title" content="6Pack NZ" />
         
         {/* Microsoft specific */}
-        <meta name="msapplication-TileColor" content="#22c55e" />
+        <meta name="msapplication-TileColor" content="#c4201d" />
         
         {/* Performance hints */}
         <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
         <meta name="format-detection" content="telephone=no" />
       </head>
-      <body className="font-fitness antialiased">
+      <body className="font-sans antialiased">
         {/* Skip to main content for accessibility */}
         <a 
           href="#main-content" 
-          className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-primary-600 text-white px-4 py-2 rounded-md z-50"
+          className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-ink text-white px-4 py-2 z-50"
         >
           Skip to main content
         </a>
         
         <div className="min-h-screen flex flex-col">
           <Header />
-          <main id="main-content" className="flex-1 pt-20" role="main">
+          <main id="main-content" className="flex-1" role="main">
             {children}
           </main>
           <Footer />

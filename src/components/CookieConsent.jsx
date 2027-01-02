@@ -62,25 +62,25 @@ const CookieConsent = () => {
     <div
       role="region"
       aria-label="Cookie preferences"
-      className={`fixed bottom-0 left-0 right-0 z-50 border-t border-gray-200 bg-white shadow-lg transition-transform duration-300 ${
+      className={`fixed bottom-0 left-0 right-0 z-50 border-t-2 border-ink bg-white transition-transform duration-300 ${
         isVisible ? 'translate-y-0' : 'translate-y-full'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row sm:items-center gap-3">
+      <div className="wrap py-4 flex flex-col sm:flex-row sm:items-center gap-3">
         <p className="flex-1 text-sm text-gray-700">
           We use analytics cookies to see how the site is used. We don&apos;t sell your data or use it for advertising.{' '}
-          <Link href="/privacy/" className="text-primary-700 underline">Privacy Policy</Link>
+          <Link href="/privacy/" className="link">Privacy Policy</Link>
         </p>
         <div className="flex gap-3">
           <button
             onClick={handleReject}
-            className="flex-1 sm:flex-none rounded-lg border border-gray-300 px-5 py-2 text-sm font-semibold text-gray-800 hover:bg-gray-50"
+            className="btn-line flex-1 sm:flex-none"
           >
             Reject
           </button>
           <button
             onClick={handleAccept}
-            className="flex-1 sm:flex-none rounded-lg bg-primary-700 px-5 py-2 text-sm font-semibold text-white hover:bg-primary-800"
+            className="btn flex-1 sm:flex-none"
           >
             Accept
           </button>

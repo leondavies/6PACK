@@ -2,53 +2,63 @@
 @tailwind components;
 @tailwind utilities;
 
-@layer utilities {
-  /* Calculator hero entrance + ambient glow */
-  @keyframes hero-rise {
-    from {
-      opacity: 0;
-      transform: translateY(14px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
+@layer base {
+  body {
+    @apply bg-white text-ink;
   }
 
-  @keyframes hero-glow {
-    0%,
-    100% {
-      opacity: 0.55;
-    }
-    50% {
-      opacity: 0.9;
-    }
+  h1,
+  h2,
+  h3 {
+    font-stretch: 80%;
   }
 
-  @keyframes blur-in {
-    from {
-      filter: blur(8px);
-      opacity: 0.4;
-    }
+  :focus-visible {
+    outline: 3px solid theme('colors.primary.600');
+    outline-offset: 2px;
   }
 
-  .animate-blur-in {
-    animation: blur-in 0.8s ease-out;
+  button,
+  select,
+  input {
+    touch-action: manipulation;
+  }
+}
+
+@layer components {
+  /* Page gutter. Every full-width section uses this so left edges line up. */
+  .wrap {
+    @apply mx-auto max-w-6xl px-5 sm:px-8;
   }
 
-  .animate-hero-rise {
-    animation: hero-rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+  /* Condensed headline face: Archivo's width axis at its narrow end. */
+  .display {
+    font-stretch: 68%;
+    font-weight: 800;
+    line-height: 0.95;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
   }
 
-  .animate-hero-glow {
-    animation: hero-glow 9s ease-in-out infinite;
+  .section-title {
+    font-stretch: 72%;
+    @apply text-3xl font-extrabold leading-none sm:text-4xl;
   }
 
-  @media (prefers-reduced-motion: reduce) {
-    .animate-blur-in,
-    .animate-hero-rise,
-    .animate-hero-glow {
-      animation: none;
-    }
+  .btn {
+    @apply inline-flex items-center justify-center bg-ink px-5 py-3 font-semibold text-white hover:bg-primary-700 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-line {
+    @apply inline-flex items-center justify-center border border-ink px-5 py-3 font-semibold text-ink hover:bg-ink hover:text-white disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  /* Built from markdown in articles/[slug]/page.jsx */
+  .tldr {
+    @apply border-y-2 border-ink bg-gray-100 !py-5 !pl-10 !pr-6;
+  }
+
+  .link {
+    @apply font-medium text-ink underline decoration-primary-600 decoration-2 underline-offset-4 hover:text-primary-700;
   }
 }

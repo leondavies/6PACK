@@ -32,13 +32,13 @@ export default function CalculatorLandingTemplate({ page, calculatorName, basePa
         breadcrumbs={breadcrumbs}
       />
 
-      <div className="min-h-screen bg-gray-50">
-        <CalculatorHero eyebrow="Free calculator" title={page.h1} subtitle={page.heroSubtitle} />
+      <div>
+        <CalculatorHero title={page.h1} subtitle={page.heroSubtitle} backHref={`${basePath}/`} backLabel={calculatorName} />
 
         {/* Intro */}
         {page.intro?.length > 0 && (
-          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-12">
-            <div className="prose prose-lg prose-gray max-w-none">
+          <div className="wrap pt-10">
+            <div className="prose prose-lg max-w-2xl">
               {page.intro.map((para, i) => (
                 <p key={i}>{para}</p>
               ))}

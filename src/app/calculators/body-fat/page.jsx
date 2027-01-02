@@ -1,4 +1,3 @@
-import { Activity, Target, Users } from 'lucide-react';
 import BodyFatCalculator from '../../../components/calculators/BodyFatCalculator';
 import CalculatorPage from '../../../components/calculators/CalculatorPage';
 
@@ -7,12 +6,7 @@ export default function Page() {
     <CalculatorPage
       id="body-fat"
       title="Body Fat Calculator"
-      subtitle="Calculate your body fat percentage using the proven U.S. Navy method."
-      badges={[
-        { icon: Target, label: 'Navy method' },
-        { icon: Users, label: 'Gender-specific formulas' },
-        { icon: Activity, label: 'Body composition tracking' },
-      ]}
+      subtitle="Estimate your body fat with a tape measure, using the U.S. Navy method."
     >
       <BodyFatCalculator />
     </CalculatorPage>
