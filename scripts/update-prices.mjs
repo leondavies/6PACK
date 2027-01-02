@@ -14,14 +14,14 @@ const MAX_CHANGE = 0.4;
 // Cheapest in-stock NZD price in the page's schema.org data. Returns null if there is no
 // product data at all, or { soldOut: true } if there is but nothing can be bought.
 // `variant` picks one size on pages that list several, whose variants are named
-// "5Lb / Vanilla". A size that has vanished returns null, so a person looks at it.
+// "5Lb / Vanilla" or "300G - Out of stock". A size that has vanished returns null, so a person looks at it.
 export function readPrice(html, variant) {
   const found = [];
   const walk = (node, name, size = '') => {
     if (Array.isArray(node)) return node.forEach((n) => walk(n, name, size));
     if (!node || typeof node !== 'object') return;
     const label = `${name} ${node.name || ''}`;
-    const ownSize = (node['@type'] === 'Product' ? node.name || '' : size).split('/')[0].trim().toLowerCase();
+    const ownSize = (node['@type'] === 'Product' ? node.name || '' : size).split('/')[0].replace(/\s+[-+]\s.*$/, '').trim().toLowerCase();
     if (node['@type'] === 'Offer' && node.price !== undefined && (!variant || ownSize === variant.toLowerCase())) {
       found.push({ ...node, label });
     }
@@ -39,7 +39,7 @@ export function readPrice(html, variant) {
   if (!found.length) return null;
   const prices = found
     .filter((o) => o.priceCurrency === 'NZD' && /InStock$/.test(o.availability || ''))
-    .filter((o) => !/\bB\/B\b|best before|\bdated\b|\bexpir/i.test(o.label))
+    .filter((o) => !/\bB\/B\b|best before|clearance|\bdated\b|\bexpir/i.test(o.label))
     .map((o) => Number(o.price))
     .filter((p) => p > 0);
   return prices.length ? { price: Math.min(...prices) } : { soldOut: true };
@@ -70,8 +70,8 @@ async function main() {
   const problems = [];
   let updated = 0;
 
-  for (const offer of todo) {
-    if (refused.has(offer.shop)) continue;
+  const check = async (offer) => {
+    if (refused.has(offer.shop)) return;
     const before = offer.soldOut ? 'sold out' : `$${offer.price}`;
     const seen = pages.has(offer.url);
     try {
@@ -85,7 +85,7 @@ async function main() {
       if (res.status === 403 || res.status === 429) {
         refused.add(offer.shop);
         problems.push(`${shops[offer.shop].name} refused the check (${res.status}), so we stopped asking`);
-        continue;
+        return;
       }
       const problem = res.ok ? applyReading(offer, readPrice(res.html, offer.variant), today) : `page returned ${res.status}`;
       if (problem) problems.push(`${offer.url} ${offer.variant || ''}: ${problem}`);
@@ -98,7 +98,12 @@ async function main() {
       problems.push(`${offer.url}: ${error.message}`);
     }
     if (!seen) await new Promise((done) => setTimeout(done, GAP_MS));
-  }
+  };
+
+  // Shops run side by side, but each shop only ever gets one slow request at a time.
+  await Promise.all([...new Set(todo.map((o) => o.shop))].map(async (shop) => {
+    for (const offer of todo.filter((o) => o.shop === shop)) await check(offer);
+  }));
 
   fs.writeFileSync(FILE, `${JSON.stringify(data, null, 2)}\n`);
   console.log(`\nChecked ${updated} of ${todo.length} prices on ${today}.`);

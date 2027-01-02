@@ -180,6 +180,7 @@ export default function SupplementPricesPage() {
           <p className="mt-4 text-lg leading-relaxed text-gray-700">
             The <a href="https://link.springer.com/article/10.1186/s12970-017-0173-z" target="_blank" rel="noopener noreferrer" className="link">International Society of Sports Nutrition</a> calls
             monohydrate the most studied and effective form of creatine. We haven’t tested any of these powders.
+            See <Link href="/supplement-prices/creatine/" data-cta="prices_creatine" className="link">every creatine we compare</Link>, ranked by cost.
           </p>
 
           {sections.flatMap((group) => group.products).map((product) => (

@@ -65,6 +65,12 @@ export default function sitemap() {
       priority: 0.9,
     },
     {
+      url: `${baseUrl}/supplement-prices/creatine/`,
+      lastModified: new Date(lastChecked),
+      changeFrequency: 'daily',
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/supplement-prices/`,
       lastModified: new Date(lastChecked),
       changeFrequency: 'weekly',

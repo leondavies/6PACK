@@ -1,11 +1,13 @@
 // Tests for the price page. Run with `npm run check:prices`.
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { groups, cheapCreatine, rankOffers, shops, MAX_AGE_DAYS } from '../src/data/supplementPrices.js';
+import { groups, cheapCreatine, creatineTubs, rankCreatine, rankOffers, shops, MAX_AGE_DAYS } from '../src/data/supplementPrices.js';
 import { applyReading, readPrice } from './update-prices.mjs';
 
 const data = JSON.parse(fs.readFileSync(new URL('../src/data/supplementOffers.json', import.meta.url), 'utf8'));
-const sizes = [...groups.flatMap((g) => g.products).flatMap((p) => p.sizes), ...cheapCreatine];
+const all = [...groups.flatMap((g) => g.products).flatMap((p) => p.sizes), ...cheapCreatine, ...creatineTubs];
+const sizes = [...new Map(all.map((s) => [s.id, s])).values()];
+all.forEach((s) => assert.equal(s.amount, sizes.find((x) => x.id === s.id).amount, `${s.id} has two amounts`));
 
 // Every size has prices, every price belongs to a size, and every row is usable.
 assert.deepEqual(sizes.map((s) => s.id).sort(), Object.keys(data).sort());
@@ -34,6 +36,10 @@ const sizesPage = page([['1.5Lb / Choc', 60, 'InStock'], ['5Lb / Choc', 160, 'In
 assert.deepEqual(readPrice(sizesPage, '5Lb'), { price: 160 });
 assert.deepEqual(readPrice(sizesPage, '350G'), { price: 32 });
 assert.equal(readPrice(sizesPage, '10Lb'), null);
+const suffixes = page([['300G - Out of stock', 30, 'OutOfStock'], ['1Kg + Promotion', 72, 'InStock'], ['200G - Clearance', 20, 'InStock']]);
+assert.deepEqual(readPrice(suffixes, '300G'), { soldOut: true });
+assert.deepEqual(readPrice(suffixes, '1Kg'), { price: 72 });
+assert.deepEqual(readPrice(suffixes, '200G'), { soldOut: true });
 assert.equal(readPrice('<html>Just a moment...</html>'), null);
 
 // Applying it
@@ -63,5 +69,10 @@ const source = { t: [
 const { rows } = rankOffers({ id: 't', amount: 100 }, 5, now, source);
 assert.deepEqual(rows.map((r) => r.shop), ['nzMuscle', 'xplosiv']);
 assert.equal(rankOffers({ id: 't', amount: 100 }, 5, now, { t: [] }).best, null);
+
+const creatineNow = Date.parse(Object.values(data).flat().map((x) => x.checked).sort().at(-1));
+const ranked = rankCreatine(creatineNow, data);
+assert.ok(ranked.length >= 5, 'too few creatine prices to publish');
+assert.ok(ranked.every((t, i) => !i || ranked[i - 1].best.rank / ranked[i - 1].amount <= t.best.rank / t.amount));
 
 console.log(`Price checks passed: ${sizes.length} sizes, ${Object.values(data).flat().length} prices.`);

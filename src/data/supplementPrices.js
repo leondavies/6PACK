@@ -124,6 +124,41 @@ export const cheapCreatine = [
   { id: 'nowhey-creatine-1000', name: 'NoWhey Creatine Monohydrate 1kg', amount: 1000 },
 ].map((item) => ({ ...item, ...creatine }));
 
+// Every plain, unflavoured creatine monohydrate powder on /supplement-prices/creatine/.
+// `tested` is who lists it as tested for banned substances, as shown by the shop.
+const tested = { 'optimum-creatine': 'Informed Choice' };
+export const creatineTubs = [
+  ...groups.flatMap((g) => g.products)
+    .filter((p) => p.unit === creatine.unit)
+    .flatMap((p) => p.sizes.map((s) => ({ ...s, name: p.name, tested: tested[p.id] }))),
+  { id: 'xplosiv-creatine-2270', name: 'Xplosiv Creatine', size: '2.27kg (5lb)', amount: 454 * 5 },
+  { id: 'nowhey-creatine-1000', name: 'NoWhey Creatine', size: '1kg', amount: 1000 },
+  { id: 'nowhey-creatine-300', name: 'NoWhey Creatine', size: '300g', amount: 300 },
+  { id: 'xplosiv-creatine-300', name: 'Xplosiv Creatine 200 Mesh', size: '300g', amount: 300 },
+  { id: 'usn-creatine-200', name: 'USN Creatine', size: '200g', amount: 200 },
+  { id: 'athletech-creatine-250', name: 'Athletech Pürest Creatine', size: '250g', amount: 250, tested: 'HASTA' },
+  { id: 'zombie-creatine-1000', name: 'Zombie Labs Creatine', size: '1kg', amount: 1000 },
+  { id: 'zombie-creatine-405', name: 'Zombie Labs Creatine', size: '405g', amount: 405 },
+  { id: 'muscle-nation-creatine-1000', name: 'Muscle Nation Creatine', size: '1kg', amount: 1000 },
+  { id: 'switch-creatine-1000', name: 'Switch Nutrition Creatine', size: '1kg', amount: 1000 },
+  { id: 'switch-creatine-500', name: 'Switch Nutrition Creatine', size: '500g', amount: 500 },
+  { id: 'nexus-creatine-500', name: 'Nexus Creatine', size: '500g', amount: 500 },
+  { id: 'muscletech-creatine-402', name: 'MuscleTech Platinum Creatine', size: '402g', amount: 402 },
+  { id: 'eat-me-creatine-350', name: 'Eat Me Creatine', size: '350g', amount: 350 },
+  { id: 'eat-me-creapure-350', name: 'Eat Me Creapure Creatine', size: '350g', amount: 350 },
+  { id: 'raiseys-creatine-350', name: 'Raisey’s Creatine', size: '350g', amount: 350 },
+  { id: 'musclepharm-creatine-300', name: 'MusclePharm Select Creatine', size: '300g', amount: 300 },
+  { id: 'pvl-creatine-300', name: 'PVL 100% Pure Creatine', size: '300g', amount: 300, tested: 'Informed Choice' },
+];
+
+// Creatine tubs in stock somewhere, cheapest per 5g first.
+export function rankCreatine(now = Date.now(), source = offers) {
+  return creatineTubs
+    .map((tub) => ({ ...tub, best: rankOffers(tub, creatine.dose, now, source).best }))
+    .filter((tub) => tub.best)
+    .sort((a, b) => a.best.rank / a.amount - b.best.rank / b.amount);
+}
+
 // Work out delivery, the delivered total and the cost per dose, cheapest first.
 // Leaves out sold-out tubs and prices that are too old to trust.
 export function rankOffers(size, dose, now = Date.now(), source = offers) {

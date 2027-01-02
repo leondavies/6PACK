@@ -523,5 +523,152 @@
       "url": "https://www.sprintfit.co.nz/product/3576/musashi-pre-workout",
       "variant": "225G"
     }
+  ],
+  "nowhey-creatine-300": [
+    {
+      "shop": "xplosiv",
+      "price": 19.96,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/nowhey-creatine-monohydrate-300g.html"
+    }
+  ],
+  "xplosiv-creatine-300": [
+    {
+      "shop": "xplosiv",
+      "price": 23.97,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/xplosiv-creatine-monohydrate-200-mesh-300g-pouch.html"
+    }
+  ],
+  "usn-creatine-200": [
+    {
+      "shop": "xplosiv",
+      "price": 14.95,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/usn-creatine-monohydrate-200g.html"
+    },
+    {
+      "shop": "sprintFit",
+      "price": 39.2,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/4148/usn-nutrition-creatine",
+      "variant": "200G"
+    }
+  ],
+  "athletech-creatine-250": [
+    {
+      "shop": "xplosiv",
+      "price": 35.95,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/athletech-purest-creatine-monohydrate-250g.html"
+    }
+  ],
+  "zombie-creatine-1000": [
+    {
+      "shop": "sprintFit",
+      "price": 71.2,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/5411/zombie-labs-creatine-monohydrate",
+      "variant": "1Kg"
+    }
+  ],
+  "zombie-creatine-405": [
+    {
+      "shop": "sprintFit",
+      "price": 35.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/5411/zombie-labs-creatine-monohydrate",
+      "variant": "400G"
+    }
+  ],
+  "muscle-nation-creatine-1000": [
+    {
+      "shop": "sprintFit",
+      "price": 87.2,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/4161/muscle-nation-creatine-monohydrate",
+      "variant": "1Kg"
+    }
+  ],
+  "switch-creatine-1000": [
+    {
+      "shop": "sprintFit",
+      "price": 71.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/4380/switch-nutrition-pure-micronised-creatine-monohydrate",
+      "variant": "1Kg"
+    }
+  ],
+  "switch-creatine-500": [
+    {
+      "shop": "sprintFit",
+      "price": 47.2,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/4380/switch-nutrition-pure-micronised-creatine-monohydrate",
+      "variant": "200 Serves"
+    }
+  ],
+  "nexus-creatine-500": [
+    {
+      "shop": "sprintFit",
+      "price": 52,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/5275/nexus-sports-nutrition-creatine-monohydrate",
+      "variant": "500G"
+    }
+  ],
+  "muscletech-creatine-402": [
+    {
+      "shop": "sprintFit",
+      "price": 39.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/1234/muscletech-platinum-100-creatine-monohydrate",
+      "variant": "400G"
+    }
+  ],
+  "eat-me-creatine-350": [
+    {
+      "shop": "sprintFit",
+      "price": 27.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/5199/eat-me-supplements-creatine-monohydrate",
+      "variant": "350G"
+    }
+  ],
+  "eat-me-creapure-350": [
+    {
+      "shop": "sprintFit",
+      "price": 39.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/5200/eat-me-supplements-creapure-creatine",
+      "variant": "350G"
+    }
+  ],
+  "raiseys-creatine-350": [
+    {
+      "shop": "sprintFit",
+      "price": 35.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/4936/raiseys-creatine-monohydrate",
+      "variant": "350G"
+    }
+  ],
+  "musclepharm-creatine-300": [
+    {
+      "shop": "sprintFit",
+      "price": 29.95,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/3423/musclepharm-select-creatine",
+      "variant": "300G"
+    }
+  ],
+  "pvl-creatine-300": [
+    {
+      "shop": "sprintFit",
+      "price": 39.92,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/5457/pvl-100-pure-creatine",
+      "variant": "300G"
+    }
   ]
 }

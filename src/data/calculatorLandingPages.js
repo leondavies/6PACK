@@ -213,7 +213,7 @@ export const calculatorLandingPages = {
       ],
       relatedArticles: [
         'complete-guide-building-muscle-science-backed-strategies',
-        'nz-protein-shake-showdown-tested-12-brands-shocking-results',
+        'nz-protein-powder-buying-guide',
       ],
       relatedCalculators: ['bmr', 'one-rep-max', 'body-fat'],
     },

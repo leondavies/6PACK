@@ -183,7 +183,7 @@ These are rough rules of thumb, not guarantees. Genetics, food, sleep and traini
 
 While whole foods should be your priority, these supplements have strong scientific backing:
 
-1. **Creatine Monohydrate** - 3-5g daily, any time
+1. **Creatine Monohydrate** - 3-5g daily, any time ([compare NZ prices](/supplement-prices/creatine/))
 2. **Whey Protein** - 20-40g post-workout or as needed
 3. **Vitamin D3** - 2000-4000 IU daily if deficient
 4. **Magnesium** - 200-400mg before bed
@@ -5311,7 +5311,7 @@ The tub that costs twice as much at the till is the cheaper protein.
 
 Cheap amino acids such as **glycine** and **taurine** contain nitrogen. Standard protein tests measure nitrogen, so adding them can push up the protein figure without adding much useful protein. It's known as amino spiking.
 
-**What to do:** read the ingredients. Be wary if glycine, taurine or creatine sit near the top of a product sold as plain protein. Creatine is useful, but buy it separately so you know the dose.
+**What to do:** read the ingredients. Be wary if glycine, taurine or creatine sit near the top of a product sold as plain protein. Creatine is useful, but buy it separately so you know the dose. We [compare creatine prices in NZ](/supplement-prices/creatine/) every day.
 
 ## Trick 4: The "Proprietary Blend"
 
