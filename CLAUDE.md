@@ -63,7 +63,8 @@ The data for the chest, legs and core guides is inline in `src/app/workouts/[slu
 `src/app/workout-planner/page.jsx` renders `src/components/planner/WorkoutPlanner.jsx`. The questions and plan rules are pure functions in `src/utils/buildPlan.js`; the exercise library is `src/data/exercises.js`. The design is in `docs/plans/2027-01-02-workout-planner-design.md`.
 
 - Plans come from fixed rules, not AI, so every combination can be checked.
-- Answers and swaps are saved in `localStorage` only. Do not put them in the URL or in analytics events, and do not save the answers to the health questions.
+- Answers and swaps are saved in `localStorage`. Do not put them in the URL.
+- After cookie consent, analytics gets the goal, level, days, minutes, equipment, focus and swapped exercises. Never send or save the safety answers, and never send a stopped plan or the movements to leave out.
 - Any yes to the health question, or an age under 18, must stop the plan from being built.
 - Do not say a trainer reviewed the plans unless one has.
 

@@ -78,8 +78,8 @@ That is the main reason not to use AI, which also adds running costs.
 
 - The existing guides cover only chest, legs and core. Back, shoulder, arm and
   hinge exercises need writing. This is the largest part of the work.
-- Save the plan in `localStorage`. Keep answers out of the URL and out of analytics
-  events, because Google Tag Manager can read the page address.
+- Save the plan in `localStorage`. Keep answers out of the URL, because analytics can
+  read the page address. Which choices analytics may record is in `docs/analytics.md`.
 - Print styles cover "save as PDF"; no PDF library.
 - The questionnaire and the explanatory content must be in the prerendered HTML.
 - One indexable page. Do not generate a page per combination.
