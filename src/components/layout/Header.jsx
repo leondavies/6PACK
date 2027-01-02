@@ -11,6 +11,7 @@ const links = [
   { href: '/workout-planner/', label: 'Planner' },
   { href: '/workouts/', label: 'Workouts' },
   { href: '/articles/', label: 'Articles' },
+  { href: '/supplement-prices/', label: 'Prices' },
   { href: '/gym-finder/', label: 'Gym finder' },
 ];
 
@@ -29,7 +30,7 @@ export default function Header() {
           <Logo />
         </Link>
 
-        <nav aria-label="Main" className="hidden h-full gap-4 md:flex lg:gap-7">
+        <nav aria-label="Main" className="hidden h-full gap-7 lg:flex">
           {links.map(({ href, label }) => (
             <Link
               key={href}
@@ -49,7 +50,7 @@ export default function Header() {
           onClick={() => setOpen(!open)}
           aria-expanded={open}
           aria-controls="mobile-menu"
-          className="-mr-2 px-2 py-3 font-semibold md:hidden"
+          className="-mr-2 px-2 py-3 font-semibold lg:hidden"
         >
           {open ? 'Close' : 'Menu'}
         </button>
@@ -58,7 +59,7 @@ export default function Header() {
       <nav
         id="mobile-menu"
         aria-label="Main"
-        className={`absolute inset-x-0 top-full border-b-2 border-ink bg-white md:hidden ${open ? '' : 'hidden'}`}
+        className={`absolute inset-x-0 top-full border-b-2 border-ink bg-white lg:hidden ${open ? '' : 'hidden'}`}
       >
         <ul className="wrap divide-y divide-gray-200 border-t border-gray-200">
           {links.map(({ href, label }) => (
