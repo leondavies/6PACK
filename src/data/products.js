@@ -5219,23 +5219,68 @@ Remember, your mental health journey is unique. Be patient with yourself, celebr
   },
   {
     id: 11,
-    title: "NZ Protein Powder: 7 Label Tricks to Check Before You Buy",
+    title: "NZ Protein Powder Compared: Optimum vs Musashi vs NZProtein",
     slug: "nz-protein-powder-buying-guide",
     category: "Nutrition",
     author: "6Pack NZ Team",
     publishDate: "2025-01-25",
-    updatedDate: "2027-01-01",
-    readTime: "5 min",
+    updatedDate: "2027-01-02",
+    readTime: "8 min",
     image: "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=800&h=400&fit=crop&fm=webp&q=85",
-    excerpt: "Giant scoops, padded protein numbers and 'tested' claims that mean nothing. Here is how to compare protein powders in New Zealand in two minutes.",
+    excerpt: "Three well-known whey powders, compared on protein, price and testing, plus seven label tricks to check before you buy any brand.",
     content: `
-# NZ Protein Powder: 7 Label Tricks to Check Before You Buy
+# NZ Protein Powder Compared: Optimum vs Musashi vs NZProtein
 
 Short on time? [Skip to the summary](#tldr).
 
-**The biggest number on a protein tub is often the least useful one.** "30g of protein!" means little until you know how big the scoop is, what it costs and what else is in there.
+**Three of the whey powders Kiwis look up are almost the same powder.** Optimum Nutrition, Musashi and NZProtein all sit between 77.9g and 79g of protein per 100g. What differs is the price, the testing and how much fat and sugar comes with it.
 
-You don't need a lab to shop smarter. You need two minutes with the back of the tub. Here is what to look for, whether you buy at the supermarket, a chemist or online.
+We read the labels and did the maths. We haven't taste-tested or lab-tested anything, and no brand paid to be here.
+
+## The Three Brands Side by Side
+
+| | Optimum Gold Standard | Musashi 100% Whey | NZProtein NZ Whey |
+|---|---|---|---|
+| Flavour checked | Double Rich Chocolate | Vanilla | Gourmet Vanilla |
+| Protein per 100g | 79g | 77.9g | 79g |
+| Fat per 100g | 3g | 6.1g | 7.1g |
+| Sugars per 100g | 3g | 6.8g | 6.8g |
+| First ingredient | Whey isolate | Whey concentrate | Whey concentrate |
+| Contains soy | Yes | Yes | Not listed |
+| Price we saw | $153 for 2.27kg | $202.90 for 2kg | $75 for 1kg |
+| Cost per 25g of protein | **$2.15** | **$3.26** | **$2.37** |
+
+Labels and prices are from [Mighty Ape](https://www.mightyape.co.nz/mn/buy/mighty-ape-optimum-nutrition-gold-standard-100-whey-double-rich-chocolate-227kg-21513026/), [Musashi NZ](https://nz.musashi.com/products/100-whey-protein-powder) and [NZProtein](https://www.nzprotein.co.nz/product/nz-whey-1kg-2-2lbs) on 2 January 2027. They are non-member prices before delivery. Other flavours and shops will differ.
+
+**Prices move a lot.** The Optimum tub was marked down from $189, which would make it $2.66. Musashi's member price was $162.32, which brings it down to $2.60. Check today's price before you decide.
+
+## Optimum Nutrition vs Musashi
+
+**Pick Optimum Nutrition if** you want less fat and sugar, or it's on special. Whey isolate is its first ingredient, and it had the lowest cost per 25g of protein on the day we checked.
+
+**Pick Musashi if** you play drug-tested sport. Its 100% Whey carries the Informed Sport logo, and [Musashi says every batch is tested for banned substances](https://musashi.com/informed-sport-certification). We didn't see a testing logo on the Optimum label we checked, so look at the tub itself.
+
+**If neither applies, buy the cheaper one.** A scoop of Optimum has 24g of protein and a scoop of Musashi has 25.7g, mostly because Musashi's scoop is bigger. Your muscles won't notice.
+
+## Is NZProtein Legit?
+
+On the evidence we could find, yes. NZProtein ships from a warehouse in Ōtāhuhu, Auckland, and publishes independent lab reports on its product pages.
+
+- **Protein content:** a [Eurofins report from July 2026](https://admin.nzprotein.co.nz/img/test-reports/whey%20Jun-26.JPG) measured 77.9g of protein per 100g in a vanilla whey sample. The current Gourmet Vanilla label says 79g.
+- **Heavy metals:** arsenic, cadmium and lead were all below the level the lab could measure.
+- **Banned substances:** a [HASTA screen from August 2024](https://admin.nzprotein.co.nz/img/test-reports/HASTA%20sports%20supplements%20test%20Aug24.JPG) found none in four samples, including the whey.
+
+There are limits. Carbs and sodium in the Eurofins sample came back higher than the Gourmet Vanilla label. NZProtein also says it tests from time to time, not every batch. If you could be drug-tested, choose a product where every batch is checked.
+
+## Why Protein Powder Costs So Much Right Now
+
+It isn't only your local shop. Demand for high-protein food has outrun the factories that make whey protein.
+
+[Fonterra's price for 80% whey concentrate](https://www.nutraceuticalsworld.com/exclusives/whey-proteins-price-surge-is-easing-but-supply-challenges-persist/) went from about US$10,000 to US$28,000 a tonne in the year to July 2026. US prices had eased by November, but one manufacturer said shoppers may wait a while to see it.
+
+**The takeaway:** don't stock up in a panic. Buy what you will use, and compare again next time.
+
+Now for the seven label tricks that catch people out with any brand.
 
 ## Trick 1: The Giant Scoop
 
@@ -5255,12 +5300,12 @@ Price per tub tells you nothing. Work out the **cost per 25g of protein**:
 
 **Price ÷ (tub weight in grams × protein per 100g ÷ 100) × 25**
 
-Two made-up tubs show why it matters:
+Two real prices from 2 January 2027 show why it matters:
 
-- **Tub A:** $50 for 1kg at 80g protein per 100g = **$1.56** per 25g of protein
-- **Tub B:** $42 for 1kg at 55g protein per 100g = **$1.91** per 25g of protein
+- **NZProtein NZ Whey:** $75 for 1kg at 79g protein per 100g = **$2.37** per 25g of protein
+- **Optimum Gold Standard:** $153 for 2.27kg, with 74 serves of 24g protein = **$2.15** per 25g of protein
 
-The "cheaper" tub costs more for what you are buying.
+The tub that costs twice as much at the till is the cheaper protein.
 
 ## Trick 3: Amino Acids Padding the Number
 
@@ -5314,10 +5359,11 @@ Check with your GP or pharmacist before using supplements if you are pregnant, h
 
 ## TLDR
 
-• **Ignore protein per scoop**: Compare protein per 100g, because serving sizes vary
-• **Work out the real price**: Cost per 25g of protein beats cost per tub
+• **The big brands are close**: Optimum, Musashi and NZProtein all have 77.9-79g of protein per 100g
+• **Optimum was cheapest when we checked**: $2.15 per 25g of protein on special, against $2.37 for NZProtein and $3.26 for Musashi at full price
+• **Musashi suits drug-tested athletes**: It says every batch of its 100% Whey is tested
+• **Work out the real price**: Cost per 25g of protein beats cost per tub or per scoop
 • **Read the ingredients**: Watch for added glycine or taurine and blends with no amounts
-• **Concentrate is fine for most people**: Pay for isolate mainly if lactose bothers you
 • **You may not need it**: About 1.6g of protein per kg a day is achievable with normal food
 
 ## The Bottom Line
@@ -5328,8 +5374,8 @@ The best protein powder is the cheapest one with a clear label that you'll actua
     `,
     tags: ["protein powder", "supplements", "New Zealand", "buying guide", "nutrition labels"],
     featured: true,
-    metaTitle: "NZ Protein Powder Guide: 7 Label Tricks to Check",
-    metaDescription: "How to compare protein powders in New Zealand: protein per 100g, real cost per serve, amino spiking and testing. A two-minute label checklist."
+    metaTitle: "NZ Protein Powder: Optimum vs Musashi vs NZProtein",
+    metaDescription: "Optimum Nutrition, Musashi and NZProtein compared on protein per 100g, real cost and lab testing, plus 7 label tricks to check before you buy in NZ."
   },
   {
     id: 12,
@@ -5453,35 +5499,43 @@ Five minutes won't melt fat, and anyone who says so is selling something. It wil
   },
   {
     id: 13,
-    title: "New World vs Woolworths vs Pak'nSave: Which Is Best for Gym Food?",
+    title: "New World vs Woolworths vs Pak'nSave: Which Is Cheapest for Gym Food?",
     slug: "new-world-vs-woolworths-vs-paknsave-best-nz-supermarket-gym-food",
     category: "Nutrition",
     author: "6Pack NZ Team",
     publishDate: "2025-01-23",
-    updatedDate: "2027-01-01",
-    readTime: "4 min",
+    updatedDate: "2027-01-02",
+    readTime: "6 min",
     image: "https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&h=400&fit=crop&fm=webp&q=85",
     excerpt: "Being loyal to one supermarket may cost you more than $250 a year. See which NZ chain is cheapest and how to compare the price of protein.",
     content: `
-# New World vs Woolworths vs Pak'nSave: Which Is Best for Gym Food?
+# New World vs Woolworths vs Pak'nSave: Which Is Cheapest for Gym Food?
 
 Short on time? [Skip to the summary](#tldr).
 
-**If you're loyal to one supermarket, it may be costing you more than $250 a year.** That's roughly the gap Consumer NZ found between the cheapest chain and its rivals, even for shoppers with a loyalty card.
+**Pak'nSave is the cheapest of the three, and being loyal to another chain may cost you more than $250 a year.** But the best supermarket survey in the country left out the two things gym-goers buy most: fresh meat and fresh produce.
 
-When you eat a lot of chicken, eggs, oats and yoghurt, where you shop matters. Here is what the independent numbers say, and how to cut the cost of eating for the gym.
+Here is what the numbers do and don't tell you, and what protein really costs in New Zealand right now.
 
 ## The Price Winner: Pak'nSave
 
-In 2026, [Consumer NZ tracked a basket of 16 grocery items](https://www.consumer.org.nz/shopping/supermarkets/what-s-the-cheapest-supermarket) online for eight weeks in Auckland, Wellington, Christchurch and Dunedin.
+[Consumer NZ tracked a basket of 16 grocery items](https://www.consumer.org.nz/shopping/supermarkets/what-s-the-cheapest-supermarket) online from February to April 2026 in Auckland, Wellington, Christchurch and Dunedin.
 
-- **Pak'nSave was cheapest in all four cities**, at an average of $84.38
-- **New World and Woolworths cost about $5 a week more** for loyalty members
-- **New World cost much more without a card**
+| | Average basket | Worth knowing |
+|---|---|---|
+| Pak'nSave | $84.38 | Cheapest in all four cities, no card needed |
+| Woolworths | About $5 more with a card | Skipping the card added only about 1% |
+| New World | About $5 more with a card | Skipping the card added about 8%, for an average of $97 |
 
-It was a general grocery basket, not a gym one, and prices vary by store and week. But it's a much better guide than one person's receipt.
+**New World vs Woolworths:** with a loyalty card, there was almost nothing in it. Without one, New World was clearly the dearest.
 
-**The takeaway:** if you have a Pak'nSave nearby, start there. If you don't, get the free loyalty card before you shop at New World or Woolworths.
+**The catch:** the basket was things like milk, bread, peanut butter, baked beans and washing powder. Consumer NZ left out fresh meat and produce because it couldn't compare quality fairly. So nobody has shown which chain is cheapest for chicken and broccoli. For those, check the price yourself.
+
+## What About Fruit and Veges?
+
+You may do better at none of the three. When [researchers priced 18 fruit and veges in Wellington and Christchurch](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0089775), a family's weekly basket cost $76 at general fruit and vege markets and about $124 at nearby supermarkets. Farmers' markets were dearest, at $138.
+
+That was in 2013, so ignore the dollar figures. The tip still holds: if there's a vege market near you, compare it once.
 
 ## When the Other Two Make Sense
 
@@ -5502,13 +5556,20 @@ Price per kg can fool you, because foods contain different amounts of protein. C
 
 **Price per 100g ÷ grams of protein per 100g × 25**
 
-Here is an example with made-up prices:
+Here is how common foods compared at [Stats NZ's average prices for November 2026](https://www.stats.govt.nz/information-releases/selected-price-indexes-november-2026/):
 
-- **Chicken breast** at $1.50 per 100g with 23g protein = **$1.63**
-- **Canned tuna** at $1.40 per 100g drained with 25g protein = **$1.40**
-- **Greek yoghurt** at $0.80 per 100g with 6g protein = **$3.33**
+| Food | Average price | Cost per 25g of protein |
+|---|---|---|
+| Mild cheddar | $12.89 per kg | **$1.33** |
+| Chicken breast | $15.58 per kg | **$1.73** |
+| Standard milk | $4.99 for 2 litres | **$1.74** |
+| Canned tuna | $3.26 for 185g | **$2.36** |
+| Eggs | $8.49 a dozen | **$2.82** |
+| Beef mince | $23.99 per kg | **$3.09** |
 
-Put this week's real prices into the formula. It takes a minute, and the result often isn't what you'd expect.
+**Two surprises:** milk matches chicken breast, and mince costs nearly twice as much. Cheddar wins on price but brings about 36g of fat per 100g, so it's a poor main source if you are cutting.
+
+Protein figures are for raw food, from the [NZ food composition tables](https://www.foodcomposition.co.nz/foodfiles/concise-tables/), with chicken from [USDA data](https://fdc.nal.usda.gov/food-details/171077/nutrients). We assumed size 6 eggs, prime mince and 130g of drained tuna per can. These are national averages, not one chain's prices, so put this week's prices into the formula.
 
 ## The Gym Food Shopping List
 
@@ -5553,8 +5614,9 @@ Supermarkets sell it, but don't assume it's good value. Check the cost per 25g o
 ## TLDR
 
 • **Pak'nSave is cheapest on average**: Consumer NZ found it cheapest in all four cities it checked in 2026
-• **The gap is about $5 a week**: That's for loyalty members at New World and Woolworths, and New World costs much more without a card
-• **Compare cost per 25g of protein**: Price per kg can mislead you
+• **New World and Woolworths are about even**: Both cost about $5 a week more with a loyalty card, and New World costs much more without one
+• **Nobody has compared gym food properly**: The survey left out fresh meat and produce, so check those yourself
+• **Chicken breast and milk are good value**: Both cost about $1.75 per 25g of protein at average prices, while mince costs about $3.10
 • **Buy home brands, frozen veges and bulk protein**: These save money at any store
 • **Check prices for what you buy**: Your own list matters more than an average basket
 
@@ -5566,8 +5628,8 @@ Pak'nSave wins on price. But what you put in the trolley matters more than the s
     `,
     tags: ["supermarket comparison", "grocery shopping", "meal prep", "budget fitness", "New Zealand"],
     featured: false,
-    metaTitle: "Best NZ Supermarket for Gym Food and Protein",
-    metaDescription: "Which NZ supermarket is cheapest for gym food? What Consumer NZ found at Pak'nSave, Woolworths and New World, plus how to compare the cost of protein."
+    metaTitle: "New World vs Woolworths vs Pak'nSave: Which Is Cheapest?",
+    metaDescription: "Pak'nSave is cheapest, but the big survey left out meat and veges. See how the three chains compare and what protein really costs in NZ."
   },
   {
     id: 14,

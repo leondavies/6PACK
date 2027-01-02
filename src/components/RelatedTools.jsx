@@ -15,9 +15,9 @@ const tools = {
 
 const byCategory = {
   'Muscle Building': ['planner', 'macroGain', 'oneRepMax'],
-  'Weight Loss': ['sixPack', 'tdee', 'macroLoss'],
+  'Weight Loss': ['planner', 'sixPack', 'tdee', 'macroLoss'],
   'Strength Training': ['planner', 'oneRepMax', 'gyms'],
-  Nutrition: ['macro', 'tdee', 'sixPack'],
+  Nutrition: ['macro', 'planner', 'tdee', 'sixPack'],
   'Cardio & HIIT': ['planner', 'tdee', 'sixPack'],
   'Recovery & Wellness': ['planner', 'tdee', 'gyms'],
 };
