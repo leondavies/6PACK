@@ -13,11 +13,13 @@ export function generateStaticParams() {
   return (calculatorLandingPages[CALCULATOR] || []).map((v) => ({ variant: v.slug }));
 }
 
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   return buildLandingMetadata(CALCULATOR, params.variant);
 }
 
-export default function MacroLandingPage({ params }) {
+export default async function MacroLandingPage(props) {
+  const params = await props.params;
   const page = getLandingPage(CALCULATOR, params.variant);
   if (!page) return notFound();
 

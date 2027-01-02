@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { ArrowLeft, Clock, User, Calendar } from 'lucide-react';
 import { marked } from 'marked';
 import { articles } from '../../../data/products';
 import ArticleShare from '../../../components/ui/ArticleShare';
@@ -15,7 +14,8 @@ export async function generateStaticParams() {
   }));
 }
 
-export async function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const article = articles.find(a => a.slug === params.slug);
   
   if (!article) {
@@ -57,7 +57,8 @@ export async function generateMetadata({ params }) {
   };
 }
 
-export default function ArticlePage({ params }) {
+export default async function ArticlePage(props) {
+  const params = await props.params;
   const { slug } = params;
   const article = articles.find(a => a.slug === slug);
   
@@ -89,12 +90,12 @@ export default function ArticlePage({ params }) {
             // Extract bold text and description
             const boldMatch = trimmed.match(/^<strong>(.*?)<\/strong>:\s*(.*)/);
             if (boldMatch) {
-              return `<li class="flex items-start"><span class="text-primary-600 mr-2 mt-1">•</span><div><strong class="text-primary-600">${boldMatch[1]}</strong>: ${boldMatch[2]}</div></li>`;
+              return `<li><strong>${boldMatch[1]}</strong>: ${boldMatch[2]}</li>`;
             }
-            return `<li class="flex items-start"><span class="text-primary-600 mr-2 mt-1">•</span><div>${trimmed}</div></li>`;
+            return `<li>${trimmed}</li>`;
           });
         
-        return `<h2 id="tldr">TLDR</h2>\n<ul class="bg-gray-50 border border-gray-200 rounded-lg p-6 my-6 space-y-3 list-none">\n${items.join('\n')}\n</ul>`;
+        return `<h2 id="tldr">TLDR</h2>\n<ul class="tldr">\n${items.join('\n')}\n</ul>`;
       }
     );
     
@@ -181,124 +182,53 @@ export default function ArticlePage({ params }) {
         }}
       />
 
-      <div className="min-h-screen bg-white">
-        {/* Hero Section */}
-        <div className="relative h-96 bg-gray-900 overflow-hidden">
-          <img
-            src={article.image}
-            alt={article.title}
-            className="w-full h-full object-cover opacity-60"
-            fetchPriority="high"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-gray-900/80 to-transparent" />
-          
-          <div className="absolute bottom-0 left-0 right-0 p-8">
-            <div className="max-w-4xl mx-auto">
-              <Link
-                href="/articles"
-                className="inline-flex items-center text-white hover:text-gray-300 transition-colors mb-4"
-              >
-                <ArrowLeft className="mr-2" size={20} />
-                Back to Articles
-              </Link>
-              
-              <div className="flex items-center space-x-4 text-sm text-gray-300 mb-4">
-                <span className="bg-primary-500 text-white px-3 py-1 rounded-full font-medium">
-                  {article.category}
-                </span>
-                <div className="flex items-center">
-                  <Clock className="mr-1" size={16} />
-                  {article.readTime}
-                </div>
-              </div>
-              
-              <h1 className="text-4xl md:text-5xl font-bold text-white mb-4 leading-tight">
-                {article.title}
-              </h1>
-              
-              <div className="flex items-center space-x-4 text-gray-300">
-                <div className="flex items-center">
-                  <User className="mr-2" size={16} />
-                  {article.author}
-                </div>
-                <div className="flex items-center">
-                  <Calendar className="mr-2" size={16} />
-                  {article.updatedDate && 'Updated '}
-                  {new Date(article.updatedDate || article.publishDate).toLocaleDateString('en-NZ', { day: 'numeric', month: 'long', year: 'numeric' })}
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+      <div className="wrap pb-20 pt-8 sm:pt-12">
+        <Link href="/articles/" className="inline-block py-1 font-medium text-gray-600 hover:text-primary-700">
+          ← All articles
+        </Link>
+        <h1 className="display mt-4 max-w-5xl text-4xl sm:text-6xl lg:text-7xl">{article.title}</h1>
+        <p className="mt-5 max-w-2xl text-lg leading-relaxed text-gray-700 sm:text-xl">{article.excerpt}</p>
+        <p className="mt-5 text-gray-600">
+          {article.author}. {article.updatedDate ? 'Updated' : 'Published'}{' '}
+          {new Date(article.updatedDate || article.publishDate).toLocaleDateString('en-NZ', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}. {article.readTime}.
+        </p>
+        <img
+          src={article.image.replace(/w=\d+&h=\d+/, 'w=1400&h=700')}
+          alt={article.title}
+          className="mt-8 aspect-[3/2] w-full object-cover sm:aspect-[21/9]"
+          fetchPriority="high"
+        />
 
-        {/* Article Content */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-          <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
-            {/* Main Content */}
-            <div className="lg:col-span-3 order-1 lg:order-1">
-              <article className="prose prose-lg prose-gray max-w-none">
-                <div
-                  dangerouslySetInnerHTML={{ __html: processedContent }}
-                  className="article-content"
-                />
-              </article>
+        <div className="mt-10 grid gap-12 lg:grid-cols-[minmax(0,44rem)_1fr] lg:gap-16">
+          <div>
+            <article className="prose prose-lg max-w-none">
+              <div dangerouslySetInnerHTML={{ __html: processedContent }} />
+            </article>
 
-              <RelatedTools category={article.category} />
+            <RelatedTools category={article.category} />
+            <AuthorBio />
 
-              {/* About this article */}
-              <AuthorBio />
-
-              {/* Tags */}
-              <div className="mt-8 pt-8 border-t border-gray-200">
-                <h3 className="text-lg font-semibold mb-4">Tags</h3>
-                <div className="flex flex-wrap gap-2">
-                  {article.tags.map(tag => (
-                    <span key={tag} className="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">
-                      #{tag}
-                    </span>
-                  ))}
-                </div>
-              </div>
-
-              {/* Related Articles */}
-              {relatedArticles.length > 0 && (
-                <div className="mt-12 pt-8 border-t border-gray-200">
-                  <h3 className="text-2xl font-bold mb-6">Related Articles</h3>
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    {relatedArticles.map(relatedArticle => (
-                      <Link
-                        key={relatedArticle.id}
-                        href={`/articles/${relatedArticle.slug}`}
-                        className="group"
-                      >
-                        <img
-                          src={relatedArticle.image}
-                          alt={relatedArticle.title}
-                          loading="lazy"
-                          className="w-full h-48 object-cover rounded-lg mb-3 group-hover:opacity-90 transition-opacity"
-                        />
-                        <h4 className="font-semibold group-hover:text-primary-600 transition-colors line-clamp-2">
-                          {relatedArticle.title}
-                        </h4>
-                        <p className="text-sm text-gray-600 mt-1">
-                          {relatedArticle.readTime}
-                        </p>
+            {relatedArticles.length > 0 && (
+              <div className="mt-12 border-t-2 border-ink pt-5">
+                <h2 className="text-2xl font-extrabold">Read next</h2>
+                <ul>
+                  {relatedArticles.map(relatedArticle => (
+                    <li key={relatedArticle.id} className="border-b border-gray-200">
+                      <Link href={`/articles/${relatedArticle.slug}/`} className="group flex items-center gap-5 py-4">
+                        <img src={relatedArticle.image.replace(/w=\d+&h=\d+/, 'w=224&h=160')} alt="" loading="lazy" className="h-20 w-28 flex-shrink-0 object-cover" />
+                        <span className="text-lg font-bold leading-snug group-hover:text-primary-700">{relatedArticle.title}</span>
                       </Link>
-                    ))}
-                  </div>
-                </div>
-              )}
-            </div>
-
-            {/* Table of Contents - Desktop */}
-            <div className="lg:col-span-1 order-2 lg:order-2">
-              <div className="sticky top-24">
-                <TableOfContents content={processedContent} />
-                <ArticleShare 
-                  url={`https://www.6pack.co.nz/articles/${article.slug}`}
-                  title={article.title}
-                />
+                    </li>
+                  ))}
+                </ul>
               </div>
+            )}
+          </div>
+
+          <div>
+            <div className="sticky top-24 max-h-[calc(100vh-7rem)] space-y-6 overflow-y-auto">
+              <ArticleShare url={`https://www.6pack.co.nz/articles/${article.slug}/`} title={article.title} excerpt={article.excerpt} />
+              <TableOfContents content={processedContent} />
             </div>
           </div>
         </div>

@@ -1,7 +1,6 @@
 'use client';
 
 import { useState, useEffect } from "react";
-import { Info } from "lucide-react";
 import ShareResults from "../ui/ShareResults";
 import MedicalDisclaimer from "../MedicalDisclaimer";
 
@@ -191,34 +190,34 @@ export default function IdealWeightCalculator() {
   };
 
   return (
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <div className="wrap py-10 sm:py-12">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14">
           {/* Calculator Form */}
-          <div className="bg-white rounded-2xl shadow-lg p-8">
+          <div className="self-start bg-gray-100 p-5 sm:p-8">
             <h2 className="text-2xl font-bold text-gray-900 mb-6">Calculate Your Ideal Weight</h2>
             
             {/* Unit Toggle */}
             <div className="mb-6">
-              <label className="block text-sm font-medium text-gray-700 mb-2">
+              <label className="block mb-1.5 font-medium">
                 Measurement System
               </label>
-              <div className="flex gap-4">
+              <div className="flex">
                 <button
                   onClick={() => setUnit("metric")}
-                  className={`px-4 py-2 rounded-lg font-medium transition-colors ${
+                  className={`border border-ink px-4 py-2.5 font-medium ${
                     unit === "metric"
-                      ? "bg-primary-600 text-white"
-                      : "bg-gray-200 text-gray-700 hover:bg-gray-300"
+                      ? "bg-ink text-white"
+                      : "bg-white text-ink hover:bg-gray-200"
                   }`}
                 >
                   Metric
                 </button>
                 <button
                   onClick={() => setUnit("imperial")}
-                  className={`px-4 py-2 rounded-lg font-medium transition-colors ${
+                  className={`border border-ink px-4 py-2.5 font-medium ${
                     unit === "imperial"
-                      ? "bg-primary-600 text-white"
-                      : "bg-gray-200 text-gray-700 hover:bg-gray-300"
+                      ? "bg-ink text-white"
+                      : "bg-white text-ink hover:bg-gray-200"
                   }`}
                 >
                   Imperial
@@ -228,26 +227,26 @@ export default function IdealWeightCalculator() {
 
             {/* Gender Selection */}
             <div className="mb-6">
-              <label className="block text-sm font-medium text-gray-700 mb-2">
+              <label className="block mb-1.5 font-medium">
                 Gender
               </label>
-              <div className="flex gap-4">
+              <div className="flex">
                 <button
                   onClick={() => setGender("male")}
-                  className={`px-4 py-2 rounded-lg font-medium transition-colors ${
+                  className={`border border-ink px-4 py-2.5 font-medium ${
                     gender === "male"
-                      ? "bg-primary-600 text-white"
-                      : "bg-gray-200 text-gray-700 hover:bg-gray-300"
+                      ? "bg-ink text-white"
+                      : "bg-white text-ink hover:bg-gray-200"
                   }`}
                 >
                   Male
                 </button>
                 <button
                   onClick={() => setGender("female")}
-                  className={`px-4 py-2 rounded-lg font-medium transition-colors ${
+                  className={`border border-ink px-4 py-2.5 font-medium ${
                     gender === "female"
-                      ? "bg-primary-600 text-white"
-                      : "bg-gray-200 text-gray-700 hover:bg-gray-300"
+                      ? "bg-ink text-white"
+                      : "bg-white text-ink hover:bg-gray-200"
                   }`}
                 >
                   Female
@@ -257,14 +256,14 @@ export default function IdealWeightCalculator() {
 
             {/* Height Input */}
             <div className="mb-6">
-              <label className="block text-sm font-medium text-gray-700 mb-2">
+              <label className="block mb-1.5 font-medium">
                 Height ({unit === "metric" ? "cm" : "inches"})
               </label>
               <input
                 type="number"
                 value={height}
                 onChange={(e) => setHeight(e.target.value)}
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
+                className="w-full border border-gray-400 bg-white px-3 py-3 text-lg"
                 placeholder={unit === "metric" ? "e.g., 175" : "e.g., 69"}
                 step="0.1"
               />
@@ -272,14 +271,14 @@ export default function IdealWeightCalculator() {
 
             {/* Age Input */}
             <div className="mb-6">
-              <label className="block text-sm font-medium text-gray-700 mb-2">
+              <label className="block mb-1.5 font-medium">
                 Age (years)
               </label>
               <input
                 type="number"
                 value={age}
                 onChange={(e) => setAge(e.target.value)}
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
+                className="w-full border border-gray-400 bg-white px-3 py-3 text-lg"
                 placeholder="e.g., 30"
                 min="18"
                 max="100"
@@ -289,7 +288,7 @@ export default function IdealWeightCalculator() {
             {/* Calculate Button */}
             <button
               onClick={() => calculateIdealWeight({ height, age, gender, unit })}
-              className="w-full bg-primary-600 text-white py-3 px-6 rounded-lg font-semibold hover:bg-primary-700 transition-colors"
+              className="btn w-full text-lg"
             >
               Calculate Ideal Weight
             </button>
@@ -297,7 +296,7 @@ export default function IdealWeightCalculator() {
             {results && (
               <button
                 onClick={resetCalculator}
-                className="w-full mt-3 bg-gray-500 text-white py-3 px-6 rounded-lg font-semibold hover:bg-gray-600 transition-colors"
+                className="btn-line mt-3 w-full"
               >
                 Reset Calculator
               </button>
@@ -308,39 +307,39 @@ export default function IdealWeightCalculator() {
           <div className="space-y-6">
             {results && (
               <>
-                <div className="bg-white rounded-2xl shadow-lg p-8">
+                <div className="border-t-2 border-ink pt-5">
                   <h3 className="text-2xl font-bold text-gray-900 mb-6">Your Ideal Weight Range</h3>
                   
                   <div className="space-y-4">
-                    <div className="bg-primary-50 border border-primary-200 rounded-lg p-4">
+                    <div className="bg-ink text-white p-4">
                       <div className="text-center">
-                        <h4 className="font-semibold text-primary-900 mb-2">Average Ideal Weight</h4>
-                        <div className="text-3xl font-bold text-primary-600">{results.average} {results.unit}</div>
+                        <h4 className="font-semibold mb-2">Average Ideal Weight</h4>
+                        <div className="display text-5xl">{results.average} {results.unit}</div>
                       </div>
                     </div>
 
                     <div className="grid grid-cols-2 gap-3">
-                      <div className="bg-green-50 border border-green-200 rounded-lg p-4 text-center">
-                        <h4 className="font-semibold text-green-900 text-sm mb-2">Formula Range</h4>
-                        <div className="text-lg font-bold text-green-600">
+                      <div className="border border-gray-300 p-4 text-center">
+                        <h4 className="font-semibold text-ink text-sm mb-2">Formula Range</h4>
+                        <div className="text-2xl font-extrabold text-ink">
                           {results.range.min} - {results.range.max}
                         </div>
-                        <div className="text-xs text-green-700">{results.unit}</div>
+                        <div className="text-xs text-gray-700">{results.unit}</div>
                       </div>
                       
-                      <div className="bg-blue-50 border border-blue-200 rounded-lg p-4 text-center">
-                        <h4 className="font-semibold text-blue-900 text-sm mb-2">Healthy BMI Range</h4>
-                        <div className="text-lg font-bold text-blue-600">
+                      <div className="border border-gray-300 p-4 text-center">
+                        <h4 className="font-semibold text-ink text-sm mb-2">Healthy BMI Range</h4>
+                        <div className="text-2xl font-extrabold text-ink">
                           {results.healthyRange.min} - {results.healthyRange.max}
                         </div>
-                        <div className="text-xs text-blue-700">{results.unit}</div>
+                        <div className="text-xs text-gray-700">{results.unit}</div>
                       </div>
                     </div>
                   </div>
                 </div>
 
                 {/* Formula Breakdown */}
-                <div className="bg-white rounded-2xl shadow-lg p-8">
+                <div className="border-t-2 border-ink pt-5">
                   <h3 className="text-xl font-bold text-gray-900 mb-4">Formula Breakdown</h3>
                   <div className="space-y-3">
                     <div className="flex justify-between items-center">
@@ -363,14 +362,11 @@ export default function IdealWeightCalculator() {
                 </div>
 
                 {/* Recommendations */}
-                <div className="bg-white rounded-2xl shadow-lg p-8">
+                <div className="border-t-2 border-ink pt-5">
                   <h3 className="text-xl font-bold text-gray-900 mb-4">Important Considerations</h3>
-                  <ul className="space-y-3">
+                  <ul className="list-disc space-y-2 pl-5 text-gray-700">
                     {recommendations.map((rec, index) => (
-                      <li key={index} className="flex items-start">
-                        <Info className="text-primary-500 mr-2 mt-0.5 flex-shrink-0" size={16} />
-                        <span className="text-gray-700 text-sm">{rec}</span>
-                      </li>
+                      <li key={index}>{rec}</li>
                     ))}
                   </ul>
                 </div>
@@ -385,13 +381,13 @@ export default function IdealWeightCalculator() {
             )}
 
             {/* Information */}
-            <div className="bg-white rounded-2xl shadow-lg p-8">
+            <div className="border-t-2 border-ink pt-5">
               <h3 className="text-xl font-bold text-gray-900 mb-4">Understanding Ideal Weight</h3>
               <div className="space-y-4 text-gray-700">
                 <p>
                   Ideal weight calculations provide estimates based on height and gender, but individual factors vary significantly.
                 </p>
-                <div className="bg-gray-50 rounded-lg p-4">
+                <div className="">
                   <h4 className="font-semibold mb-2">Formulas Used:</h4>
                   <ul className="text-sm space-y-1">
                     <li><strong>Robinson (1983):</strong> Most commonly used</li>
@@ -400,7 +396,7 @@ export default function IdealWeightCalculator() {
                     <li><strong>Hamwi (1964):</strong> Quick estimation method</li>
                   </ul>
                 </div>
-                <div className="bg-gray-50 rounded-lg p-4">
+                <div className="">
                   <h4 className="font-semibold mb-2">Important Factors:</h4>
                   <ul className="text-sm space-y-1">
                     <li>Body composition (muscle vs fat)</li>
@@ -415,7 +411,7 @@ export default function IdealWeightCalculator() {
           </div>
 
           {/* Medical Disclaimer */}
-          <div className="mt-8">
+          <div className="lg:col-span-2">
             <MedicalDisclaimer calculatorType="Ideal Weight calculator" />
           </div>
         </div>

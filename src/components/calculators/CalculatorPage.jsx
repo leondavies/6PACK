@@ -8,7 +8,7 @@ import CalculatorHero from './CalculatorHero';
 // Shared layout for the six main calculator pages. `id` is the route segment
 // and the key into calculatorGuides and calculatorLandingPages; `children` is
 // the interactive widget.
-export default function CalculatorPage({ id, title, subtitle, badges, children }) {
+export default function CalculatorPage({ id, title, subtitle, children }) {
   const url = `/calculators/${id}/`;
   const variants = calculatorLandingPages[id] || [];
 
@@ -22,17 +22,17 @@ export default function CalculatorPage({ id, title, subtitle, badges, children }
           { name: title, url },
         ]}
       />
-      <div className="min-h-screen bg-gray-50">
-        <CalculatorHero title={title} subtitle={subtitle} badges={badges} />
+      <div>
+        <CalculatorHero title={title} subtitle={subtitle} />
         {children}
 
         {variants.length > 0 && (
-          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
-            <h2 className="text-xl font-bold text-gray-900 mb-4">Specialised calculators</h2>
+          <div className="wrap pb-12">
+            <h2 className="section-title mb-4">For a specific goal</h2>
             <ul className="space-y-2">
               {variants.map((variant) => (
                 <li key={variant.slug}>
-                  <Link href={`${url}${variant.slug}/`} className="text-primary-600 hover:text-primary-700 hover:underline">
+                  <Link href={`${url}${variant.slug}/`} className="link">
                     {variant.h1}
                   </Link>
                 </li>

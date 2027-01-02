@@ -65,30 +65,16 @@ const TableOfContents = ({ content }) => {
   }
 
   return (
-    <div className="bg-gray-50 rounded-lg p-6">
-      <h3 className="font-semibold text-gray-900 mb-4">Table of Contents</h3>
-      <nav className="space-y-2 text-sm">
-        {headings.map((heading, index) => {
-          // Count only h2 headings for numbering
-          const h2Index = headings.slice(0, index + 1).filter(h => h.level === 2).length;
-          
-          return (
-            <a
-              key={index}
-              href={`#${heading.id}`}
-              className={`block hover:text-primary-600 transition-colors ${
-                heading.level === 2 
-                  ? 'text-gray-900 font-medium' 
-                  : 'text-gray-600 ml-4'
-              }`}
-            >
-              {heading.level === 2 ? `${h2Index}. ` : '• '}
-              {heading.text}
-            </a>
-          );
-        })}
-      </nav>
-    </div>
+    <nav aria-label="On this page" className="hidden border-t-2 border-ink pt-4 lg:block">
+      <h2 className="mb-2 text-lg font-bold">On this page</h2>
+      <ul className="text-[0.9375rem] leading-snug">
+        {headings.filter((heading) => heading.level === 2).map((heading) => (
+          <li key={heading.id}>
+            <a href={`#${heading.id}`} className="block py-1.5 text-gray-700 hover:text-primary-700">{heading.text}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
   );
 };
 

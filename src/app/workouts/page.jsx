@@ -1,6 +1,5 @@
 import Link from 'next/link';
-import { ArrowRight, Clock, Target, Users, Zap, Heart, Dumbbell } from 'lucide-react';
-import BlurIn from '../../components/blurText';
+import PageHeader from '../../components/PageHeader';
 
 export const metadata = {
   title: 'Complete Workout Programs NZ | Home Fitness Routines',
@@ -8,7 +7,7 @@ export const metadata = {
   keywords: 'workout programs NZ, home workouts New Zealand, fitness routines, chest workout, leg workout, core workout, bodyweight exercises, home gym NZ',
   openGraph: {
     title: 'Complete Workout Programs | Home Fitness Routines',
-    description: 'Transform your body with our complete workout programs. Fitness routines for chest, legs, and core - all levels welcome.',
+    description: 'Chest, leg and core workouts for home or the gym, from beginner to advanced.',
     images: [
       {
         url: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1200&h=600&fit=crop&fm=webp&q=85',
@@ -23,7 +22,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Complete Workout Programs | 6Pack NZ',
-    description: 'Transform your body with our complete workout programs for all fitness levels.',
+    description: 'Chest, leg and core workouts for home or the gym, from beginner to advanced.',
     images: ['https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1200&h=600&fit=crop&fm=webp&q=85'],
   },
   alternates: {
@@ -33,41 +32,23 @@ export const metadata = {
 
 const workoutCategories = [
   {
-    slug: "chest",
-    title: "Chest Workouts",
-    description: "Build a powerful chest with bodyweight exercises and advanced techniques.",
-    image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=400&fit=crop&fm=webp&q=85",
-    duration: "25-50 min",
-    difficulty: "All Levels",
-    exercises: "15+ exercises",
-    color: "from-blue-600 to-purple-700",
-    icon: <Dumbbell className="w-8 h-8" />,
-    benefits: ["Upper body strength", "Muscle definition", "Push power"]
+    slug: 'chest',
+    title: 'Chest',
+    description: 'Push-ups you can scale from the wall to one arm, plus presses and dips if you have a gym.',
+    image: 'https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=800&h=533&fit=crop&fm=webp&q=85',
   },
   {
-    slug: "legs", 
-    title: "Leg Workouts",
-    description: "Develop unstoppable leg strength with squats, lunges, and advanced movements.",
-    image: "https://images.unsplash.com/photo-1434608519344-49d77a699e1d?w=800&h=400&fit=crop&fm=webp&q=85",
-    duration: "20-45 min",
-    difficulty: "All Levels", 
-    exercises: "15+ exercises",
-    color: "from-red-600 to-orange-600",
-    icon: <Zap className="w-8 h-8" />,
-    benefits: ["Lower body power", "Functional strength", "Athletic performance"]
+    slug: 'legs',
+    title: 'Legs',
+    description: 'Squats, lunges and single-leg work, with home and gym versions of each session.',
+    image: 'https://images.unsplash.com/photo-1554284126-aa88f22d8b74?w=800&h=533&fit=crop&fm=webp&q=85',
   },
   {
-    slug: "core",
-    title: "Core & Abs Workouts", 
-    description: "Build six-pack abs and core stability with targeted exercises.",
-    image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=400&fit=crop&fm=webp&q=85",
-    duration: "15-40 min",
-    difficulty: "All Levels",
-    exercises: "15+ exercises", 
-    color: "from-emerald-600 to-teal-600",
-    icon: <Target className="w-8 h-8" />,
-    benefits: ["Six-pack abs", "Core stability", "Better posture"]
-  }
+    slug: 'core',
+    title: 'Core and abs',
+    description: 'Planks, raises and rotation work. They build your abs. Your diet decides whether you see them.',
+    image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=533&fit=crop&fm=webp&q=85',
+  },
 ];
 
 export default function WorkoutsIndex() {
@@ -81,7 +62,7 @@ export default function WorkoutsIndex() {
             "@context": "https://schema.org",
             "@type": "CollectionPage",
             "name": "Complete Workout Programs",
-            "description": "Comprehensive workout programs for building muscle and strength at home",
+            "description": "Chest, leg and core workouts for home and the gym",
             "url": "https://www.6pack.co.nz/workouts/",
             "publisher": {
               "@type": "Organization",
@@ -102,221 +83,41 @@ export default function WorkoutsIndex() {
         }}
       />
 
-      <div className="min-h-screen bg-gray-50">
-        {/* Hero Section */}
-        <div className="relative bg-gradient-to-r from-gray-900 to-gray-700 text-white overflow-hidden">
-          <div className="absolute inset-0">
-            <img
-              src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1200&h=600&fit=crop&fm=webp&q=85"
-              alt="Complete fitness workout programs"
-              className="w-full h-full object-cover opacity-30"
-            />
-          </div>
-          <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
-            <div className="text-center">
-              <BlurIn
-                className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6"
-                word="Complete Workout Programs"
-              />
-              <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto leading-relaxed">
-                Transform your body with our workout programs. From beginner-friendly routines to advanced challenges - build strength, muscle, and confidence at home.
-              </p>
-              
-              <div className="flex flex-wrap justify-center gap-4 text-sm mb-8">
-                <div className="flex items-center bg-white/20 rounded-full px-4 py-2">
-                  <Users className="mr-2" size={16} />
-                  All fitness levels
-                </div>
-                <div className="flex items-center bg-white/20 rounded-full px-4 py-2">
-                  <Heart className="mr-2" size={16} />
-                  No equipment needed
-                </div>
-                <div className="flex items-center bg-white/20 rounded-full px-4 py-2">
-                  <Target className="mr-2" size={16} />
-                  Clear progressions
-                </div>
-              </div>
+      <PageHeader
+        title="Workouts"
+        intro="Pick a body part, say where you are training and choose your level. Every session lists sets, reps and rest."
+      />
 
-              <Link
-                href="/workouts/chest"
-                className="inline-flex items-center bg-white text-gray-900 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors"
-              >
-                Start Your First Workout
-                <ArrowRight className="ml-2" size={20} />
+      <div className="wrap pb-20">
+        <ul className="border-t-2 border-ink">
+          {workoutCategories.map((workout) => (
+            <li key={workout.slug} className="border-b border-gray-200">
+              <Link href={`/workouts/${workout.slug}/`} className="group grid gap-5 py-8 sm:grid-cols-[2fr_3fr] sm:items-center sm:gap-10">
+                <img src={workout.image} alt="" className="aspect-[3/2] w-full object-cover" />
+                <div>
+                  <h2 className="display text-5xl group-hover:text-primary-700 sm:text-7xl">{workout.title}</h2>
+                  <p className="mt-4 max-w-lg text-lg leading-relaxed text-gray-700">{workout.description}</p>
+                </div>
               </Link>
-            </div>
-          </div>
-        </div>
+            </li>
+          ))}
+        </ul>
 
-        {/* Workout Categories */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Choose Your Workout Focus
-            </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Each program is designed to deliver maximum results with clear progression paths from beginner to advanced levels.
+        <div className="mt-12 grid gap-8 md:grid-cols-2 md:gap-14">
+          <div>
+            <h2 className="text-2xl font-extrabold">Fitting them into a week</h2>
+            <p className="mt-2 leading-relaxed text-gray-700">
+              Train each area two or three times a week, with at least a day between sessions for the same muscles.
+              The <Link href="/how-to-get-a-six-pack/#train" className="link">six pack guide</Link> has a sample week.
             </p>
           </div>
-
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            {workoutCategories.map((workout, index) => (
-              <Link
-                key={workout.slug}
-                href={`/workouts/${workout.slug}`}
-                className="group block"
-              >
-                <div className="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform group-hover:-translate-y-2">
-                  {/* Image */}
-                  <div className="relative h-48 overflow-hidden">
-                    <img
-                      src={workout.image}
-                      alt={workout.title}
-                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
-                    />
-                    <div className={`absolute inset-0 bg-gradient-to-t ${workout.color} opacity-60`}></div>
-                    <div className="absolute top-4 left-4 text-white">
-                      {workout.icon}
-                    </div>
-                    <div className="absolute bottom-4 left-4 text-white">
-                      <h3 className="text-2xl font-bold mb-2">{workout.title}</h3>
-                    </div>
-                  </div>
-
-                  {/* Content */}
-                  <div className="p-6">
-                    <p className="text-gray-600 mb-4 leading-relaxed">
-                      {workout.description}
-                    </p>
-
-                    {/* Stats */}
-                    <div className="grid grid-cols-3 gap-4 mb-6">
-                      <div className="text-center">
-                        <div className="flex items-center justify-center mb-1">
-                          <Clock className="text-gray-500" size={16} />
-                        </div>
-                        <div className="text-sm font-semibold text-gray-900">{workout.duration}</div>
-                        <div className="text-xs text-gray-500">Duration</div>
-                      </div>
-                      <div className="text-center">
-                        <div className="flex items-center justify-center mb-1">
-                          <Users className="text-gray-500" size={16} />
-                        </div>
-                        <div className="text-sm font-semibold text-gray-900">{workout.difficulty}</div>
-                        <div className="text-xs text-gray-500">Difficulty</div>
-                      </div>
-                      <div className="text-center">
-                        <div className="flex items-center justify-center mb-1">
-                          <Target className="text-gray-500" size={16} />
-                        </div>
-                        <div className="text-sm font-semibold text-gray-900">{workout.exercises}</div>
-                        <div className="text-xs text-gray-500">Exercises</div>
-                      </div>
-                    </div>
-
-                    {/* Benefits */}
-                    <div className="mb-4">
-                      <h4 className="font-semibold text-gray-900 mb-2">Key Benefits:</h4>
-                      <div className="flex flex-wrap gap-2">
-                        {workout.benefits.map((benefit, benefitIndex) => (
-                          <span
-                            key={benefitIndex}
-                            className="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm"
-                          >
-                            {benefit}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
-
-                    {/* CTA */}
-                    <div className="flex items-center justify-between">
-                      <span className="text-sm text-gray-500">Free program</span>
-                      <div className="flex items-center text-gray-900 font-semibold group-hover:text-blue-600 transition-colors">
-                        Start Workout
-                        <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" size={16} />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </Link>
-            ))}
-          </div>
-        </div>
-
-        {/* Features Section */}
-        <div className="bg-white py-16">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                Why Choose Our Workout Programs?
-              </h2>
-              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                For New Zealanders who want to build muscle and strength at home.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-              <div className="text-center">
-                <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Users className="text-blue-600" size={32} />
-                </div>
-                <h3 className="font-semibold text-gray-900 mb-2">All Levels Welcome</h3>
-                <p className="text-gray-600 text-sm">Beginner to advanced progressions for every exercise</p>
-              </div>
-
-              <div className="text-center">
-                <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Heart className="text-green-600" size={32} />
-                </div>
-                <h3 className="font-semibold text-gray-900 mb-2">No Equipment Needed</h3>
-                <p className="text-gray-600 text-sm">Use your bodyweight to build incredible strength</p>
-              </div>
-
-              <div className="text-center">
-                <div className="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Clock className="text-purple-600" size={32} />
-                </div>
-                <h3 className="font-semibold text-gray-900 mb-2">Time Efficient</h3>
-                <p className="text-gray-600 text-sm">Effective workouts in 15-50 minutes</p>
-              </div>
-
-              <div className="text-center">
-                <div className="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Target className="text-red-600" size={32} />
-                </div>
-                <h3 className="font-semibold text-gray-900 mb-2">Clear Progressions</h3>
-                <p className="text-gray-600 text-sm">Science-backed exercises that deliver results</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* CTA Section */}
-        <div className="bg-gradient-to-r from-blue-600 to-purple-700 text-white py-16">
-          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Ready to Transform Your Body?
-            </h2>
-            <p className="text-xl mb-8 text-blue-100">
-              Pick a muscle group and start with the level that suits you today.
+          <div>
+            <h2 className="text-2xl font-extrabold">Choosing your weights</h2>
+            <p className="mt-2 leading-relaxed text-gray-700">
+              For the gym versions, put a recent set into the{' '}
+              <Link href="/calculators/one-rep-max/" className="link">1RM calculator</Link> and it will suggest working
+              weights.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link
-                href="/workouts/chest"
-                className="bg-white text-gray-900 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors inline-flex items-center justify-center"
-              >
-                Start Chest Workout
-                <ArrowRight className="ml-2" size={20} />
-              </Link>
-              <Link
-                href="/calculators"
-                className="border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-gray-900 transition-colors inline-flex items-center justify-center"
-              >
-                Use Our Calculators
-                <Target className="ml-2" size={20} />
-              </Link>
-            </div>
           </div>
         </div>
       </div>

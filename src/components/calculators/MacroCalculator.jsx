@@ -1,7 +1,6 @@
 'use client';
 
 import { useState, useEffect } from "react";
-import { Info } from "lucide-react";
 import ShareResults from "../ui/ShareResults";
 import MedicalDisclaimer from "../MedicalDisclaimer";
 
@@ -222,34 +221,34 @@ export default function MacroCalculator({ prefill = {} }) {
   };
 
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+    <div className="wrap py-10 sm:py-12">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14">
         {/* Calculator Form */}
-        <div className="bg-white rounded-2xl shadow-lg p-8">
+        <div className="self-start bg-gray-100 p-5 sm:p-8">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">Calculate Your Macros</h2>
 
           {/* Unit Toggle */}
           <div className="mb-6">
-            <label className="block text-sm font-medium text-gray-700 mb-2">
+            <label className="block mb-1.5 font-medium">
               Measurement System
             </label>
-            <div className="flex gap-4">
+            <div className="flex">
               <button
                 onClick={() => setUnit("metric")}
-                className={`px-4 py-2 rounded-lg font-medium transition-colors ${
+                className={`border border-ink px-4 py-2.5 font-medium ${
                   unit === "metric"
-                    ? "bg-primary-600 text-white"
-                    : "bg-gray-200 text-gray-700 hover:bg-gray-300"
+                    ? "bg-ink text-white"
+                    : "bg-white text-ink hover:bg-gray-200"
                 }`}
               >
                 Metric
               </button>
               <button
                 onClick={() => setUnit("imperial")}
-                className={`px-4 py-2 rounded-lg font-medium transition-colors ${
+                className={`border border-ink px-4 py-2.5 font-medium ${
                   unit === "imperial"
-                    ? "bg-primary-600 text-white"
-                    : "bg-gray-200 text-gray-700 hover:bg-gray-300"
+                    ? "bg-ink text-white"
+                    : "bg-white text-ink hover:bg-gray-200"
                 }`}
               >
                 Imperial
@@ -259,13 +258,13 @@ export default function MacroCalculator({ prefill = {} }) {
 
           {/* Goal Selection */}
           <div className="mb-6">
-            <label className="block text-sm font-medium text-gray-700 mb-2">
+            <label className="block mb-1.5 font-medium">
               Fitness Goal
             </label>
             <select
               value={goal}
               onChange={(e) => setGoal(e.target.value)}
-              className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
+              className="w-full border border-gray-400 bg-white px-3 py-3 text-lg"
             >
               {Object.entries(goals).map(([key, g]) => (
                 <option key={key} value={key}>
@@ -278,14 +277,14 @@ export default function MacroCalculator({ prefill = {} }) {
           {/* Basic Info */}
           <div className="grid grid-cols-2 gap-4 mb-6">
             <div>
-              <label className="block text-sm font-medium text-gray-700 mb-2">
+              <label className="block mb-1.5 font-medium">
                 Age (years)
               </label>
               <input
                 type="number"
                 value={age}
                 onChange={(e) => setAge(e.target.value)}
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
+                className="w-full border border-gray-400 bg-white px-3 py-3 text-lg"
                 placeholder="25"
                 min="18"
                 max="100"
@@ -293,13 +292,13 @@ export default function MacroCalculator({ prefill = {} }) {
             </div>
 
             <div>
-              <label className="block text-sm font-medium text-gray-700 mb-2">
+              <label className="block mb-1.5 font-medium">
                 Gender
               </label>
               <select
                 value={gender}
                 onChange={(e) => setGender(e.target.value)}
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
+                className="w-full border border-gray-400 bg-white px-3 py-3 text-lg"
               >
                 <option value="male">Male</option>
                 <option value="female">Female</option>
@@ -309,28 +308,28 @@ export default function MacroCalculator({ prefill = {} }) {
 
           <div className="grid grid-cols-2 gap-4 mb-6">
             <div>
-              <label className="block text-sm font-medium text-gray-700 mb-2">
+              <label className="block mb-1.5 font-medium">
                 Height ({unit === "metric" ? "cm" : "inches"})
               </label>
               <input
                 type="number"
                 value={height}
                 onChange={(e) => setHeight(e.target.value)}
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
+                className="w-full border border-gray-400 bg-white px-3 py-3 text-lg"
                 placeholder={unit === "metric" ? "175" : "69"}
                 step="0.1"
               />
             </div>
 
             <div>
-              <label className="block text-sm font-medium text-gray-700 mb-2">
+              <label className="block mb-1.5 font-medium">
                 Weight ({unit === "metric" ? "kg" : "lbs"})
               </label>
               <input
                 type="number"
                 value={weight}
                 onChange={(e) => setWeight(e.target.value)}
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
+                className="w-full border border-gray-400 bg-white px-3 py-3 text-lg"
                 placeholder={unit === "metric" ? "70" : "154"}
                 step="0.1"
               />
@@ -339,13 +338,13 @@ export default function MacroCalculator({ prefill = {} }) {
 
           {/* Activity Level */}
           <div className="mb-6">
-            <label className="block text-sm font-medium text-gray-700 mb-2">
+            <label className="block mb-1.5 font-medium">
               Activity Level
             </label>
             <select
               value={activityLevel}
               onChange={(e) => setActivityLevel(e.target.value)}
-              className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
+              className="w-full border border-gray-400 bg-white px-3 py-3 text-lg"
             >
               {Object.entries(activityLevels).map(([key, level]) => (
                 <option key={key} value={key}>
@@ -358,7 +357,7 @@ export default function MacroCalculator({ prefill = {} }) {
           {/* Calculate Button */}
           <button
             onClick={calculateMacros}
-            className="w-full bg-primary-600 text-white py-3 px-6 rounded-lg font-semibold hover:bg-primary-700 transition-colors"
+            className="btn w-full text-lg"
           >
             Calculate Macros
           </button>
@@ -366,7 +365,7 @@ export default function MacroCalculator({ prefill = {} }) {
           {calories && (
             <button
               onClick={resetCalculator}
-              className="w-full mt-3 bg-gray-500 text-white py-3 px-6 rounded-lg font-semibold hover:bg-gray-600 transition-colors"
+              className="btn-line mt-3 w-full"
             >
               Reset Calculator
             </button>
@@ -377,51 +376,48 @@ export default function MacroCalculator({ prefill = {} }) {
         <div className="space-y-6">
           {calories && protein && carbs && fat && (
             <>
-              <div className="bg-white rounded-2xl shadow-lg p-8">
+              <div className="border-t-2 border-ink pt-5">
                 <h3 className="text-2xl font-bold text-gray-900 mb-6">Your Daily Targets</h3>
 
                 <div className="space-y-4">
-                  <div className="bg-primary-50 border border-primary-200 rounded-lg p-4">
+                  <div className="bg-ink text-white p-4">
                     <div className="flex items-center justify-between">
                       <div>
-                        <h4 className="font-semibold text-primary-900">Daily Calories</h4>
-                        <p className="text-sm text-primary-700">For {goals[goal].label.toLowerCase()}</p>
+                        <h4 className="font-semibold">Daily Calories</h4>
+                        <p className="text-sm">Goal: {goals[goal].label.toLowerCase()}</p>
                       </div>
-                      <div className="text-2xl font-bold text-primary-600">{calories}</div>
+                      <div className="display text-5xl">{calories}</div>
                     </div>
                   </div>
 
                   <div className="grid grid-cols-3 gap-3">
-                    <div className="bg-blue-50 border border-blue-200 rounded-lg p-4 text-center">
-                      <div className="text-xl font-bold text-blue-600">{protein}g</div>
-                      <div className="text-sm text-blue-700">Protein</div>
-                      <div className="text-xs text-blue-600">{Math.round((protein * 4 / calories) * 100)}%</div>
+                    <div className="border border-gray-300 p-4 text-center">
+                      <div className="text-3xl font-extrabold text-ink">{protein}g</div>
+                      <div className="text-sm text-gray-700">Protein</div>
+                      <div className="text-xs text-gray-700">{Math.round((protein * 4 / calories) * 100)}%</div>
                     </div>
 
-                    <div className="bg-orange-50 border border-orange-200 rounded-lg p-4 text-center">
-                      <div className="text-xl font-bold text-orange-600">{carbs}g</div>
-                      <div className="text-sm text-orange-700">Carbs</div>
-                      <div className="text-xs text-orange-600">{Math.round((carbs * 4 / calories) * 100)}%</div>
+                    <div className="border border-gray-300 p-4 text-center">
+                      <div className="text-3xl font-extrabold text-ink">{carbs}g</div>
+                      <div className="text-sm text-gray-700">Carbs</div>
+                      <div className="text-xs text-gray-700">{Math.round((carbs * 4 / calories) * 100)}%</div>
                     </div>
 
-                    <div className="bg-purple-50 border border-purple-200 rounded-lg p-4 text-center">
-                      <div className="text-xl font-bold text-purple-600">{fat}g</div>
-                      <div className="text-sm text-purple-700">Fat</div>
-                      <div className="text-xs text-purple-600">{Math.round((fat * 9 / calories) * 100)}%</div>
+                    <div className="border border-gray-300 p-4 text-center">
+                      <div className="text-3xl font-extrabold text-ink">{fat}g</div>
+                      <div className="text-sm text-gray-700">Fat</div>
+                      <div className="text-xs text-gray-700">{Math.round((fat * 9 / calories) * 100)}%</div>
                     </div>
                   </div>
                 </div>
               </div>
 
               {/* Recommendations */}
-              <div className="bg-white rounded-2xl shadow-lg p-8">
+              <div className="border-t-2 border-ink pt-5">
                 <h3 className="text-xl font-bold text-gray-900 mb-4">Nutrition Tips</h3>
-                <ul className="space-y-3">
+                <ul className="list-disc space-y-2 pl-5 text-gray-700">
                   {recommendations.map((rec, index) => (
-                    <li key={index} className="flex items-start">
-                      <Info className="text-primary-500 mr-2 mt-0.5 flex-shrink-0" size={16} />
-                      <span className="text-gray-700 text-sm">{rec}</span>
-                    </li>
+                    <li key={index}>{rec}</li>
                   ))}
                 </ul>
               </div>
@@ -436,13 +432,13 @@ export default function MacroCalculator({ prefill = {} }) {
           )}
 
           {/* Information */}
-          <div className="bg-white rounded-2xl shadow-lg p-8">
+          <div className="border-t-2 border-ink pt-5">
             <h3 className="text-xl font-bold text-gray-900 mb-4">Understanding Macros</h3>
             <div className="space-y-4 text-gray-700">
               <p>
                 <strong>Macronutrients</strong> are the three main nutrients your body needs in large amounts: protein, carbohydrates, and fats.
               </p>
-              <div className="bg-gray-50 rounded-lg p-4">
+              <div className="">
                 <h4 className="font-semibold mb-2">Macro Functions:</h4>
                 <ul className="text-sm space-y-2">
                   <li><strong>Protein (4 cal/g):</strong> Muscle building, repair, and satiety</li>
@@ -450,7 +446,7 @@ export default function MacroCalculator({ prefill = {} }) {
                   <li><strong>Fats (9 cal/g):</strong> Hormone production and nutrient absorption</li>
                 </ul>
               </div>
-              <div className="bg-gray-50 rounded-lg p-4">
+              <div className="">
                 <h4 className="font-semibold mb-2">Goal-Specific Ratios:</h4>
                 <ul className="text-sm space-y-1">
                   <li><strong>Weight Loss:</strong> Higher protein (35%), moderate carbs (40%), moderate fat (25%)</li>
@@ -463,7 +459,7 @@ export default function MacroCalculator({ prefill = {} }) {
         </div>
 
         {/* Medical Disclaimer */}
-        <div className="mt-8">
+        <div className="lg:col-span-2">
           <MedicalDisclaimer calculatorType="Macro calculator" />
         </div>
       </div>

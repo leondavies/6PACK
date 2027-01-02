@@ -8,13 +8,13 @@ export const articles = [
     publishDate: "2025-01-15",
     readTime: "12 min",
     image: "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=800&h=400&fit=crop&fm=webp&q=85",
-    excerpt: "How to build muscle with evidence-based training protocols, nutrition strategies, and recovery techniques.",
+    excerpt: "How hard to train, how much to eat and how long to rest if you want to add muscle.",
     content: `
 # The Complete Guide to Building Muscle: 7 Science-Backed Strategies
 
 Building muscle is one of the most rewarding yet challenging aspects of fitness. Whether you're a complete beginner or looking to break through a plateau, this comprehensive guide will give you evidence-based strategies to maximize your muscle growth.
 
-🔗 **[Jump to TLDR](#tldr)** - Get the key takeaways in 30 seconds
+Short on time? [Skip to the summary](#tldr).
 
 ## Introduction: Why Muscle Building Matters
 
@@ -224,12 +224,12 @@ Remember, everyone's journey is different. What matters is that you start, stay 
     author: "6Pack NZ Team",
     publishDate: "2025-01-14",
     readTime: "8 min",
-    image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=400&fit=crop&fm=webp&q=85",
-    excerpt: "Transform your fitness with HIIT workouts that burn fat, improve cardiovascular health, and save time.",
+    image: "https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=800&h=400&fit=crop&fm=webp&q=85",
+    excerpt: "Short, hard intervals can replace longer cardio. Here is how to set them up and how often to do them.",
     content: `
 # High-Intensity Interval Training: Maximum Results in Minimum Time
 
-🔗 **[Jump to TLDR](#tldr)** - Get the key takeaways in 30 seconds
+Short on time? [Skip to the summary](#tldr).
 
 In our fast-paced world, finding time for exercise can be challenging. Enter High-Intensity Interval Training (HIIT) - a well-studied method that gets you fitter in less time than traditional cardio.
 
@@ -524,11 +524,11 @@ Remember, the best workout is the one you'll consistently perform. HIIT's time e
     publishDate: "2025-01-13",
     readTime: "10 min",
     image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800&h=400&fit=crop&fm=webp&q=85",
-    excerpt: "Master the science of nutrient timing to maximize your workout performance, muscle growth, and recovery.",
+    excerpt: "What to eat before, during and after training, and how much the timing matters.",
     content: `
 # Nutrition Timing: When to Eat for Optimal Performance and Recovery
 
-🔗 **[Jump to TLDR](#tldr)** - Get the key takeaways in 30 seconds
+Short on time? [Skip to the summary](#tldr).
 
 Nutrition timing - when you eat specific nutrients around your workouts - can significantly impact your performance, recovery, and body composition goals. While total daily intake remains most important, strategic timing can provide that extra edge for serious fitness enthusiasts.
 
@@ -932,11 +932,11 @@ Remember, the best nutrition plan is one you can follow consistently. Start with
     publishDate: "2025-01-12",
     readTime: "15 min",
     image: "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=800&h=400&fit=crop&fm=webp&q=85",
-    excerpt: "Master the deadlift with proper form, progressive programming, and injury prevention strategies.",
+    excerpt: "How to set up, pull and lower a deadlift, and the faults that hold most lifters back.",
     content: `
 # Deadlift Mastery: Perfect Your Form and Avoid Common Mistakes
 
-🔗 **[Jump to TLDR](#tldr)** - Get the key takeaways in 30 seconds
+Short on time? [Skip to the summary](#tldr).
 
 The deadlift is often called the "king of exercises" - and for good reason. It's one of the most effective movements for building total-body strength, power, and muscle mass. However, it's also one of the most technical lifts, requiring proper form to maximize benefits and minimize injury risk.
 
@@ -1455,11 +1455,11 @@ Remember, the deadlift is a skill that takes years to master. Focus on continuou
     publishDate: "2025-01-16",
     readTime: "12 min",
     image: "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=800&h=400&fit=crop&fm=webp&q=85",
-    excerpt: "Discover how optimising your sleep can improve muscle growth, recovery, and performance with science-backed strategies.",
+    excerpt: "Muscle is built while you recover. How much sleep you need, and how to get more of it.",
     content: `
 # Sleep for Muscle Growth: The Ultimate Recovery Guide
 
-🔗 **[Jump to TLDR](#tldr)** - Get the key takeaways in 30 seconds
+Short on time? [Skip to the summary](#tldr).
 
 While most fitness enthusiasts focus intensely on training and nutrition, they often overlook the most critical component of muscle growth and recovery: sleep. Quality sleep isn't just about feeling rested—it's when your body does a lot of its repair and recovery.
 
@@ -1999,11 +1999,11 @@ Remember, you can't out-train or out-eat poor sleep. Make sleep optimisation a p
     publishDate: "2025-01-17",
     readTime: "14 min",
     image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&h=400&fit=crop&fm=webp&q=85",
-    excerpt: "Master female-specific weight loss strategies that work with your hormones, metabolism, and lifestyle for lasting results.",
+    excerpt: "How hormones, muscle and life stage affect fat loss for women, and how to plan around them.",
     content: `
 # Weight Loss for Women: A Science-Based Approach to Sustainable Results
 
-🔗 **[Jump to TLDR](#tldr)** - Get the key takeaways in 30 seconds
+Short on time? [Skip to the summary](#tldr).
 
 Weight loss for women is uniquely complex due to hormonal fluctuations, metabolic differences, and societal pressures. This comprehensive guide addresses the science behind female metabolism and provides practical, sustainable strategies for achieving and maintaining a healthy weight.
 
@@ -2560,11 +2560,11 @@ Remember, the goal isn't just to lose weight—it's to build a healthier, strong
     publishDate: "2025-01-18",
     readTime: "16 min",
     image: "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&h=400&fit=crop&fm=webp&q=85",
-    excerpt: "Everything you need to know to start your fitness journey successfully - from goal setting to workout plans and nutrition basics.",
+    excerpt: "New to training? What to do in your first weeks, what to eat and what you can safely ignore.",
     content: `
 # Complete Beginner's Guide to Fitness: Start Your Journey the Right Way
 
-🔗 **[Jump to TLDR](#tldr)** - Get the key takeaways in 30 seconds
+Short on time? [Skip to the summary](#tldr).
 
 Starting a fitness journey can feel overwhelming with endless information, conflicting advice, and intimidating gym environments. This comprehensive guide cuts through the noise to provide you with everything you need to build a strong foundation for lifelong health and fitness.
 
@@ -3471,12 +3471,12 @@ Remember, every expert was once a beginner. The most important workout is your n
     author: "6Pack NZ Team",
     publishDate: "2025-01-19",
     readTime: "11 min",
-    image: "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=800&h=400&fit=crop&fm=webp&q=85",
-    excerpt: "Transform your living space into an effective fitness studio with equipment-free workouts that deliver real results.",
+    image: "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=800&h=400&fit=crop&fm=webp&q=85",
+    excerpt: "No gear and not much floor space. Bodyweight sessions you can do in the lounge.",
     content: `
 # Effective Home Workouts: Get Fit Without a Gym
 
-🔗 **[Jump to TLDR](#tldr)** - Get the key takeaways in 30 seconds
+Short on time? [Skip to the summary](#tldr).
 
 In today's busy world, home workouts have become more popular and effective than ever. Whether you're short on time, prefer privacy, or want to save money, training at home can be just as effective as gym workouts when done correctly.
 
@@ -4073,12 +4073,12 @@ Remember, the best workout is the one you'll actually do consistently. Home work
     author: "6Pack NZ Team",
     publishDate: "2025-01-20",
     readTime: "13 min",
-    image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&h=400&fit=crop&fm=webp&q=85",
-    excerpt: "Learn evidence-based strategies to prevent injuries, improve movement quality, and maintain long-term fitness success.",
+    image: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800&h=400&fit=crop&fm=webp&q=85",
+    excerpt: "Warm-ups, load and technique: how to keep training instead of sitting out injured.",
     content: `
 # Injury Prevention: Keep Your Body Strong and Resilient
 
-🔗 **[Jump to TLDR](#tldr)** - Get the key takeaways in 30 seconds
+Short on time? [Skip to the summary](#tldr).
 
 Prevention is always better than cure, especially when it comes to exercise injuries. This comprehensive guide provides evidence-based strategies to keep your body healthy, functional, and injury-free throughout your fitness journey.
 
@@ -4701,7 +4701,7 @@ Remember, the goal isn't to eliminate all discomfort from exercise—it's to tra
     content: `
 # Exercise for Mental Health: The Science of Movement and Mood
 
-🔗 **[Jump to TLDR](#tldr)** - Get the key takeaways in 30 seconds
+Short on time? [Skip to the summary](#tldr).
 
 Exercise isn't just about physical fitness—it can also help your mental health and emotional wellbeing. This comprehensive guide explores the science behind exercise's impact on the brain and provides practical strategies for using movement to improve your mental health.
 
@@ -5231,7 +5231,7 @@ Remember, your mental health journey is unique. Be patient with yourself, celebr
     content: `
 # NZ Protein Powder: 7 Label Tricks to Check Before You Buy
 
-🔗 **[Jump to Summary](#tldr)** - Get the key points in 30 seconds
+Short on time? [Skip to the summary](#tldr).
 
 **The biggest number on a protein tub is often the least useful one.** "30g of protein!" means little until you know how big the scoop is, what it costs and what else is in there.
 
@@ -5340,12 +5340,12 @@ The best protein powder is the cheapest one with a clear label that you'll actua
     publishDate: "2025-01-24",
     updatedDate: "2027-01-01",
     readTime: "4 min",
-    image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=400&fit=crop&fm=webp&q=85",
+    image: "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800&h=400&fit=crop&fm=webp&q=85",
     excerpt: "No five-minute workout burns 300 extra calories a day. Here is the honest maths, what five hard minutes can do, and a routine to try.",
     content: `
 # The 5-Minute Metabolism Hack Is a Myth. Do the Workout Anyway
 
-🔗 **[Jump to Summary](#tldr)** - Get the key points in 30 seconds
+Short on time? [Skip to the summary](#tldr).
 
 **No five-minute workout will burn 300 extra calories a day.** You have probably seen the claim. The maths doesn't come close.
 
@@ -5460,12 +5460,12 @@ Five minutes won't melt fat, and anyone who says so is selling something. It wil
     publishDate: "2025-01-23",
     updatedDate: "2027-01-01",
     readTime: "4 min",
-    image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=400&fit=crop&fm=webp&q=85",
+    image: "https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&h=400&fit=crop&fm=webp&q=85",
     excerpt: "Being loyal to one supermarket may cost you more than $250 a year. See which NZ chain is cheapest and how to compare the price of protein.",
     content: `
 # New World vs Woolworths vs Pak'nSave: Which Is Best for Gym Food?
 
-🔗 **[Jump to Summary](#tldr)** - Get the key points in 30 seconds
+Short on time? [Skip to the summary](#tldr).
 
 **If you're loyal to one supermarket, it may be costing you more than $250 a year.** That's roughly the gap Consumer NZ found between the cheapest chain and its rivals, even for shoppers with a loyalty card.
 
@@ -5578,12 +5578,12 @@ Pak'nSave wins on price. But what you put in the trolley matters more than the s
     publishDate: "2025-01-22",
     updatedDate: "2027-01-01",
     readTime: "4 min",
-    image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=400&fit=crop&fm=webp&q=85",
+    image: "https://images.unsplash.com/photo-1598971639058-fab3c3109a00?w=800&h=400&fit=crop&fm=webp&q=85",
     excerpt: "Twenty sloppy push-ups can be easier than eight good ones. Film a set, check it against these five mistakes and fix them one at a time.",
     content: `
 # Your Push-Ups Are Probably Cheating You: 5 Mistakes to Fix
 
-🔗 **[Jump to Summary](#tldr)** - Get the key fixes in 30 seconds
+Short on time? [Skip to the summary](#tldr).
 
 **Twenty sloppy push-ups can be easier than eight good ones.** That's the problem. Half-depth reps and sagging hips let you count higher while your chest does less.
 
@@ -5684,12 +5684,12 @@ Eight good push-ups beat twenty bad ones. Film a set today, fix one thing at a t
     publishDate: "2025-08-20",
     updatedDate: "2027-01-01",
     readTime: "5 min",
-    image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=400&fit=crop&fm=webp&q=85",
+    image: "https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=800&h=400&fit=crop&fm=webp&q=85",
     excerpt: "Broken metabolism, detox teas, six small meals: seven fat loss ideas that waste your time and money, and what the research supports instead.",
     content: `
 # The 7 Fat Loss Lies Keeping You Overweight
 
-🔗 **[Jump to Summary](#tldr)** - Get the key points in 30 seconds
+Short on time? [Skip to the summary](#tldr).
 
 **Most diets don't fail because you're lazy. They fail because they were built on bad advice.** A [review of 29 weight-loss studies](https://pubmed.ncbi.nlm.nih.gov/11684524/) found that after five years, people had kept off an average of just over 3kg. That's better than nothing, but well short of the ads.
 
@@ -5795,7 +5795,7 @@ export const fitnessCategories = [
   {
     id: 1,
     name: "Muscle Building",
-    description: "Comprehensive guides on hypertrophy training, progressive overload, and muscle development strategies.",
+    description: "Training, food and progression for adding muscle.",
     image: "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600&h=400&fit=crop&fm=webp&q=85",
     slug: "muscle-building",
     color: "primary"
@@ -5803,7 +5803,7 @@ export const fitnessCategories = [
   {
     id: 2,
     name: "Weight Loss",
-    description: "Evidence-based fat loss strategies, diet plans, and sustainable weight management techniques.",
+    description: "Losing fat without the gimmicks.",
     image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&h=400&fit=crop&fm=webp&q=85",
     slug: "weight-loss",
     color: "accent"
@@ -5811,7 +5811,7 @@ export const fitnessCategories = [
   {
     id: 3,
     name: "Strength Training",
-    description: "Powerlifting techniques, compound movements, and progressive strength development programs.",
+    description: "Lifting technique and getting stronger.",
     image: "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=600&h=400&fit=crop&fm=webp&q=85",
     slug: "strength-training",
     color: "secondary"
@@ -5819,7 +5819,7 @@ export const fitnessCategories = [
   {
     id: 4,
     name: "Nutrition",
-    description: "Sports nutrition, meal planning, supplementation, and dietary strategies for optimal performance.",
+    description: "What to eat, when it matters and what it costs in New Zealand.",
     image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&h=400&fit=crop&fm=webp&q=85",
     slug: "nutrition",
     color: "primary"
@@ -5827,7 +5827,7 @@ export const fitnessCategories = [
   {
     id: 5,
     name: "Cardio & HIIT",
-    description: "Cardiovascular training methods, HIIT protocols, and endurance building strategies.",
+    description: "Intervals, conditioning and home sessions.",
     image: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&h=400&fit=crop&fm=webp&q=85",
     slug: "cardio-hiit",
     color: "accent"
@@ -5835,7 +5835,7 @@ export const fitnessCategories = [
   {
     id: 6,
     name: "Recovery & Wellness",
-    description: "Sleep optimization, stress management, mobility work, and recovery protocols.",
+    description: "Sleep, stress and staying injury-free.",
     image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&h=400&fit=crop&fm=webp&q=85",
     slug: "recovery-wellness",
     color: "secondary"

@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import { ArrowRight } from 'lucide-react';
 
 const tools = {
   sixPack: { href: '/how-to-get-a-six-pack/', label: 'How to get a six pack', text: 'The body fat, food and training you need.' },
@@ -27,19 +26,18 @@ const byCategory = {
 export default function RelatedTools({ category }) {
   const keys = byCategory[category] || ['sixPack', 'bodyFat', 'core'];
   return (
-    <aside className="my-10" aria-label="Related tools">
-      <h2 className="text-2xl font-bold text-gray-900 mb-4">Put this into practice</h2>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+    <aside className="my-12 border-t-2 border-ink pt-5" aria-label="Related tools">
+      <h2 className="text-2xl font-extrabold">Put it to use</h2>
+      <ul className="mt-2">
         {keys.map((key) => (
-          <Link key={key} href={tools[key].href} className="rounded-lg border border-gray-200 p-5 hover:border-primary-500 transition-colors">
-            <span className="flex items-center font-semibold text-gray-900">
-              {tools[key].label}
-              <ArrowRight className="ml-1 text-primary-600" size={16} />
-            </span>
-            <span className="mt-1 block text-sm text-gray-600">{tools[key].text}</span>
-          </Link>
+          <li key={key} className="border-b border-gray-200">
+            <Link href={tools[key].href} className="group block py-4 sm:flex sm:items-baseline sm:gap-6">
+              <span className="block text-lg font-bold group-hover:text-primary-700 sm:w-72 sm:flex-shrink-0">{tools[key].label}</span>
+              <span className="block text-gray-700">{tools[key].text}</span>
+            </Link>
+          </li>
         ))}
-      </div>
+      </ul>
     </aside>
   );
 }
