@@ -4,6 +4,8 @@ import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import Logo from '../layout/Logo';
 import { track } from '../../utils/analytics';
+import { howToRun, restText, sessionTitle } from '../../utils/planText';
+import EmailPlan from './EmailPlan';
 import { avoidOptions, buildPlan, questions, validAnswers } from '../../utils/buildPlan';
 
 const STORAGE_KEY = 'workout-plan';
@@ -165,8 +167,6 @@ function Form({ initial, onBuild }) {
   );
 }
 
-const restText = (rest) => (rest < 120 ? `${rest} sec` : `${Math.floor(rest / 60)}${rest % 60 ? '½' : ''} min`);
-
 function Exercise({ item, onSwap }) {
   const { exercise, options, key } = item;
   return (
@@ -208,21 +208,13 @@ function Exercise({ item, onSwap }) {
   );
 }
 
-const cardioAdvice = {
-  muscle: 'Walk on your other days if you like. It will not cost you muscle.',
-  strength: 'Keep the other days easy, such as a walk, so you are fresh for the next session.',
-  fatloss: 'Walk for 30 minutes or more on most other days. Training helps you keep muscle, but food decides most of the fat loss.',
-  fitness: 'Add a walk, swim or ride on two or three other days, at a pace where you can still talk.',
-};
-
-function Plan({ answers, swaps, onSwap, onEdit, headingRef }) {
+function Plan({ answers, swaps, onSwap, onEdit, headingRef, canEmail }) {
   const plan = buildPlan(answers, swaps);
   const label = (key) => questions[key].options.find(([value]) => value === answers[key])[1];
   const food = {
     fatloss: ['/calculators/macro/weight-loss/', 'fat-loss macro calculator'],
     muscle: ['/calculators/macro/muscle-gain/', 'muscle-gain macro calculator'],
   }[answers.goal] || ['/calculators/macro/', 'macro calculator'];
-  const spare = answers.level === 1 ? '2 or 3' : '1 or 2';
 
   return (
     <div>
@@ -241,6 +233,7 @@ function Plan({ answers, swaps, onSwap, onEdit, headingRef }) {
       <p className="mt-3 text-sm text-gray-700 print:hidden">
         This plan is saved in this browser only, so it won’t show up on your other devices.
       </p>
+      {canEmail && <EmailPlan answers={answers} swaps={swaps} />}
 
       {plan.notes.map((note) => (
         <p key={note} className="mt-5 max-w-2xl border-l-4 border-ink pl-4 leading-relaxed">{note}</p>
@@ -250,11 +243,7 @@ function Plan({ answers, swaps, onSwap, onEdit, headingRef }) {
         <div>
           <h3 className="text-2xl font-extrabold print:text-base">How to run it</h3>
           <ol className="mt-3 list-decimal space-y-2 pl-5 leading-relaxed text-gray-700">
-            <li><strong>Every session:</strong> warm up for five minutes, then do a lighter set of your first lift.</li>
-            <li><strong>Weeks 1 and 2:</strong> start light. Finish each set feeling you could do 3 or 4 more reps.</li>
-            <li><strong>Weeks 3 to 8:</strong> work harder. Stop when you have about {spare} good reps left.</li>
-            <li><strong>Moving up:</strong> when every set reaches the top of the rep range, add a little weight. If you can’t add weight, lower more slowly or swap to a harder version.</li>
-            <li><strong>Other days:</strong> {cardioAdvice[answers.goal]}</li>
+            {howToRun(answers).map(([title, text]) => <li key={title}><strong>{title}</strong> {text}</li>)}
           </ol>
         </div>
         <div>
@@ -274,7 +263,7 @@ function Plan({ answers, swaps, onSwap, onEdit, headingRef }) {
 
       {plan.sessions.map((session) => (
         <section key={session.day} className="mt-12 print:mt-6">
-          <h3 className="display text-4xl sm:text-5xl print:break-after-avoid print:text-2xl">{session.day}: {session.name[0].toLowerCase() + session.name.slice(1)}</h3>
+          <h3 className="display text-4xl sm:text-5xl print:break-after-avoid print:text-2xl">{sessionTitle(session)}</h3>
           <p className="mt-2 text-gray-700 print:text-xs">About {session.minutes} minutes, including the warm-up.</p>
           <ul className="mt-4 border-t-2 border-ink">
             {session.items.map((item) => <Exercise key={item.key} item={item} onSwap={onSwap} />)}
@@ -297,7 +286,7 @@ function Plan({ answers, swaps, onSwap, onEdit, headingRef }) {
 }
 
 // The questions are in the prerendered HTML. A saved plan replaces them after load.
-export default function WorkoutPlanner() {
+export default function WorkoutPlanner({ canEmail = false }) {
   const [plan, setPlan] = useState(null);
   const [editing, setEditing] = useState(true);
   const [moved, setMoved] = useState(0);
@@ -339,6 +328,7 @@ export default function WorkoutPlanner() {
       ) : (
         <Plan
           {...plan}
+          canEmail={canEmail}
           headingRef={headingRef}
           onEdit={() => show(plan, true)}
           onSwap={(key, name) => {

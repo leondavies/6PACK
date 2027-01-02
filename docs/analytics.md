@@ -9,7 +9,7 @@
    leaving this on counts them twice.
 3. Copy the measurement ID (`G-...`) into Vercel as `NEXT_PUBLIC_GA_ID`, then redeploy.
 4. Open the site, accept cookies and check **Realtime** in Google Analytics.
-5. Under Admin > Events, mark `planner_complete`, `calculator_complete`, `share` and
+5. Under Admin > Events, mark `planner_complete`, `email_confirmed`, `calculator_complete`, `share` and
    `cta_click` as key events once they appear.
 6. Under Admin > Custom definitions, add event-scoped dimensions for: `calculator`, `cta`,
    `method`, `plan_goal`, `plan_level`, `plan_days`, `plan_minutes`, `plan_equipment`,
@@ -29,6 +29,8 @@ own tags and triggers before it records them.
 | `planner_complete` | plan built | goal, level, days, minutes, equipment, focus |
 | `planner_swap` | exercise swapped | new exercise |
 | `planner_print` | print or PDF button | none |
+| `planner_email` | plan emailed | whether they asked to join the list |
+| `email_confirmed` | joined the mailing list | none |
 | `planner_reopen` | came back to a saved plan | none |
 | `calculator_complete` | result calculated | which calculator |
 | `share` | copy link, Facebook, Twitter | method, page |
@@ -39,7 +41,7 @@ Shared links carry `utm_source` and `utm_medium=share`, so visits from Facebook 
 as such. Use the same tags on links you post yourself, for example
 `?utm_source=facebook&utm_medium=social&utm_campaign=pushups`.
 
-Never recorded: body measurements, calculator results, safety answers, avoided movements,
+Never recorded: email addresses, body measurements, calculator results, safety answers, avoided movements,
 locations. Visitors who reject cookies are not counted in Google Analytics. Vercel Analytics
 counts page views without cookies, so use it for total traffic.
 
@@ -51,6 +53,7 @@ counts page views without cookies, so use it for total traffic.
 | Which pages start the most plans? | `planner_start` by landing page |
 | How many who start finish? | `planner_complete` / `planner_start` |
 | Do people come back? | `planner_reopen` |
+| How many plans turn into subscribers? | `email_confirmed` / `planner_complete` |
 | What would they buy? | `planner_complete` by goal and equipment |
 | Which links move people along? | `cta_click` by `cta` and page |
 | Are gyms getting leads from us? | `cta_click` for `gym_website` and `gym_call` |

@@ -2,6 +2,7 @@ import Link from 'next/link';
 import SEO from '../../components/SEO';
 import PageHeader from '../../components/PageHeader';
 import WorkoutPlanner from '../../components/planner/WorkoutPlanner';
+import { emailEnabled } from '../../utils/mailer';
 import { generateFAQSchema, generateToolSchema } from '../../utils/seo-enhanced';
 
 const url = 'https://www.6pack.co.nz/workout-planner/';
@@ -49,7 +50,7 @@ const faqs = [
   },
   {
     question: 'Do you keep my answers?',
-    answer: 'Your plan is saved in your own browser. If you accept analytics cookies, we also record choices such as your goal, days and equipment, without your name, to see what people want. We never record your answers to the safety questions or the movements you leave out.',
+    answer: 'Your plan is saved in your own browser. If you ask us to email it, we use your answers to build that email. If you accept analytics cookies, we also record choices such as your goal, days and equipment, without your name, to see what people want. We never record your answers to the safety questions or the movements you leave out.',
   },
 ];
 
@@ -76,7 +77,8 @@ export default function WorkoutPlannerPage() {
         />
       </div>
 
-      <WorkoutPlanner />
+      {/* Decided at build time, so adding the Brevo settings needs a redeploy */}
+      <WorkoutPlanner canEmail={emailEnabled()} />
 
       <div className="print:hidden">
         <section className="wrap pb-14">

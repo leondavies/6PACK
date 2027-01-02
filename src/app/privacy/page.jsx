@@ -34,7 +34,7 @@ export default function PrivacyPage() {
             <ul className="list-disc pl-6 mb-4 text-gray-700">
               <li>Personal measurements (height, weight, age, gender)</li>
               <li>Fitness goals and activity levels</li>
-              <li>Email address (if you subscribe to our newsletter)</li>
+              <li>Email address (if you ask for a plan by email or join our mailing list)</li>
               <li>Contact information (if you reach out to us)</li>
             </ul>
 
@@ -84,6 +84,12 @@ export default function PrivacyPage() {
               safety questions at all.
             </p>
             <p>
+              If you ask us to email you a plan, we send your address, your planner answers and any swaps to our server to
+              build it. The answers to the safety questions are not included. Our email provider, Brevo, sends it and keeps
+              a record of the emails it sends. We add you to our mailing list only if you tick the box and then confirm from
+              your inbox. Every newsletter has an unsubscribe link, and you can ask us to delete your address at any time.
+            </p>
+            <p>
               If you accept analytics cookies, we record which tools you use, what you share and which of our buttons you
               click. For the workout planner this includes your goal, experience, training days, session length,
               equipment, extra focus and any exercises you swap. We never send analytics your body measurements,
@@ -99,6 +105,7 @@ export default function PrivacyPage() {
               <li><strong>Google Analytics:</strong> Website analytics and user behavior tracking</li>
               <li><strong>Google Tag Manager:</strong> Managing marketing and analytics tags</li>
               <li><strong>Vercel Analytics:</strong> Performance monitoring</li>
+              <li><strong>Brevo:</strong> Sending emails and storing our mailing list</li>
               <li><strong>Google Places API:</strong> Gym location data</li>
               <li><strong>Unsplash:</strong> High-quality images for articles</li>
             </ul>
