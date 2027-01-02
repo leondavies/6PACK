@@ -90,6 +90,10 @@ export default function PrivacyPage() {
               your inbox. Every newsletter has an unsubscribe link, and you can ask us to delete your address at any time.
             </p>
             <p>
+              Brevo also records when the emails we send you are opened and which links in them are clicked. It does this
+              with a small invisible image and by sending links through its own address first.
+            </p>
+            <p>
               If you accept analytics cookies, we record which tools you use, what you share and which of our buttons you
               click. For the workout planner this includes your goal, experience, training days, session length,
               equipment, extra focus and any exercises you swap. We never send analytics your body measurements,
