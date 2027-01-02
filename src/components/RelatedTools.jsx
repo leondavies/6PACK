@@ -3,6 +3,7 @@ import Link from 'next/link';
 const tools = {
   sixPack: { href: '/how-to-get-a-six-pack/', label: 'How to get a six pack', text: 'The body fat, food and training you need.' },
   bodyFat: { href: '/calculators/body-fat/', label: 'Body fat calculator', text: 'Estimate your body fat with a tape measure.' },
+  navy: { href: '/calculators/body-fat/navy-method/', label: 'Navy body fat calculator', text: 'Measure your neck and waist to estimate body fat.' },
   tdee: { href: '/calculators/bmr/tdee-calculator/', label: 'TDEE calculator', text: 'Find your daily maintenance calories.' },
   macroLoss: { href: '/calculators/macro/weight-loss/', label: 'Fat-loss macro calculator', text: 'Get calorie and protein targets for a cut.' },
   macroGain: { href: '/calculators/macro/muscle-gain/', label: 'Muscle-gain macro calculator', text: 'Get calorie and protein targets for a bulk.' },
@@ -18,7 +19,7 @@ const tools = {
 
 const byCategory = {
   'Muscle Building': ['planner', 'macroGain', 'oneRepMax', 'creatine'],
-  'Weight Loss': ['planner', 'sixPack', 'tdee', 'macroLoss'],
+  'Weight Loss': ['planner', 'sixPack', 'tdee', 'macroLoss', 'navy'],
   'Strength Training': ['planner', 'oneRepMax', 'gyms'],
   Nutrition: ['whey', 'macro', 'planner', 'tdee'],
   'Cardio & HIIT': ['planner', 'tdee', 'sixPack'],

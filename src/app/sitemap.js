@@ -128,7 +128,7 @@ export default function sitemap() {
   // Dynamic article pages - add trailing slashes
   const articlePages = articles.map((article) => ({
     url: `${baseUrl}/articles/${article.slug}/`,
-    lastModified: new Date(article.publishDate),
+    lastModified: new Date(article.updatedDate || article.publishDate),
     changeFrequency: 'monthly',
     priority: 0.7,
   }));
