@@ -1,519 +1,225 @@
 export const articles = [
   {
     id: 1,
-    title: "The Complete Guide to Building Muscle: 7 Science-Backed Strategies",
+    title: "How to Build Muscle: What Works, and a 4-Day Plan",
+    metaTitle: "How to Build Muscle: Sets, Reps, Food and a 4-Day Plan",
     slug: "complete-guide-building-muscle-science-backed-strategies",
     category: "Muscle Building",
     author: "6Pack NZ Team",
     publishDate: "2025-01-15",
-    readTime: "12 min",
+    updatedDate: "2027-01-02",
+    readTime: "5 min",
     image: "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=800&h=400&fit=crop&fm=webp&q=85",
-    excerpt: "How hard to train, how much to eat and how long to rest if you want to add muscle.",
+    excerpt: "How many sets and reps you need to build muscle, how much to eat, a 4-day gym plan, and what to check if you are not gaining.",
     content: `
-# The Complete Guide to Building Muscle: 7 Science-Backed Strategies
-
-Building muscle is one of the most rewarding yet challenging aspects of fitness. Whether you're a complete beginner or looking to break through a plateau, this comprehensive guide will give you evidence-based strategies to maximize your muscle growth.
+# How to Build Muscle: What Works, and a 4-Day Plan
 
 Short on time? [Skip to the summary](#tldr).
 
-## Introduction: Why Muscle Building Matters
+**To build muscle, train each muscle with about 10 hard sets a week, add reps or weight over time, and eat enough protein.** Most other details make a small difference. Here's what the research says about each one, then a plan you can use.
 
-Muscle building, or hypertrophy, isn't just about looking good. Research shows that increased muscle mass:
-- Slightly raises the energy you burn at rest, by [about 13 calories a day per kg of muscle](https://pubmed.ncbi.nlm.nih.gov/20962155/)
-- Improves bone density and reduces fracture risk
-- Enhances insulin sensitivity and glucose metabolism
-- Increases functional strength for daily activities
-- Supports healthy aging and longevity
+## What Matters Most
 
-## Strategy 1: Progressive Overload - The Foundation of Growth
+| Question | Short answer |
+|---|---|
+| How many sets? | About 10 per muscle a week |
+| How many reps? | 6-15 suits most exercises |
+| How hard? | Stop 1-3 reps before you'd fail |
+| How long to rest? | 60-90 seconds or more |
+| How often? | Whatever lets you fit the sets in |
+| How much protein? | About 1.6 g per kg of body weight a day |
 
-Progressive overload is the gradual increase of stress placed upon the body during exercise. Without it, your muscles have no reason to grow.
+## How Many Sets Do You Need?
 
-### How to Apply Progressive Overload:
-- **Increase Weight**: Add 2.5-5lbs when you can complete all sets with perfect form
-- **Add Reps**: Aim for 8-12 reps, when you hit 12, increase weight
-- **Add Sets**: Progress from 3 to 4-5 sets over time
-- **Improve Time Under Tension**: Slower eccentric (lowering) phases
+More sets tend to build more muscle. A [review of 15 studies](https://pubmed.ncbi.nlm.nih.gov/27433992/) found that each extra weekly set added a little more growth, and that higher-set programmes beat lower-set ones by about 4 percentage points.
 
-### Example Progression:
-Week 1: Bench Press 3x8 @ 135lbs
-Week 2: Bench Press 3x9 @ 135lbs
-Week 3: Bench Press 3x10 @ 135lbs
-Week 4: Bench Press 3x8 @ 140lbs
+You don't have to start at 10. If you're new, 5 or 6 sets per muscle is enough to get going. Add more only if you're recovering well.
 
-## Strategy 2: Optimize Your Rep Ranges
+Splitting those sets over more days doesn't seem to matter much. A [review of 25 studies](https://pubmed.ncbi.nlm.nih.gov/30558493/) found similar growth when the weekly total was the same. Two days per muscle is popular because it keeps each session shorter.
 
-Different rep ranges serve different purposes:
+## Do You Have to Lift Heavy?
 
-### Heavy (1-5 reps): Strength Focus
-- Builds maximum strength and neurological adaptations
-- 85-95% of 1RM
-- 3-5 minute rest periods
+Not for size. [Across 21 studies](https://pubmed.ncbi.nlm.nih.gov/28834797/), light and heavy weights built similar muscle when sets were taken to the point of failure. Heavy weights were better for strength.
 
-### Moderate (6-12 reps): Hypertrophy Sweet Spot
-- Optimal for muscle growth
-- 70-85% of 1RM
-- 2-3 minute rest periods
+Sets of 6-15 reps are a practical middle ground. Very light sets take a long time and hurt, and very heavy ones need more care and longer rests.
 
-### Light (13+ reps): Endurance and Volume
-- Improves muscular endurance
-- 50-70% of 1RM
-- 1-2 minute rest periods
+Machines are fine too. [Thirteen studies](https://pubmed.ncbi.nlm.nih.gov/37582807/) found no clear difference in muscle growth between machines and free weights.
 
-**The 6-12 rep range is a practical default for most of your sets.** Heavier and lighter sets also build muscle when they are hard enough.
+## Do You Need to Train to Failure?
 
-## Strategy 3: Compound Movements First
+No. A [2023 review](https://pubmed.ncbi.nlm.nih.gov/36334240/) found no clear advantage in pushing until the bar won't move. You do need to get fairly close, so finish most sets when you could do only one to three more good reps.
 
-Compound exercises work multiple muscle groups simultaneously and should form the foundation of your program.
+If you aren't sure what that feels like, take the last set of a safe machine exercise all the way once. You may find you had more left than you thought.
 
-### The Big 4 Compound Movements:
-1. **Squat** - Quads, glutes, core, back
-2. **Deadlift** - Hamstrings, glutes, back, traps
-3. **Bench Press** - Chest, shoulders, triceps
-4. **Pull-ups/Rows** - Lats, rhomboids, biceps
+## How Long Should You Rest?
 
-### Why Compound Movements Work:
-- Allow you to lift heavier weights
-- Create greater hormonal response
-- Build functional strength
-- More time-efficient
+More than a minute. A [2024 review](https://pubmed.ncbi.nlm.nih.gov/39205815/) found a small benefit from resting longer than 60 seconds, and no clear extra benefit past 90. Take longer on squats and deadlifts if you're still out of breath.
 
-**Program these movements early in your workout when you're fresh.**
+## How Much Should You Eat?
 
-## Strategy 4: Protein: The Building Block
+**Protein:** extra protein helped people gain muscle up to about [1.6 g per kg of body weight a day](https://pubmed.ncbi.nlm.nih.gov/28698222/), and not much beyond that. For someone who weighs 80 kg, that's about 130 g a day. Food is fine. If powder is easier, [compare whey prices](/supplement-prices/whey-protein/) before you buy.
 
-Protein provides the amino acids necessary for muscle protein synthesis (MPS).
+**Calories:** eat a little more than you burn, not a lot more. In an [8-week trial](https://pubmed.ncbi.nlm.nih.gov/37914977/), people who gained weight faster mostly gained more fat. Our [muscle gain calculator](/calculators/macro/muscle-gain/) adds about 20% to what you burn. If your waist grows quickly, cut that back.
 
-### Optimal Protein Intake:
-- **General Population**: 0.8-1.2g per kg body weight
-- **Active Individuals**: 1.4-2.0g per kg body weight
-- **Muscle Building**: 1.6-2.4g per kg body weight
+**Creatine:** it's the supplement we'd look at first. A [2023 review](https://pubmed.ncbi.nlm.nih.gov/37432300/) found it added a small amount of muscle on top of training, about 1-1.6 mm of extra thickness. [Compare NZ creatine prices](/supplement-prices/creatine/).
 
-### Best Protein Sources:
-- **Complete Proteins**: Eggs, dairy, meat, fish, quinoa
-- **High Leucine**: Whey protein, chicken breast, tuna
-- **Plant-Based**: Legumes, tofu, tempeh, nutritional yeast
+## The 4-Day Plan
 
-### Timing Matters:
-- Consume 20-40g protein within 2 hours post-workout
-- Spread protein intake across 4-6 meals
-- Include protein with every meal
+Do the upper day on Monday and Thursday, and the lower day on Tuesday and Friday. New to lifting? Start with our [8-week beginner plan](/articles/complete-beginners-guide-fitness-start-journey-right-way/) instead.
 
-## Strategy 5: Sleep - Your Secret Weapon
+**Upper body**
 
-Sleep is when the magic happens. During deep sleep, your body:
-- Releases much of its growth hormone
-- Repairs muscle tissue
-- Consolidates training adaptations
+| Exercise | Sets | Reps |
+|---|---|---|
+| Bench press or chest press | 4 | 6-10 |
+| Seated or dumbbell row | 3 | 8-12 |
+| Lat pulldown | 3 | 8-12 |
+| Shoulder press | 2 | 8-12 |
+| Biceps curl | 2 | 10-15 |
+| Triceps pushdown | 2 | 10-15 |
 
-### Sleep Optimization Tips:
-- **Aim for 7-9 hours** per night
-- **Consistent sleep schedule** - same bedtime and wake time
-- **Cool, dark room** (65-68°F optimal)
-- **No screens 1 hour before bed**
-- **Consider magnesium supplementation** (200-400mg)
+**Lower body**
 
-**In a [small study of 13 young adults](https://pubmed.ncbi.nlm.nih.gov/33400856/), one full night without sleep cut muscle protein synthesis by 18%.**
+| Exercise | Sets | Reps |
+|---|---|---|
+| Squat or leg press | 3 | 6-10 |
+| Romanian deadlift | 3 | 8-12 |
+| Leg extension or split squat | 2 | 10-15 |
+| Leg curl | 2 | 10-15 |
+| Calf raise | 3 | 10-15 |
+| Cable crunch | 2 | 10-15 |
 
-## Strategy 6: Recovery and Rest Days
+That gives your chest, back and legs 8-12 hard sets each a week.
 
-Muscles grow during recovery, not during training. Overtraining can actually hinder progress.
+**How to progress:** pick a weight you can lift for the lowest number of reps. Add reps each week. When you reach the top number on every set, add the smallest weight you can and start again.
 
-### Recovery Strategies:
-- **Rest Days**: 1-2 complete rest days per week
-- **Active Recovery**: Light walking, yoga, swimming
-- **Deload Weeks**: Every 4-6 weeks, reduce volume by 40-50%
-- **Stress Management**: Chronic stress elevates cortisol, inhibiting growth
+## Not Gaining Muscle? Check These First
 
-### Signs You Need More Recovery:
-- Declining performance
-- Persistent fatigue
-- Mood changes or irritability
-- Elevated resting heart rate
-- Frequent illness
+1. **Are your lifts going up?** If your numbers haven't moved in a month, push your sets harder or add one set per exercise.
+2. **Is your weight going up?** If it's flat and you're lean, eat a bit more. A daily deficit of around 500 calories was enough to [stop muscle gain](https://pubmed.ncbi.nlm.nih.gov/34623696/) in people who were lifting.
+3. **Are you getting enough protein?** Add up one normal day, because it's easy to guess wrong.
+4. **Are you sleeping?** Aim for at least seven hours. Here's [what sleep does for muscle](/articles/sleep-muscle-growth-ultimate-recovery-guide/).
+5. **Have you given it long enough?** Muscle grows slowly. Take photos and measurements, then judge it after 12 weeks.
 
-## Strategy 7: Consistency and Patience
-
-Muscle building is a marathon, not a sprint. Realistic expectations are crucial:
-
-### Timeline for Muscle Growth:
-These are rough rules of thumb, not guarantees. Genetics, food, sleep and training all change the result.
-
-- **Beginner (0-1 year)**: up to about 0.5-1kg of muscle per month
-- **Intermediate (1-3 years)**: up to about 0.25-0.5kg per month
-- **Advanced (3+ years)**: much slower, often too small to see month to month
-
-### Keys to Long-Term Success:
-- **Track your workouts** - log weights, reps, sets
-- **Progress photos** - more reliable than the scale
-- **Body measurements** - track arm, chest, thigh circumference
-- **Consistency over perfection** - a good plan you keep beats a perfect one you quit
-
-## Sample Beginner Muscle Building Program
-
-### Monday & Thursday - Upper Body
-1. Bench Press: 3x8-10
-2. Bent-Over Row: 3x8-10
-3. Overhead Press: 3x8-12
-4. Pull-ups/Lat Pulldown: 3x8-12
-5. Dips: 2x8-15
-6. Bicep Curls: 2x10-15
-7. Tricep Extensions: 2x10-15
-
-### Tuesday & Friday - Lower Body
-1. Squat: 3x8-10
-2. Romanian Deadlift: 3x8-10
-3. Bulgarian Split Squats: 3x10-12 each leg
-4. Hip Thrusts: 3x12-15
-5. Calf Raises: 3x15-20
-6. Plank: 3x30-60 seconds
-
-### Wednesday, Saturday, Sunday - Rest or Active Recovery
-
-## Common Muscle Building Mistakes to Avoid
-
-1. **Not eating enough calories** - You need a slight surplus (200-500 calories)
-2. **Skipping compound movements** - Don't just do bicep curls
-3. **Not tracking progress** - What gets measured gets improved
-4. **Changing programs too often** - Stick with a program for 8-12 weeks
-5. **Neglecting rest days** - More isn't always better
-6. **Poor form for heavier weight** - Quality over quantity always
-
-## Supplements That Actually Work
-
-While whole foods should be your priority, these supplements have strong scientific backing:
-
-1. **Creatine Monohydrate** - 3-5g daily, any time ([compare NZ prices](/supplement-prices/creatine/))
-2. **Whey Protein** - 20-40g post-workout or as needed ([compare NZ prices](/supplement-prices/whey-protein/))
-3. **Vitamin D3** - 2000-4000 IU daily if deficient
-4. **Magnesium** - 200-400mg before bed
-5. **Caffeine** - 100-200mg pre-workout (if tolerated)
-
-## Conclusion
-
-Building muscle is a science, but it's not rocket science. Focus on these seven evidence-based strategies:
-
-1. Progressive overload in your training
-2. Optimal rep ranges (mostly 6-12 reps)
-3. Compound movements as your foundation
-4. Adequate protein intake (1.6-2.4g/kg)
-5. Quality sleep (7-9 hours nightly)
-6. Proper recovery between sessions
-7. Consistency over months and years
-
-Remember, everyone's journey is different. What matters is that you start, stay consistent, and make adjustments based on your results. The muscle you build today will serve you for the rest of your life.
+Women can follow the same plan. A [2025 review](https://pubmed.ncbi.nlm.nih.gov/40028215/) found men gain more muscle in total, but the percentage gain is similar.
 
 ## TLDR
 
-• **Progressive overload is key**: Gradually increase weight, reps, or sets when you can complete all sets with perfect form
-• **Focus on 6-12 rep range**: A practical default for most sets, though heavier and lighter hard sets also work
-• **Prioritize compound movements**: Start workouts with squats, deadlifts, bench press, and pull-ups when you're fresh
-• **Eat 1.6-2.4g protein per kg body weight**: Spread across 4-6 meals with 20-40g post-workout within 2 hours
-• **Get 7-9 hours of quality sleep**: Poor sleep makes it harder to recover and train well
+• **Do about 10 hard sets per muscle a week**: Start with 5 or 6 if you're new
+• **Use 6-15 reps for most exercises**: Stop one to three reps before failure
+• **Rest at least 60-90 seconds**: Longer on big lifts
+• **Eat about 1.6 g of protein per kg a day**: Plus slightly more food than you burn
+• **Write down your lifts**: If they go up over 12 weeks, it's working
+
+## Conclusion
+
+Follow the plan for 12 weeks before you change it. If you want one built around your own days and equipment, use the [workout planner](/workout-planner/).
     `,
-    tags: ["muscle building", "strength training", "hypertrophy", "workout plans"],
+    tags: ["build muscle", "muscle gain", "workout plan", "protein"],
     featured: true,
-    metaTitle: "How to Build Muscle: 7 Science-Backed Strategies",
-    metaDescription: "Learn how to build muscle fast with evidence-based strategies. Complete guide covering training, nutrition, and recovery for maximum muscle growth."
+    metaDescription: "How many sets and reps you need to build muscle, how much to eat, a 4-day gym plan, and what to check if you are not gaining."
   },
   {
     id: 2,
-    title: "High-Intensity Interval Training: Maximum Results in Minimum Time",
+    title: "HIIT Training: Work-to-Rest Ratios and 3 Workouts That Save Time",
+    metaTitle: "HIIT Workouts: Best Work-to-Rest Ratios and 3 Plans",
     slug: "hiit-training-maximum-results-minimum-time",
     category: "Cardio & HIIT",
     author: "6Pack NZ Team",
     publishDate: "2025-01-14",
-    readTime: "8 min",
+    updatedDate: "2027-01-02",
+    readTime: "5 min",
     image: "https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=800&h=400&fit=crop&fm=webp&q=85",
-    excerpt: "Short, hard intervals can replace longer cardio. Here is how to set them up and how often to do them.",
+    excerpt: "How long to work and rest in a HIIT workout, which type gets you fit fastest, whether it burns more fat, and three workouts to try.",
     content: `
-# High-Intensity Interval Training: Maximum Results in Minimum Time
+# HIIT Training: Work-to-Rest Ratios and 3 Workouts That Save Time
 
 Short on time? [Skip to the summary](#tldr).
 
-In our fast-paced world, finding time for exercise can be challenging. Enter High-Intensity Interval Training (HIIT) - a well-studied method that gets you fitter in less time than traditional cardio.
+**HIIT gets you fit in less time than steady cardio, but it isn't a fat-loss shortcut.** HIIT stands for high-intensity interval training: short, hard efforts with easy recovery between them. Here's how to choose your work and rest times, then three workouts to try.
 
-## What is HIIT?
+## What's a Good Work-to-Rest Ratio for HIIT?
 
-HIIT involves alternating between short bursts of intense exercise and periods of rest or low-intensity activity. A typical HIIT session lasts 15-30 minutes, which suits busy schedules.
+It depends on how long and how hard you work. The shorter and harder the effort, the more rest you need.
 
-### The Science Behind HIIT
+| Type | Work | Rest | Ratio | Rounds |
+|---|---|---|---|---|
+| Beginner | 30 sec hard | 60 sec easy | 1:2 | 8 |
+| Sprints | 20 sec all out | 2 min easy | 1:6 | 3 |
+| Long intervals | 3 min hard | 3 min easy | 1:1 | 5 |
+| Tabata | 20 sec all out | 10 sec | 2:1 | 7-8 |
 
-HIIT's big advantage is time, not magic fat burning:
-- **Fat loss is similar.** A [review of trials in adults carrying extra weight](https://pubmed.ncbi.nlm.nih.gov/28401638/) found HIIT and steady cardio changed body composition by about the same amount, with HIIT taking around 40% less training time
-- **The afterburn is small.** Even in studies where it lasted for hours, it added only [6-15% to the energy cost of the workout](https://pubmed.ncbi.nlm.nih.gov/17101527/)
-- **Fitness improves.** Hard intervals are an effective way to raise your VO2 max
+There's no proven best ratio. A [2015 review](https://pubmed.ncbi.nlm.nih.gov/26243014/) didn't find a clear winner. If your last round is much slower than your first, take more rest.
 
-## Why HIIT Works So Well
+## Which HIIT Workout Works Fastest?
 
-### 1. EPOC (Excess Post-Exercise Oxygen Consumption)
-After intense exercise, your body continues burning calories at an elevated rate to:
-- Restore oxygen levels
-- Remove lactate from muscles
-- Repair muscle tissue
-- Return heart rate and breathing to normal
+**For the least time, short sprints.** In a [12-week study](https://pubmed.ncbi.nlm.nih.gov/27115137/), inactive men did three 20-second all-out bike sprints per session, inside a 10-minute workout. Their fitness rose 19%, the same as a group who cycled for 45 minutes at a time. It was a small study, and the sprints were truly all out.
 
-This "afterburn effect" is real but small. Count it as a bonus, not the reason to do HIIT.
+**For the biggest fitness gain, longer intervals.** A [review of 53 trials](https://pubmed.ncbi.nlm.nih.gov/30733142/) found that short intervals work, but the largest gains came from:
 
-### 2. Improved Insulin Sensitivity
-HIIT can improve how your body processes glucose:
-- Increases GLUT4 transporters in muscles
-- Helps muscles take up glucose
-- Can reduce insulin resistance
+- intervals of two minutes or more
+- at least 15 minutes of hard work per session
+- programmes longer than four weeks
 
-### 3. Enhanced Fat Oxidation
-High-intensity intervals trigger adaptations that improve fat burning:
-- Increases mitochondrial density
-- Enhances fatty acid oxidation enzymes
-- Improves metabolic flexibility
-- Shifts fuel utilization toward fat
+## Does HIIT Burn More Fat?
 
-## Types of HIIT Protocols
+Not by much, if at all. In adults carrying extra weight, a [review of 13 trials](https://pubmed.ncbi.nlm.nih.gov/28401638/) found HIIT and steady cardio reduced body fat by similar amounts. HIIT took about 40% less time. A [larger review](https://pubmed.ncbi.nlm.nih.gov/30765340/) found intervals took off slightly more fat in kilograms, but body fat percentage changed by the same amount.
 
-### 1. Tabata Protocol (4 minutes)
-- **Work**: 20 seconds all-out effort
-- **Rest**: 10 seconds complete rest
-- **Rounds**: 8 total rounds
-- **Total Time**: 4 minutes
+The "afterburn" is real but small. Even when it lasts for hours, it adds only [6-15% to what the workout itself burned](https://pubmed.ncbi.nlm.nih.gov/17101527/).
 
-**Best For**: Maximum intensity, time-crunched schedules
+If fat loss is your goal, food matters more. Start with the [weight loss calculator](/calculators/macro/weight-loss/).
 
-### 2. 30/30 Protocol (15-20 minutes)
-- **Work**: 30 seconds high intensity
-- **Rest**: 30 seconds active recovery
-- **Rounds**: 15-20 rounds
-- **Total Time**: 15-20 minutes
+## 3 HIIT Workouts to Try
 
-**Best For**: Beginners to intermediate fitness levels
+Warm up for five minutes first, starting easy and building up. Finish with a few minutes at an easy pace.
 
-### 3. Pyramid Protocol (20-25 minutes)
-- Round 1: 30 seconds work, 30 seconds rest
-- Round 2: 45 seconds work, 45 seconds rest
-- Round 3: 60 seconds work, 60 seconds rest
-- Round 4: 45 seconds work, 45 seconds rest
-- Round 5: 30 seconds work, 30 seconds rest
-- Repeat 2-3 times
+**1. Beginner: 30 seconds on, 60 seconds off (about 20 minutes)**
 
-**Best For**: Variety and progressive challenge
+Use a bike, rower, hill walk or brisk walk with short jogs. Work hard enough that you can only say a few words, then go easy. Do 8 rounds.
 
-### 4. EMOM (Every Minute on the Minute)
-- Perform set number of reps at start of each minute
-- Rest for remainder of minute
-- Continue for 10-20 minutes
+**2. Short on time: 3 x 20-second sprints (10 minutes)**
 
-**Best For**: Strength-endurance and consistent pacing
+Use an exercise bike. Pedal easily for two minutes, then sprint as hard as you can for 20 seconds. Pedal easily for two minutes between sprints, and for three minutes at the end. Build up to this over a few weeks, because all-out sprints are tough.
 
-## HIIT Workout Examples
+**3. Fitness builder: 5 x 3 minutes (about 40 minutes)**
 
-### Beginner HIIT Workout (15 minutes)
-**Warm-up (3 minutes)**: Light jogging or marching in place
+Run, ride or row hard for three minutes at a pace you could only just hold for all five rounds. Go easy for three minutes between each.
 
-**Main Set (10 minutes)**: 30 seconds work, 30 seconds rest
-1. Bodyweight squats
-2. Modified push-ups (knees down)
-3. High knees
-4. Plank hold
-5. Jumping jacks
-Repeat 2 times
+**No equipment?** Use workout 1 with marching on the spot, step-ups, fast squats or stair climbs. Choose simple moves you can still do well when you're tired.
 
-**Cool-down (2 minutes)**: Walking and stretching
+## Is Tabata the Best Kind of HIIT?
 
-### Intermediate HIIT Workout (20 minutes)
-**Warm-up (3 minutes)**: Dynamic stretching and light movement
+It's hard to copy. The [1996 study](https://pubmed.ncbi.nlm.nih.gov/8897392/) used seven or eight 20-second efforts on a bike with 10 seconds of rest. The effort was so hard that people were exhausted by the end, and they trained five days a week. It improved fitness, but most "Tabata" classes with squats and planks aren't nearly that intense. They can still be a good workout.
 
-**Main Set (15 minutes)**: 45 seconds work, 15 seconds rest
-1. Burpees
-2. Mountain climbers
-3. Jump squats
-4. Push-ups
-5. Russian twists
-Repeat 3 times
+## How Often Should You Do HIIT?
 
-**Cool-down (2 minutes)**: Static stretching
+Two or three times a week is a sensible amount. The 13 fat-loss trials averaged three sessions, and hard days need easier days between them. Fill the gaps with walking or [strength training](/articles/complete-guide-building-muscle-science-backed-strategies/).
 
-### Advanced HIIT Workout (25 minutes)
-**Warm-up (5 minutes)**: Progressive movement preparation
+New Zealand's activity guidelines, [listed by Healthify](https://healthify.nz/healthy-living/w/weight-loss/), suggest at least 2.5 hours of moderate or 1.25 hours of vigorous activity a week. Hard intervals count as vigorous.
 
-**Main Set (18 minutes)**: Tabata style (20 seconds work, 10 seconds rest)
-- Round 1: Burpee broad jumps (4 minutes)
-- Rest: 2 minutes
-- Round 2: Alternating single-leg burpees (4 minutes)
-- Rest: 2 minutes
-- Round 3: Plyo push-ups to jump squats (4 minutes)
+## Is HIIT Safe?
 
-**Cool-down (2 minutes)**: Deep breathing and stretching
+For most healthy people, yes, if you build up to it. Talk to your doctor first if you have a heart condition, high blood pressure or diabetes, if you're pregnant, or if you haven't exercised for a long time.
 
-### Equipment-Free HIIT Circuits
+Heart patients do use intervals in supervised rehab. A [study of 4,846 patients](https://pubmed.ncbi.nlm.nih.gov/22879367/) found the risk of a serious heart event was low, though it was higher in hard sessions than moderate ones. That was with supervision, so don't try it alone.
 
-**Circuit A: Full Body Blast (20 minutes)**
-- Jump squats: 30 seconds
-- Push-ups: 30 seconds
-- High knees: 30 seconds
-- Plank: 30 seconds
-- Rest: 60 seconds
-Repeat 5 times
-
-**Circuit B: Core & Cardio (15 minutes)**
-- Burpees: 20 seconds
-- Mountain climbers: 20 seconds
-- Bicycle crunches: 20 seconds
-- Rest: 60 seconds
-Repeat 5 times
-
-## HIIT for Different Goals
-
-### Fat Loss HIIT Protocol
-- **Frequency**: 3-4 times per week
-- **Duration**: 15-25 minutes
-- **Intensity**: 85-95% max heart rate during work intervals
-- **Rest**: 50-65% max heart rate during recovery
-- **Best Exercises**: Full-body movements (burpees, thrusters, mountain climbers)
-
-### Cardiovascular Fitness HIIT
-- **Frequency**: 2-3 times per week
-- **Duration**: 20-30 minutes
-- **Work:Rest Ratio**: 1:1 to 2:1
-- **Best Exercises**: Running, cycling, rowing
-
-### Athletic Performance HIIT
-- **Frequency**: 2-3 times per week (sport-specific)
-- **Duration**: 10-20 minutes
-- **Work:Rest Ratio**: Match sport demands
-- **Best Exercises**: Sport-specific movements
-
-## Common HIIT Mistakes to Avoid
-
-### 1. Going Too Hard, Too Often
-**Problem**: Daily HIIT leads to overtraining and injury
-**Solution**: Limit to 3-4 sessions per week with rest days between
-
-### 2. Not Going Hard Enough During Work Intervals
-**Problem**: Staying in "comfortable uncomfortable" zone
-**Solution**: Work intervals should be 8-9/10 effort level
-
-### 3. Skipping the Warm-up
-**Problem**: Increased injury risk and reduced performance
-**Solution**: Always warm up for 3-5 minutes before HIIT
-
-### 4. Poor Exercise Selection
-**Problem**: Choosing complex movements when fatigued
-**Solution**: Use simple, safe movements you can perform with good form
-
-### 5. Inconsistent Rest Periods
-**Problem**: Not fully recovering between intervals
-**Solution**: Stick to prescribed rest periods, even if you feel ready
-
-## HIIT Safety Guidelines
-
-### Pre-Exercise Screening
-Consult a doctor before starting HIIT if you have:
-- Heart disease or high blood pressure
-- Joint problems or previous injuries
-- Diabetes or metabolic disorders
-- Haven't exercised in over 6 months
-
-### Progression Guidelines
-**Week 1-2**: 15 minutes, 2 sessions per week
-**Week 3-4**: 20 minutes, 2-3 sessions per week
-**Week 5-6**: 25 minutes, 3 sessions per week
-**Week 7+**: Maintain or cycle intensity
-
-### Listen to Your Body
-Stop immediately if you experience:
-- Chest pain or pressure
-- Severe shortness of breath
-- Dizziness or lightheadedness
-- Nausea or vomiting
-- Sharp joint pain
-
-## Nutrition for HIIT
-
-### Pre-Workout (30-60 minutes before)
-- Small amount of easily digestible carbs
-- Examples: Banana, handful of dates, small smoothie
-- Avoid: Large meals, high fiber, high fat foods
-
-### During Workout
-- Water for sessions under 60 minutes
-- Electrolyte drink for longer or very intense sessions
-
-### Post-Workout (within 30 minutes)
-- Protein + carbohydrates for recovery
-- Examples: Protein shake with banana, Greek yogurt with berries
-- Aim for 3:1 or 4:1 carb to protein ratio
-
-## HIIT vs. Traditional Cardio
-
-| Aspect | HIIT | Traditional Cardio |
-|--------|------|-------------------|
-| Time Required | 15-30 minutes | 45-60 minutes |
-| Calorie Burn | Higher (including EPOC) | Lower total burn |
-| Muscle Preservation | Better | Can cause muscle loss |
-| Convenience | High (minimal equipment) | Requires equipment/space |
-| Difficulty | Very challenging | Moderate |
-| Suitable For | Most fitness levels | All fitness levels |
-
-## Sample Weekly HIIT Schedule
-
-### For Beginners:
-- **Monday**: 15-minute HIIT
-- **Tuesday**: Rest or gentle yoga
-- **Wednesday**: Strength training
-- **Thursday**: 15-minute HIIT
-- **Friday**: Rest
-- **Saturday**: 20-minute HIIT
-- **Sunday**: Active recovery walk
-
-### For Advanced:
-- **Monday**: 25-minute HIIT + strength
-- **Tuesday**: Active recovery
-- **Wednesday**: Sport-specific HIIT
-- **Thursday**: Strength training
-- **Friday**: 20-minute HIIT
-- **Saturday**: Long moderate cardio
-- **Sunday**: Rest
-
-## Measuring HIIT Intensity
-
-### Heart Rate Zones
-- **Zone 4 (Hard)**: 80-90% max HR - Work intervals
-- **Zone 2 (Easy)**: 60-70% max HR - Recovery intervals
-- **Max HR estimate**: 220 - your age
-
-### Rate of Perceived Exertion (RPE)
-- **Work intervals**: 8-9/10 (very hard)
-- **Recovery intervals**: 4-5/10 (moderate)
-
-### Talk Test
-- **Work intervals**: Can only say 1-2 words
-- **Recovery intervals**: Can speak in short sentences
-
-## Conclusion
-
-HIIT is one of the most effective and time-efficient forms of exercise available. Whether your goal is fat loss, improved cardiovascular health, or enhanced athletic performance, HIIT can help you achieve results in a fraction of the time required by traditional methods.
-
-**Key Takeaways:**
-- Start with 2-3 sessions per week
-- Focus on proper form over speed
-- Allow adequate recovery between sessions
-- Progress gradually to avoid injury
-- Combine with strength training for optimal results
-
-Remember, the best workout is the one you'll consistently perform. HIIT's time efficiency makes it sustainable for even the busiest schedules, helping you build lifelong fitness habits.
+Stop and get help if you have chest pain, feel faint, or can't catch your breath when you rest. In New Zealand, call 111 for chest pain.
 
 ## TLDR
 
-• **HIIT saves time, not effort**: Fat loss is similar to steady cardio, in about 40% less training time
-• **Start with 2-3 sessions per week**: Begin with 30/30 protocol (30 seconds work, 30 seconds rest) for 15-20 minutes
-• **Work intervals should be 8-9/10 effort**: If you can speak comfortably, you're not working hard enough
-• **Always warm up for 3-5 minutes**: Cold muscles + high intensity = injury risk
-• **Limit to 3-4 times per week maximum**: More isn't better - adequate recovery prevents overtraining
+• **Start with 30 seconds hard and 60 seconds easy**: 8 rounds, twice a week
+• **Least time**: Three 20-second all-out sprints inside 10 minutes
+• **Biggest fitness gain**: Intervals of two minutes or more
+• **Fat loss is similar to steady cardio**: HIIT just takes less time
+• **Two or three sessions a week is plenty**: Keep the other days easier
 
+## Conclusion
+
+Do the beginner workout twice a week for a month. When you can finish all 8 rounds at the same pace, move to one of the others. If you hate it, steady cardio works too.
     `,
-    tags: ["HIIT", "cardio", "fat loss", "time-efficient workouts"],
+    tags: ["HIIT", "interval training", "cardio", "work-to-rest ratio"],
     featured: true,
-    metaTitle: "HIIT Training Guide | Maximum Results in Minimum Time",
-    metaDescription: "Master HIIT workouts for fat loss and cardiovascular fitness. Complete guide with workout plans and scientific benefits."
+    metaDescription: "How long to work and rest in a HIIT workout, which type gets you fit fastest, whether it burns more fat, and three workouts to try."
   },
   {
     id: 3,
@@ -611,526 +317,106 @@ Find your daily target with the [macro calculator](/calculators/macro/) and plan
   },
   {
     id: 4,
-    title: "Deadlift Mastery: Perfect Your Form and Avoid Common Mistakes",
+    title: "How to Deadlift: Setup, Common Mistakes and How to Start",
+    metaTitle: "How to Deadlift: Form, Common Mistakes, First Weights",
     slug: "deadlift-mastery-perfect-form-avoid-mistakes",
     category: "Strength Training",
     author: "6Pack NZ Team",
     publishDate: "2025-01-12",
-    readTime: "15 min",
+    updatedDate: "2027-01-02",
+    readTime: "5 min",
     image: "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=800&h=400&fit=crop&fm=webp&q=85",
-    excerpt: "How to set up, pull and lower a deadlift, and the faults that hold most lifters back.",
+    excerpt: "How to deadlift in eight steps, fix the most common mistakes, choose a deadlift type and pick your first weight.",
     content: `
-# Deadlift Mastery: Perfect Your Form and Avoid Common Mistakes
+# How to Deadlift: Setup, Common Mistakes and How to Start
 
 Short on time? [Skip to the summary](#tldr).
 
-The deadlift is often called the "king of exercises" - and for good reason. It's one of the most effective movements for building total-body strength, power, and muscle mass. However, it's also one of the most technical lifts, requiring proper form to maximize benefits and minimize injury risk.
-
-## Why the Deadlift is Essential
-
-### Benefits of Deadlifting:
-- **Full-body strength**: Works more muscles than any other single exercise
-- **Functional movement**: Mimics real-life lifting patterns
-- **Posterior chain development**: Builds strong glutes, hamstrings, and lower back
-- **Core stability**: Develops deep abdominal and spinal stabilizers
-- **Hormone optimization**: Triggers growth hormone and testosterone release
-- **Mental toughness**: Builds confidence and psychological strength
-- **Athletic performance**: Improves jumping, sprinting, and overall power
-
-### Muscles Worked:
-**Primary movers:**
-- Glutes (maximus, medius, minimus)
-- Hamstrings (biceps femoris, semitendinosus, semimembranosus)
-- Erector spinae (lower back)
-
-**Secondary movers:**
-- Quadriceps
-- Trapezius (upper, middle, lower)
-- Rhomboids
-- Latissimus dorsi
-- Core musculature
-- Forearms and grip
-
-## Deadlift Setup: The Foundation of Success
-
-### 1. Bar Position
-- **Standard deadlift**: Bar over mid-foot (about 1 inch from shins)
-- **Not too close**: Bar shouldn't touch shins at start
-- **Not too far**: Bar shouldn't be over toes
-- **Consistent placement**: Same position every rep
-
-### 2. Foot Position
-- **Stance width**: Hip-width apart (narrow stance)
-- **Toe angle**: Slightly turned out (15-30 degrees)
-- **Weight distribution**: Balanced across whole foot
-- **Foot placement**: Under the bar, not behind it
-
-### 3. Grip Setup
-#### Grip Width
-- **Standard**: Just outside of legs
-- **Arms vertical**: When viewed from front
-- **Comfortable reach**: No excessive stretching
-
-#### Grip Types
-**Double Overhand (Recommended for beginners):**
-- Both palms facing you
-- Most balanced and safe
-- Limited by grip strength
-
-**Mixed Grip (Hook or alternating):**
-- One palm facing you, one away
-- Allows heavier loads
-- Can create imbalances over time
-- Alternate which hand is over/under
-
-**Hook Grip:**
-- Thumb wrapped under fingers
-- Used in Olympic lifting
-- Very secure but uncomfortable initially
-
-### 4. Hip Hinge Setup
-- **Hip crease below knee cap**: Not a squat position
-- **Chest up**: Maintain neutral spine
-- **Shoulders over bar**: Or slightly in front
-- **Arms straight**: No bend in elbows
-
-## The Perfect Deadlift: Step-by-Step Breakdown
-
-### Phase 1: The Setup (Most Critical)
-
-**Step 1: Approach the Bar**
-- Walk up to bar with shins about 1 inch away
-- Feet hip-width apart, toes slightly out
-- Bar should be over mid-foot
-
-**Step 2: Hip Hinge Down**
-- Push hips back first
-- Keep chest up and spine neutral
-- Lower until you can reach the bar
-- DON'T squat down to the bar
-
-**Step 3: Grip the Bar**
-- Reach down and grab with arms just outside legs
-- Full grip around bar (not fingertips)
-- Arms completely straight
-- Shoulders directly over or slightly in front of bar
-
-**Step 4: Create Tension**
-- Pull chest up slightly
-- Engage lats (imagine crushing oranges in armpits)
-- Create "proud chest" position
-- Take slack out of bar without lifting it
-
-**Step 5: Final Position Check**
-- Shins vertical or close to it
-- Hip crease below knee cap
-- Neutral spine from head to tailbone
-- Weight balanced on whole foot
-
-### Phase 2: The Lift (Coordinated Power)
-
-**The Pull:**
-- Drive through whole foot (not just heels)
-- Think "push the floor away"
-- Keep bar close to body throughout
-- Maintain neutral spine
-- Don't let knees cave inward
-
-**Hip and knee extension:**
-- Hips and knees extend together initially
-- As bar passes knees, emphasis shifts to hip extension
-- Maintain shoulder position over bar until bar passes knees
-- Avoid pulling bar around knees
-
-**The Lockout:**
-- Stand tall with shoulders back
-- Hips fully extended (squeeze glutes)
-- Knees locked out
-- Shoulders directly over hips
-- Don't hyperextend back or lean backward
-
-### Phase 3: The Descent (Controlled Lowering)
-
-**Reverse the movement:**
-- Push hips back first
-- Keep bar close to body
-- Once bar passes knee caps, knees can bend
-- Control the descent (don't drop the weight)
-- Return to starting position
-
-**Important:** The descent should be a controlled reverse of the ascent, not a different movement pattern.
-
-## Common Deadlift Mistakes and Fixes
-
-### 1. Bar Drifts Away From Body
-**Problem:** Bar moves forward during lift
-**Causes:** 
-- Improper setup (bar too far from shins)
-- Weak lats
-- Trying to squat the weight up
-
-**Fixes:**
-- Start with bar closer to shins
-- Engage lats throughout lift
-- Focus on pushing floor away, not pulling weight up
-- Practice lat engagement with lighter weights
-
-### 2. Rounding the Lower Back
-**Problem:** Lumbar spine flexes under load
-**Causes:**
-- Weak erector spinae
-- Poor hip mobility
-- Starting position too low
-- Ego lifting (too much weight)
-
-**Fixes:**
-- Strengthen lower back with Romanian deadlifts
-- Improve hip flexibility
-- Start from higher position if needed
-- Reduce weight and focus on form
-- Use deficit deadlifts to improve mobility
-
-### 3. Knees Caving Inward
-**Problem:** Knees collapse toward midline
-**Causes:**
-- Weak glutes
-- Poor ankle mobility
-- Foot position too narrow
-- Lack of awareness
-
-**Fixes:**
-- Strengthen glutes with targeted exercises
-- Widen stance slightly
-- Focus on pushing knees out
-- Practice bodyweight hip hinges
-
-### 4. Hyperextending at the Top
-**Problem:** Leaning back excessively at lockout
-**Causes:**
-- Misunderstanding of "chest up" cue
-- Compensation for weak glutes
-- Trying to show complete lockout
-
-**Fixes:**
-- Focus on standing tall, not leaning back
-- Squeeze glutes to finish hip extension
-- Practice neutral standing posture
-- Film yourself to see actual position
-
-### 5. Lifting Hips Too Fast
-**Problem:** Hips shoot up faster than shoulders
-**Causes:**
-- Weak back muscles
-- Starting position too low (too much knee bend)
-- Poor coordination
-
-**Fixes:**
-- Strengthen back with rows and Romanian deadlifts
-- Adjust starting position (less knee bend)
-- Practice movement with lighter weights
-- Focus on coordinated hip and knee extension
-
-### 6. Looking Up or Down
-**Problem:** Neck hyperextension or excessive flexion
-**Causes:**
-- Following the "look up" cue incorrectly
-- Watching form in mirror
-- Lack of body awareness
-
-**Fixes:**
-- Maintain neutral neck position
-- Look at spot 6-8 feet in front of you
-- Practice movement without mirror
-- Focus on whole spine neutrality
-
-## Deadlift Variations for Different Goals
-
-### 1. Conventional Deadlift
-**Best for:** General strength and muscle building
-**Setup:** Narrow stance, hands outside legs
-**Benefits:** Most comprehensive muscle activation
-**Good for:** Most people, especially beginners
-
-### 2. Sumo Deadlift
-**Best for:** People with long limbs or hip mobility issues
-**Setup:** Wide stance, hands inside legs
-**Benefits:** More quad and inner thigh activation
-**Good for:** Powerlifters, those with back issues
-
-### 3. Romanian Deadlift (RDL)
-**Best for:** Hamstring and glute development
-**Setup:** Start from standing, lower to mid-shin
-**Benefits:** Excellent for posterior chain
-**Good for:** Beginners learning hip hinge, muscle building
-
-### 4. Trap Bar Deadlift
-**Best for:** Beginners or those with mobility limitations
-**Setup:** Step inside hexagonal bar
-**Benefits:** More upright posture, easier to learn
-**Good for:** Athletes, people with back concerns
-
-### 5. Deficit Deadlift
-**Best for:** Improving range of motion and strength off floor
-**Setup:** Stand on platform 1-4 inches high
-**Benefits:** Increased range of motion
-**Good for:** Intermediate/advanced lifters
-
-### 6. Rack Pull
-**Best for:** Overload training and lockout strength
-**Setup:** Bar starts at knee height or higher
-**Benefits:** Allows heavier loads
-**Good for:** Powerlifters, working around injuries
-
-## Programming the Deadlift
-
-### Beginner Programming (0-6 months)
-
-**Frequency:** 1-2 times per week
-**Sets x Reps:** 3-5 sets of 5-8 reps
-**Intensity:** 60-80% of 1RM
-**Progression:** Add 2.5-5lbs per week
-
-**Sample progression:**
-- Week 1: 3x8 @ 135lbs
-- Week 2: 3x8 @ 140lbs
-- Week 3: 3x8 @ 145lbs
-- Week 4: 3x6 @ 150lbs (deload reps, increase weight)
-
-### Intermediate Programming (6 months - 2 years)
-
-**Frequency:** 1-2 times per week
-**Sets x Reps:** Varied (3-8 reps typically)
-**Intensity:** 70-90% of 1RM
-**Progression:** Linear or weekly progression
-
-**Sample intermediate program:**
-- **Week 1:** 5x5 @ 80%
-- **Week 2:** 4x3 @ 85%
-- **Week 3:** 3x1 @ 90-95%
-- **Week 4:** 3x8 @ 70% (deload)
-
-### Advanced Programming (2+ years)
-
-**Frequency:** 1-3 times per week (depending on specialization)
-**Programming:** Periodized, block training
-**Variations:** Multiple deadlift variations
-**Recovery:** Carefully managed
-
-## Warm-up Protocol
-
-### General Warm-up (5-10 minutes)
-- Light cardio (walking, cycling)
-- Dynamic stretching
-- Joint mobility
-
-### Specific Deadlift Warm-up
-
-**Step 1: Movement Preparation**
-- Hip circles: 10 each direction
-- Leg swings: 10 forward/back, 10 side to side
-- Cat-cow stretches: 10 reps
-- Glute bridges: 15 reps
-
-**Step 2: Progressive Loading**
-- Empty barbell: 2 sets of 5-8 reps
-- 50% working weight: 1 set of 5 reps
-- 70% working weight: 1 set of 3 reps
-- 85% working weight: 1 set of 1-2 reps
-- Working weight: Begin working sets
-
-## Mobility Requirements for Deadlifting
-
-### Essential Mobility Areas
-
-**Hip Flexors:**
-- Couch stretch: 2 minutes each side
-- 90/90 hip stretch
-- Low lunge holds
-
-**Hamstrings:**
-- Standing forward fold
-- Single-leg RDL stretch
-- Seated hamstring stretch
-
-**Ankle Mobility:**
-- Calf stretches against wall
-- Ankle circles
-- Deep squat holds
-
-**Thoracic Spine:**
-- Cat-cow stretches
-- Thoracic extensions over foam roller
-- Wall slides
-
-### Daily Mobility Routine (10 minutes)
-1. Cat-cow stretches: 10 reps
-2. Hip circles: 10 each direction
-3. Leg swings: 10 each leg, each direction
-4. Deep squat hold: 30-60 seconds
-5. Standing forward fold: 30 seconds
-6. Glute bridges: 15 reps
-
-## Accessory Exercises to Improve Your Deadlift
-
-### Posterior Chain Strengthening
-
-**Romanian Deadlifts:**
-- 3 sets of 8-12 reps
-- Focus on hip hinge pattern
-- Use 60-70% of deadlift max
-
-**Good Mornings:**
-- 3 sets of 10-15 reps
-- Light weight, focus on form
-- Builds lower back endurance
-
-**Hip Thrusts:**
-- 3 sets of 12-20 reps
-- Builds glute strength
-- Can use heavy loads
-
-### Core Strengthening
-
-**Planks:**
-- 3 sets of 30-60 seconds
-- Front and side planks
-- Builds isometric core strength
-
-**Pallof Press:**
-- 3 sets of 10-15 each side
-- Anti-rotation core exercise
-- Builds functional stability
-
-**Dead Bugs:**
-- 3 sets of 10 each side
-- Teaches core stabilization
-- Improves coordination
-
-### Grip Strengthening
-
-**Farmer's Walks:**
-- 3 sets of 30-60 seconds
-- Heavy dumbbells or implements
-- Builds functional grip strength
-
-**Plate Pinches:**
-- 3 sets of 30-45 seconds
-- Two plates held smooth-side out
-- Builds pinch grip strength
-
-**Hanging from Bar:**
-- 3 sets of 30-60 seconds
-- Dead hangs from pull-up bar
-- Builds hanging grip endurance
-
-## Safety Considerations
-
-### When NOT to Deadlift
-- Active lower back injury
-- Severe hip mobility restrictions
-- Recent spinal surgery (without clearance)
-- Acute illness or fatigue
-- Pregnancy (without medical clearance)
-
-### Injury Prevention Strategies
-
-**Progressive Loading:**
-- Always start light and progress gradually
-- Master bodyweight hip hinges first
-- Add weight only when form is perfect
-
-**Listen to Your Body:**
-- Stop if you feel sharp pain
-- Don't train through injury
-- Take deload weeks regularly
-
-**Proper Recovery:**
-- Allow 48-72 hours between heavy deadlift sessions
-- Prioritize sleep and nutrition
-- Include mobility work daily
-
-### Red Flag Symptoms (Stop Immediately)
-- Sharp, shooting pain
-- Numbness or tingling in legs
-- Loss of strength in legs
-- Severe muscle spasms
-- Pain that persists after training
-
-## Troubleshooting Common Issues
-
-### "I Can't Feel My Glutes Working"
-**Solutions:**
-- Start with glute bridges and hip thrusts
-- Practice RDLs with light weight
-- Focus on squeezing glutes at top of lift
-- Try sumo deadlift variation
-
-### "My Grip Gives Out Before My Legs"
-**Solutions:**
-- Use mixed grip or straps for heavy sets
-- Build grip strength with accessory work
-- Don't let grip limit your deadlift training
-- Consider hook grip (with practice)
-
-### "I Feel It Too Much in My Lower Back"
-**Solutions:**
-- Check your setup position
-- Reduce weight and focus on glute activation
-- Strengthen glutes and hamstrings
-- Consider trap bar deadlift variation
-
-### "I Can't Keep the Bar Close to My Body"
-**Solutions:**
-- Practice lat engagement exercises
-- Start with bar closer to shins
-- Use lighter weight to groove pattern
-- Try Romanian deadlifts first
-
-## Deadlift Benchmarks and Standards
-
-### Strength Standards (Bodyweight Multipliers)
-
-**Men:**
-- Beginner: 1.0x bodyweight
-- Novice: 1.5x bodyweight
-- Intermediate: 2.0x bodyweight
-- Advanced: 2.5x bodyweight
-- Elite: 3.0x+ bodyweight
-
-**Women:**
-- Beginner: 0.75x bodyweight
-- Novice: 1.0x bodyweight
-- Intermediate: 1.5x bodyweight
-- Advanced: 2.0x bodyweight
-- Elite: 2.5x+ bodyweight
-
-*Note: These are general guidelines and individual results vary based on training history, genetics, and body structure.*
-
-## Conclusion
-
-The deadlift is a fundamental human movement pattern that, when performed correctly, builds incredible strength and resilience. Focus on these key points:
-
-1. **Master the setup** - most of a good deadlift happens before you lift
-2. **Start light** - Perfect your form before chasing heavy weights
-3. **Be consistent** - Regular practice with proper form beats sporadic heavy lifting
-4. **Address weaknesses** - Use accessory work to build up weak links
-5. **Listen to your body** - Pain is not gain in deadlifting
-6. **Be patient** - Strength takes time to build safely
-
-Remember, the deadlift is a skill that takes years to master. Focus on continuous improvement rather than perfection, and you'll build strength that serves you both in and out of the gym.
+**Keep the bar over the middle of your feet, brace your stomach, and push the floor away.** That covers most of a good deadlift. Here's how to set up, how to fix the usual problems, and how to choose your first weight.
+
+## How to Deadlift, Step by Step
+
+1. **Stand close to the bar.** Feet about hip-width apart, with the bar over the middle of your feet. That's about 3 cm from your shins.
+2. **Grip it.** Bend at your hips and hold the bar just outside your legs, arms straight.
+3. **Bring your shins to the bar.** Bend your knees until they touch. Don't roll the bar forward.
+4. **Set your back.** Lift your chest until your back is flat. Your hips should sit higher than your knees and lower than your shoulders.
+5. **Take a big breath and brace.** Tighten your stomach as if someone were about to poke it.
+6. **Take the slack out.** Pull gently until you feel the bar press against the plates, then push the floor away.
+7. **Stand tall.** Keep the bar against your legs the whole way. Finish with your hips and knees straight, without leaning back.
+8. **Lower it.** Push your hips back first. Bend your knees once the bar passes them.
+
+Let the bar settle on the floor, reset and go again.
+
+## Common Deadlift Mistakes
+
+| What you see | Likely cause | Try this |
+|---|---|---|
+| Bar swings away from your legs | Bar started too far forward | Start over mid-foot and squeeze your armpits tight |
+| Hips shoot up first | Hips started too low, or too much weight | Start with higher hips, or drop 10% |
+| Back rounds as the bar leaves the floor | Too heavy, or not braced | Lower the weight and reset every rep |
+| Bar jerks off the floor | Slack wasn't taken out | Pull gently first, then push |
+| Leaning back at the top | Trying too hard to finish | Stop when you're standing straight |
+| Grip gives out first | Hands are the weak link | Use chalk or straps on your heavier sets |
+
+Film one set from the side. It's the quickest way to see which of these you're doing.
+
+## Is a Rounded Back Dangerous?
+
+The evidence is weaker than most people think. A [2020 review](https://pubmed.ncbi.nlm.nih.gov/31775556/) found no good evidence that people who bend their lower back more when lifting get more back pain. But the studies were low quality, and they don't prove that rounding under a heavy barbell is safe.
+
+We'd still keep your back as flat as you comfortably can. It's easier to repeat, and a back that suddenly changes shape usually means the weight is too heavy.
+
+## Can You Deadlift With a Sore Back?
+
+Get it checked first, especially if you have pain, numbness or weakness down a leg. If you have new trouble with your bladder or bowel, or numbness around your groin, get medical help straight away.
+
+For ongoing back pain, strengthening your back and hips can help. A [review of trials](https://pubmed.ncbi.nlm.nih.gov/33683497/) found 12-16 weeks of this kind of training reduced pain more than general exercise. In a [study of supervised deadlifting](https://pubmed.ncbi.nlm.nih.gov/25559899/), people with milder pain and stronger backs got the most from it. A physio can tell you whether you're ready.
+
+## Which Deadlift Should You Do?
+
+| Type | What's different | Good for |
+|---|---|---|
+| Conventional | Hands outside your legs | Hips and hamstrings |
+| Sumo | Wide feet, hands inside your legs | A more upright back |
+| Trap bar | You stand inside the bar | Learning, or more leg work |
+| Romanian | Starts from standing and stops below the knee | Hamstrings |
+
+- **Trap bar:** in [19 powerlifters](https://pubmed.ncbi.nlm.nih.gov/21659894/), it put less load on the lower back and hips and more on the knees than a straight bar.
+- **Sumo:** lifters' backs were [5-10 degrees more upright](https://pubmed.ncbi.nlm.nih.gov/10912892/), and the bar travelled a shorter distance.
+
+None of them is the "real" deadlift unless you compete. Pick the one that feels strong and comfortable.
+
+## Should You Use a Mixed Grip?
+
+A mixed grip, with one palm forward and one back, makes a heavy bar easier to hold. It has one known risk. Surgeons who [studied videos of biceps tears](https://pubmed.ncbi.nlm.nih.gov/34250167/) found 24 that happened with a mixed grip, all in the arm with the palm facing forward. That doesn't tell us how often it happens.
+
+Use both palms facing you for as long as you can hold the bar, then try straps.
+
+## How Much Should You Start With?
+
+Start with a weight you could lift about 10 times, and do 3 sets of 5. Full-size plates put the bar at the right height. If they're too heavy, use light bumper plates, or rest the bar on blocks.
+
+- **Weeks 1-4:** deadlift once a week. Add 2.5-5 kg each time if every rep looked the same.
+- **After that:** add weight more slowly, or add a rep to each set first.
+- **Warm up:** do two or three lighter sets, building up to your working weight.
+
+The [one-rep max calculator](/calculators/one-rep-max/) estimates your max from a set of 5, so you don't have to test it. Once a week is enough for most people, because your other [leg exercises](/workouts/legs/) train the same muscles.
 
 ## TLDR
 
-• **Setup comes first**: Bar over mid-foot, hip hinge (not squat), shoulders over bar, create tension before lifting
-• **Keep bar close to body**: Engage lats throughout the lift - imagine crushing oranges in your armpits
-• **Drive through whole foot**: Think "push the floor away" rather than pulling the weight up
-• **Master hip hinge movement**: Practice Romanian deadlifts and bodyweight hip hinges before adding heavy weight
-• **Start light and progress slowly**: Perfect form with lighter weights beats ego lifting with poor technique
+• **Start with the bar over mid-foot**: Keep it against your legs all the way up
+• **Brace before you pull**: Take the slack out, then push the floor away
+• **Keep your back as flat as you comfortably can**: If it changes shape, lower the weight
+• **Use both palms facing you**: Switch to straps before a mixed grip
+• **Begin with 3 sets of 5, once a week**: Add 2.5-5 kg while every rep looks the same
+
+## Conclusion
+
+Spend your first month on light weights and film a set each week. Then add the deadlift to a full programme, such as our [4-day muscle plan](/articles/complete-guide-building-muscle-science-backed-strategies/) or one from the [workout planner](/workout-planner/).
     `,
-    tags: ["deadlift", "strength training", "powerlifting", "form technique"],
+    tags: ["deadlift", "deadlift form", "strength training", "back pain"],
     featured: true,
-    metaTitle: "Deadlift Form Guide | Master Perfect Technique",
-    metaDescription: "Perfect your deadlift form with our comprehensive guide. Learn proper technique, avoid injuries, and maximize strength gains."
+    metaDescription: "How to deadlift in eight steps, fix the most common mistakes, choose a deadlift type and pick your first weight."
   },
   {
     id: 5,
@@ -1234,564 +520,104 @@ You don't need a perfect routine or an expensive tracker. Pick a bedtime that al
   },
   {
     id: 6,
-    title: "Weight Loss for Women: A Science-Based Approach to Sustainable Results",
+    title: "Weight Loss for Women: What's Different and What Isn't",
+    metaTitle: "Weight Loss for Women: Periods, Menopause and a Plan",
     slug: "weight-loss-women-science-based-sustainable-results",
     category: "Weight Loss",
     author: "6Pack NZ Team",
     publishDate: "2025-01-17",
-    readTime: "14 min",
+    updatedDate: "2027-01-02",
+    readTime: "5 min",
     image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&h=400&fit=crop&fm=webp&q=85",
-    excerpt: "How hormones, muscle and life stage affect fat loss for women, and how to plan around them.",
+    excerpt: "How your period affects the scales, how much to eat, which diets work, why lifting helps, and what changes at menopause.",
     content: `
-# Weight Loss for Women: A Science-Based Approach to Sustainable Results
+# Weight Loss for Women: What's Different and What Isn't
 
 Short on time? [Skip to the summary](#tldr).
 
-Weight loss for women is uniquely complex due to hormonal fluctuations, metabolic differences, and societal pressures. This comprehensive guide addresses the science behind female metabolism and provides practical, sustainable strategies for achieving and maintaining a healthy weight.
+**Women lose fat the same way men do: by eating a bit less than they burn for long enough.** What's different is that your cycle can hide progress on the scales, and menopause can change your shape without changing your weight. Here's how to plan for both.
 
-## Understanding the Female Metabolic Landscape
+## Does Your Period Affect Your Weight?
 
-### Key Differences in Female Metabolism
+Yes, for a few days. A [study of 42 women](https://pubmed.ncbi.nlm.nih.gov/37395124/) found they weighed about 0.5 kg more during their period than in the week after. Nearly all of it was water. That's an average, so yours may be more or less.
 
-**Hormonal Influences:**
-- **Estrogen**: Affects fat distribution, appetite, and metabolism
-- **Progesterone**: Influences water retention and cravings
-- **Testosterone**: Lower levels affect muscle mass and metabolic rate
-- **Thyroid hormones**: More commonly disrupted in women
-- **Cortisol**: Ongoing stress can affect appetite and sleep
+Half a kilo is about a week of steady fat loss, so it can look like nothing is working. To get a fair comparison:
 
-**Metabolic Characteristics:**
-- **Lower basal metabolic rate**: Mostly because women are smaller and carry less muscle on average
-- **Different fat storage patterns**: More subcutaneous, less visceral fat
-- **Hormonal fluctuations**: Affect hunger, cravings, and energy expenditure
-- **Muscle mass differences**: Naturally lower muscle mass affects metabolism
+- weigh yourself a few mornings a week and use the average
+- compare this week with the same week of your last cycle, not with last week
+- measure your waist every two to four weeks
 
-### The Menstrual Cycle and Weight Loss
+## Are You Hungrier Before Your Period?
 
-**Follicular Phase (Days 1-14):**
-- **Hormones**: Estrogen rising, progesterone low
-- **Metabolism**: Slightly higher insulin sensitivity
-- **Training**: Higher energy levels, better recovery
-- **Nutrition**: Moderate appetite, less cravings
-- **Weight**: May appear lower due to less water retention
+Probably a little. Across [15 sets of data](https://pubmed.ncbi.nlm.nih.gov/39008822/), women ate about 170 calories (700 kJ) a day more in the two weeks or so before their period. You may burn slightly more then too, but [the evidence for that is weaker](https://pubmed.ncbi.nlm.nih.gov/32658929/).
 
-**Luteal Phase (Days 15-28):**
-- **Hormones**: Progesterone peaks, estrogen fluctuates
-- **Metabolism**: Slight increase in metabolic rate (50-300 calories)
-- **Training**: May feel stronger but recover slower
-- **Nutrition**: Increased appetite and carb cravings
-- **Weight**: May appear higher due to water retention
+If those days are harder, plan for it. Eat a bit more and aim for your target across the month. You don't need a special "cycle syncing" diet.
 
-**Key Insight**: The scale will naturally fluctuate 1-5 pounds throughout your cycle. Focus on trends over 4-6 weeks, not daily variations.
+## How Much Should You Eat?
 
-## Creating Your Sustainable Weight Loss Framework
+Start with how much you burn, then take off 300-500 calories (about 1,250-2,100 kJ) a day.
 
-### 1. Setting Realistic Goals and Expectations
+**Example:** a 35-year-old woman who is 165 cm, weighs 70 kg and exercises lightly burns about 1,920 calories a day. A good target would be 1,420-1,620.
 
-**Healthy Weight Loss Rate:**
-- **Aggressive**: 1-2 pounds per week (short-term only)
-- **Moderate**: 0.5-1 pound per week (sustainable)
-- **Conservative**: 0.25-0.5 pound per week (very sustainable)
+Use the [TDEE calculator](/calculators/bmr/tdee-calculator/) for your own number, or the [weight loss calculator](/calculators/macro/weight-loss/) to get protein, carbs and fat as well. Both are estimates, so adjust after three or four weeks.
 
-**Timeline Expectations:**
-- **First 2 weeks**: 2-5 pounds (water weight + fat)
-- **Weeks 3-8**: 0.5-1 pound per week consistently
-- **After 8 weeks**: May need diet breaks or refeed days
-- **Long-term**: Expect plateaus and adjust accordingly
+A realistic pace for most people is [around 0.5 kg a week](https://healthify.nz/healthy-living/w/weight-loss/), according to Healthify. Faster isn't always better. When people lost the same total weight, those who [went slower lost more of it as fat](https://pubmed.ncbi.nlm.nih.gov/32576318/).
 
-**Non-Scale Victories to Track:**
-- Energy levels throughout the day
-- Sleep quality improvements
-- Strength gains in the gym
-- Improved mood and mental clarity
-- Better digestion and less bloating
-- Clothes fitting better
-- Body measurements and photos
+## Which Diet Is Best?
 
-### 2. Caloric Deficit: The Foundation
+The one you can keep doing.
 
-**Calculating Your Needs:**
+- **Low-carb or low-fat?** In a [year-long trial of about 600 adults](https://pubmed.ncbi.nlm.nih.gov/29466592/), people lost 6.0 kg on low-carb and 5.3 kg on low-fat. That wasn't a meaningful difference.
+- **Intermittent fasting?** A [review of 99 trials](https://pubmed.ncbi.nlm.nih.gov/40533200/) found most types worked about as well as eating a bit less every day. Alternate-day fasting came out about 1.3 kg ahead, but that lead didn't show up in trials of six months or more.
 
-**Step 1: Base Metabolic Rate (BMR)**
-Mifflin-St Jeor Formula for Women:
-BMR = (10 × weight in kg) + (6.25 × height in cm) - (5 × age) - 161
+Whichever you choose, eat protein at every meal. It helps you keep muscle when you're also lifting.
 
-**Step 2: Total Daily Energy Expenditure (TDEE)**
-BMR × Activity Factor:
-- Sedentary (office job, no exercise): 1.2
-- Lightly active (light exercise 1-3 days/week): 1.375
-- Moderately active (moderate exercise 3-5 days/week): 1.55
-- Very active (hard exercise 6-7 days/week): 1.725
-- Extremely active (physical job + exercise): 1.9
+## Should Women Lift Weights to Lose Weight?
 
-**Step 3: Create Deficit**
-- **Moderate deficit**: TDEE - 20% (most sustainable)
-- **Aggressive deficit**: TDEE - 25-30% (short-term only)
+Yes. When you eat less, you can lose muscle along with fat. A [review of trials in people carrying extra weight](https://pubmed.ncbi.nlm.nih.gov/35191588/) found that programmes combining lifting and dieting cut about 5 kg of fat compared with doing nothing, and people kept nearly all their muscle.
 
-**Example Calculation:**
-30-year-old woman, 160 pounds, 5'6", moderately active:
-- BMR: 1,470 calories
-- TDEE: 1,470 × 1.55 = 2,278 calories
-- 20% deficit: 2,278 - 456 = 1,822 calories for weight loss
+Lifting won't make you bulky by accident. Adding muscle is slow, and it's harder when you're eating less.
 
-### 3. Macronutrient Distribution for Women
+| Day | What to do |
+|---|---|
+| Monday | Full-body strength, 30-40 minutes |
+| Wednesday | Full-body strength, 30-40 minutes |
+| Friday or Saturday | Full-body strength, 30-40 minutes |
+| Other days | A brisk walk, or any activity you like |
 
-**Protein (25-35% of calories):**
-- **Amount**: 0.8-1.2g per pound of body weight
-- **Benefits**: Preserves muscle mass, increases satiety, higher thermic effect
-- **Best sources**: Lean meats, fish, eggs, dairy, legumes, protein powder
-- **Timing**: 20-30g per meal, spread throughout the day
+Our [home workout plan](/articles/effective-home-workouts-get-fit-without-gym/) covers the strength days without equipment.
 
-**Fats (20-35% of calories):**
-- **Amount**: 0.3-0.5g per pound of body weight
-- **Benefits**: Hormone production, vitamin absorption, satiety
-- **Best sources**: Avocados, nuts, seeds, olive oil, fatty fish
-- **Note**: Essential for reproductive hormone production
+You don't need to change your training around your cycle. A [review of 78 studies](https://pubmed.ncbi.nlm.nih.gov/32661839/) found performance might dip very slightly in the first few days of your period, but it varied a lot. Go by how you feel.
 
-**Carbohydrates (30-50% of calories):**
-- **Amount**: Fill remaining calories after protein and fat
-- **Benefits**: Energy for workouts, brain function, fibre
-- **Best sources**: Vegetables, fruits, whole grains, legumes
-- **Timing**: Around workouts for performance and recovery
+## What Changes at Menopause?
 
-### 4. Meal Timing and Frequency
+Your shape often changes more than your weight. A [long-running US study](https://pubmed.ncbi.nlm.nih.gov/30843880/) found that as menopause began, women gained fat about twice as fast as before and started losing muscle. Weight kept rising at the same slow rate, and both changes levelled off about two years after the last period.
 
-**Intermittent Fasting Considerations for Women:**
+So the scales can miss what's happening. Strength training and enough protein matter more at this stage, and a tape measure tells you more than your weight does.
 
-**Potential Benefits:**
-- Simplified meal planning
-- May improve insulin sensitivity
-- Can reduce overall calorie intake
+## When to Talk to Your Doctor First
 
-**Potential Concerns:**
-- May disrupt reproductive hormones if too aggressive
-- Can increase cortisol in some women
-- May trigger disordered eating patterns
-
-**Modified Approach for Women:**
-- **Start conservatively**: 12-14 hour fasting window
-- **Avoid during luteal phase**: If experiencing sleep or mood issues
-- **Break fast with protein**: To stabilise blood sugar
-- **Listen to your body**: Stop if experiencing negative effects
-
-**Alternative: Regular Meal Timing**
-- 3-4 balanced meals per day
-- Consistent timing to regulate hormones
-- Include protein and fibre at each meal
-- Allow for flexibility and social situations
-
-## Exercise Strategies for Female Weight Loss
-
-### 1. Resistance Training: Your Metabolic Powerhouse
-
-**Why Strength Training is Crucial:**
-- **Preserves muscle mass**: Maintains metabolic rate during weight loss
-- **Increases EPOC**: Burns calories for hours after training
-- **Improves body composition**: Creates a "toned" appearance
-- **Bone health**: Prevents osteoporosis, especially important for women
-- **Hormonal benefits**: Can improve insulin sensitivity and mood
-
-**Optimal Training Parameters:**
-- **Frequency**: 3-4 times per week
-- **Rep ranges**: 6-15 reps (mix of strength and hypertrophy)
-- **Progression**: Gradually increase weight, reps, or sets
-- **Compound movements**: Squats, deadlifts, rows, presses
-- **Rest periods**: 60-90 seconds for hypertrophy, 2-3 minutes for strength
-
-**Sample Weekly Split:**
-**Day 1: Upper Body**
-- Bench press or push-ups: 3×8-12
-- Bent-over rows: 3×8-12
-- Overhead press: 3×10-15
-- Lat pulldowns: 3×10-15
-- Bicep curls: 2×12-15
-- Tricep dips: 2×12-15
-
-**Day 2: Lower Body**
-- Squats: 3×8-12
-- Romanian deadlifts: 3×8-12
-- Lunges: 3×10-12 each leg
-- Hip thrusts: 3×12-15
-- Calf raises: 3×15-20
-- Plank: 3×30-60 seconds
-
-**Day 3: Full Body**
-- Deadlifts: 3×5-8
-- Push-ups: 3×8-15
-- Step-ups: 3×10-12 each leg
-- Seated rows: 3×10-12
-- Glute bridges: 3×15-20
-- Russian twists: 3×20-30
-
-### 2. Cardiovascular Exercise: Strategic Implementation
-
-**HIIT (High-Intensity Interval Training):**
-- **Frequency**: 2-3 times per week
-- **Duration**: 15-25 minutes
-- **Benefits**: Time-efficient, improves cardiovascular health, burns calories
-- **Example**: 30 seconds high intensity, 30 seconds rest × 15-20 rounds
-
-**LISS (Low-Intensity Steady State):**
-- **Frequency**: 3-5 times per week
-- **Duration**: 30-60 minutes
-- **Benefits**: Recovery-friendly, fat oxidation, stress relief
-- **Examples**: Walking, cycling, swimming, dancing
-
-**Cardio Guidelines:**
-- **Start conservatively**: 2-3 cardio sessions per week
-- **Progress gradually**: Add 5-10 minutes or 1 additional session weekly
-- **Listen to your body**: Reduce if affecting recovery or mood
-- **Make it enjoyable**: Choose activities you actually like
-
-### 3. Cycle-Based Training
-
-**Follicular Phase Training (Days 1-14):**
-- **Focus**: Higher intensity, progressive overload
-- **Strength training**: Push for personal records
-- **Cardio**: HIIT sessions, challenging workouts
-- **Recovery**: Generally faster, can handle more volume
-
-**Luteal Phase Training (Days 15-28):**
-- **Focus**: Maintenance, recovery, technique
-- **Strength training**: Maintain weights, focus on form
-- **Cardio**: More LISS, gentle movement
-- **Recovery**: Prioritise sleep and stress management
-
-## Nutrition Strategies for Success
-
-### 1. Hunger and Appetite Management
-
-**Satiety Strategies:**
-- **Protein at every meal**: Aim for 20-30g per meal
-- **Fibre-rich foods**: Vegetables, fruits, whole grains, legumes
-- **Healthy fats**: Nuts, seeds, avocados for sustained fullness
-- **Volume eating**: Large portions of low-calorie, nutrient-dense foods
-- **Mindful eating**: Eat slowly, without distractions
-
-**Managing Cravings:**
-- **Plan for treats**: Include small portions of favourite foods
-- **Identify triggers**: Stress, emotions, hormonal fluctuations
-- **Find alternatives**: Healthy swaps that satisfy the craving
-- **Stay hydrated**: Sometimes thirst masquerades as hunger
-- **Get adequate sleep**: Poor sleep increases ghrelin (hunger hormone)
-
-### 2. Dealing with Hormonal Fluctuations
-
-**Managing PMS Cravings:**
-- **Increase magnesium**: Dark chocolate, nuts, seeds, leafy greens
-- **Complex carbohydrates**: Oats, quinoa, sweet potatoes for serotonin
-- **Regular meals**: Prevent blood sugar dips that worsen cravings
-- **Plan indulgences**: Allow small portions of craved foods
-- **Consider supplements**: Magnesium, vitamin B6, omega-3s
-
-**Perimenopause and Menopause Considerations:**
-- **Metabolism slows**: May need to adjust calorie targets
-- **Muscle mass declines**: Prioritise protein and resistance training
-- **Fat distribution changes**: More abdominal fat storage
-- **Sleep disruption**: Prioritise sleep hygiene and stress management
-- **Bone health**: Ensure adequate calcium and vitamin D
-
-### 3. Practical Meal Planning
-
-**Weekly Prep Strategy:**
-- **Sunday prep**: Cook proteins, chop vegetables, prepare snacks
-- **Batch cooking**: Make large portions of stews, soups, grain bowls
-- **Emergency foods**: Keep quick, healthy options available
-- **Flexible framework**: Plan structure but allow for substitutions
-
-**Sample Day of Eating (1,800 calories):**
-
-**Breakfast (400 calories):**
-- 2 eggs scrambled with spinach
-- 1 slice whole grain toast
-- 1/2 avocado
-- 1 cup berries
-
-**Lunch (450 calories):**
-- Large salad with mixed greens
-- 120g grilled chicken
-- 1/4 cup quinoa
-- 2 tbsp olive oil dressing
-- 1 medium apple
-
-**Snack (200 calories):**
-- Greek yogurt with berries
-- 1 tbsp almond butter
-
-**Dinner (500 calories):**
-- 120g baked salmon
-- Roasted vegetables (broccoli, carrots, bell peppers)
-- 1/2 cup brown rice
-- Side salad with lemon dressing
-
-**Evening Snack (250 calories):**
-- Protein smoothie with banana
-
-### 4. Hydration and Micronutrients
-
-**Hydration Goals:**
-- **Minimum**: 8 glasses (2 litres) per day
-- **Active women**: 10-12 glasses per day
-- **Signs of adequate hydration**: Pale yellow urine, good energy levels
-
-**Key Micronutrients for Women:**
-- **Iron**: Prevent anaemia, support energy levels
-- **Calcium**: Bone health, muscle function
-- **Vitamin D**: Bone health, immune function, mood
-- **Folate**: Reproductive health, energy metabolism
-- **Magnesium**: Muscle function, sleep, PMS symptoms
-- **Omega-3s**: Inflammation, brain health, hormone production
-
-## Overcoming Common Weight Loss Challenges
-
-### 1. Plateaus and Metabolic Adaptation
-
-**Why Plateaus Happen:**
-- **Metabolic adaptation**: Body adjusts to lower calorie intake
-- **Water weight fluctuations**: Mask true fat loss
-- **Measurement errors**: Inconsistent tracking
-- **Changed activity levels**: Reduced non-exercise activity
-
-**Breaking Through Plateaus:**
-- **Diet breaks**: 1-2 weeks at maintenance calories
-- **Refeed days**: Higher carb days once weekly
-- **Change training**: New exercises, rep ranges, or activities
-- **Re-evaluate intake**: Check for portion creep or missed calories
-- **Be patient**: True plateaus take 3-4 weeks to confirm
-
-### 2. Social and Emotional Challenges
-
-**Dealing with Social Pressure:**
-- **Communicate boundaries**: Let friends and family know your goals
-- **Plan ahead**: Research restaurant menus, bring healthy dishes to events
-- **Practice responses**: Have polite ways to decline food offers
-- **Find support**: Connect with like-minded individuals
-- **Focus on enjoyment**: Participate in social activities beyond food
-
-**Managing Emotional Eating:**
-- **Identify triggers**: Stress, boredom, emotions, habits
-- **Find alternatives**: Exercise, journaling, calling a friend
-- **Practice self-compassion**: One slip doesn't ruin everything
-- **Address root causes**: Consider therapy for deeper emotional issues
-- **Mindfulness techniques**: Meditation, deep breathing, body awareness
-
-### 3. Stress and Sleep Management
-
-**Stress Reduction Strategies:**
-- **Regular exercise**: Natural stress reliever and mood booster
-- **Meditation**: Even 5-10 minutes daily can help
-- **Time management**: Prioritise tasks and delegate when possible
-- **Boundaries**: Learn to say no to excessive commitments
-- **Professional help**: Therapy for chronic stress or anxiety
-
-**Sleep Optimisation:**
-- **Consistent schedule**: Same bedtime and wake time daily
-- **Screen curfew**: No devices 1 hour before bed
-- **Cool, dark room**: Optimal sleep environment
-- **Relaxation routine**: Reading, gentle stretching, herbal tea
-- **Limit caffeine**: No caffeine after 2 PM if sensitive
-
-## Supplements for Female Weight Loss
-
-### Evidence-Based Options
-
-**Protein Powder:**
-- **Benefits**: Convenient protein source, supports muscle mass
-- **Dose**: 20-30g per serving as needed
-- **Best time**: Post-workout or between meals
-
-**Omega-3 Fatty Acids:**
-- **Benefits**: Reduces inflammation, supports hormone production
-- **Dose**: 1-2g combined EPA/DHA daily
-- **Source**: Fish oil or algae-based for vegetarians
-
-**Vitamin D:**
-- **Benefits**: Bone health, immune function, mood
-- **Dose**: 1000-2000 IU daily (test levels first)
-- **Note**: Many women are deficient, especially in winter
-
-**Magnesium:**
-- **Benefits**: Muscle function, sleep, PMS symptom relief
-- **Dose**: 200-400mg daily
-- **Forms**: Glycinate or citrate for better absorption
-
-**Iron (if deficient):**
-- **Benefits**: Prevents anaemia, improves energy
-- **Dose**: As recommended by healthcare provider
-- **Note**: Test levels before supplementing
-
-### Supplements to Approach with Caution
-
-**Fat Burners:**
-- Often contain stimulants that can disrupt sleep and hormones
-- Minimal evidence for long-term effectiveness
-- Can create dependence and tolerance
-
-**Appetite Suppressants:**
-- May mask important hunger cues
-- Can lead to undereating
-- Often contain unregulated ingredients
-
-**Detox Products:**
-- Your liver and kidneys naturally detox your body
-- Often just expensive diuretics causing water loss
-- Can disrupt electrolyte balance
-
-## Creating Your Personalised Plan
-
-### Phase 1: Foundation (Weeks 1-4)
-
-**Goals:**
-- Establish consistent eating patterns
-- Begin resistance training
-- Track baseline measurements
-
-**Nutrition:**
-- Calculate calorie and macro targets
-- Plan 3-4 balanced meals daily
-- Track food intake to establish awareness
-- Focus on whole, minimally processed foods
-
-**Exercise:**
-- 3 resistance training sessions per week
-- 2-3 cardio sessions (start conservatively)
-- Daily walks or gentle movement
-- Focus on learning proper form
-
-**Lifestyle:**
-- Establish sleep routine
-- Practice stress management techniques
-- Plan meals and snacks in advance
-- Take baseline photos and measurements
-
-### Phase 2: Progression (Weeks 5-12)
-
-**Goals:**
-- Refine nutrition strategies
-- Increase training intensity
-- Develop sustainable habits
-
-**Nutrition:**
-- Adjust calories based on progress
-- Experiment with meal timing
-- Address any nutrient deficiencies
-- Plan for social situations
-
-**Exercise:**
-- Progress weights and intensity
-- Add variety to prevent boredom
-- Listen to body's recovery needs
-- Consider cycle-based training
-
-**Lifestyle:**
-- Refine sleep and stress management
-- Build support network
-- Develop non-food coping strategies
-- Regular progress photos and measurements
-
-### Phase 3: Optimisation (Weeks 13-24)
-
-**Goals:**
-- Fine-tune approach
-- Prepare for maintenance
-- Build long-term habits
-
-**Strategies:**
-- Implement diet breaks as needed
-- Focus on body composition over scale weight
-- Develop maintenance strategies
-- Plan for potential challenges
-
-## Maintenance and Long-Term Success
-
-### Transitioning to Maintenance
-
-**Gradual Calorie Increase:**
-- Add 50-100 calories weekly until at maintenance
-- Monitor weight and energy levels
-- Adjust based on activity and goals
-- Focus on nutrient density
-
-**Continued Monitoring:**
-- Weekly weigh-ins (same time/conditions)
-- Monthly photos and measurements
-- Quarterly fitness assessments
-- Annual blood work and health checks
-
-### Building Lasting Habits
-
-**Sustainable Practices:**
-- **80/20 rule**: Nutritious choices 80% of the time
-- **Flexible framework**: Structure with room for life
-- **Regular movement**: Find activities you enjoy
-- **Self-compassion**: Progress isn't always linear
-- **Continuous learning**: Stay informed about health and fitness
-
-**Warning Signs to Address:**
-- Obsessive food thoughts or behaviours
-- Extreme restriction or binge cycles
-- Loss of menstrual cycle
-- Chronic fatigue or mood changes
-- Social isolation due to diet rules
-
-## Special Considerations
-
-### Pregnancy and Postpartum
-
-**During Pregnancy:**
-- Focus on nutrition quality over restriction
-- Maintain appropriate weight gain as advised by healthcare provider
-- Continue safe exercise with modifications
-- Prioritise prenatal vitamins and adequate calories
-
-**Postpartum:**
-- Allow 6-8 weeks for initial recovery
-- Breastfeeding requires additional 300-500 calories
-- Focus on nutrient-dense foods for energy
-- Gradual return to exercise with professional guidance
-
-### PCOS and Metabolic Conditions
-
-**PCOS Considerations:**
-- May benefit from lower carbohydrate approach
-- Insulin sensitivity can be impaired
-- Strength training particularly beneficial
-- Work with healthcare provider for comprehensive management
-
-**Thyroid Conditions:**
-- Medication management is crucial
-- May need higher protein intake
-- Regular monitoring of levels
-- Fatigue may affect exercise capacity
-
-## Conclusion: Your Journey to Sustainable Weight Loss
-
-Successful weight loss for women requires understanding and working with your unique physiology rather than against it. By addressing hormonal fluctuations, prioritising strength training, and developing sustainable habits, you can achieve lasting results while maintaining your health and wellbeing.
-
-**Key Principles for Success:**
-
-1. **Create a moderate caloric deficit** while preserving muscle mass
-2. **Prioritise protein and strength training** to maintain metabolic rate
-3. **Work with your cycle** rather than fighting against it
-4. **Focus on habits and behaviours** over quick fixes
-5. **Address stress and sleep** as weight loss factors
-6. **Be patient and compassionate** with yourself throughout the process
-7. **Seek professional support** when needed
-
-Remember, the goal isn't just to lose weight—it's to build a healthier, stronger, more confident version of yourself that lasts a lifetime.
+- **You're pregnant or breastfeeding.** Don't start a weight loss diet without advice from your midwife or doctor.
+- **You've had an eating disorder**, or counting calories makes you anxious.
+- **Your periods have stopped or become irregular.** Eating too little is one possible cause.
+- **You have PCOS, a thyroid condition or diabetes**, or you take regular medicine.
+- **You've stuck to a plan for two or three months** and nothing has changed.
 
 ## TLDR
 
-• **Create moderate 20% caloric deficit**: Use BMR × activity factor, then subtract 20% for sustainable 0.5-1lb weekly loss
-• **Prioritize protein (25-35% of calories)**: 0.8-1.2g per pound body weight to preserve muscle and increase satiety
-• **Strength training 3-4x per week**: Essential for maintaining metabolism and creating "toned" appearance during weight loss
-• **Work with your menstrual cycle**: Expect 1-5lb fluctuations throughout cycle - focus on 4-6 week trends, not daily scale changes
-• **Address sleep and stress**: Poor sleep increases hunger hormones, while chronic stress elevates cortisol and promotes fat storage
+• **Aim for 300-500 calories a day below what you burn**: About 0.5 kg a week is realistic
+• **Compare the same week of each cycle**: Your period can add about 0.5 kg of water
+• **Pick any diet you can stick to**: Low-carb, low-fat and fasting give similar results
+• **Lift weights two or three times a week**: It helps you lose fat and keep muscle
+• **Around menopause, measure your waist**: Your shape can change when your weight doesn't
+
+## Conclusion
+
+Work out your number, lift twice this week, and write down your weight and waist. Check again at the same point in your next cycle. For the most common diet myths, read [7 fat loss lies](/articles/7-fat-loss-lies-keeping-you-overweight-science-backed-truth/).
     `,
-    tags: ["weight loss", "women's health", "hormones", "sustainable diet"],
+    tags: ["weight loss", "women's health", "menopause", "strength training"],
     featured: true,
-    metaTitle: "Weight Loss for Women | Science-Based Sustainable Approach",
-    metaDescription: "Master female-specific weight loss with hormone-friendly strategies. Sustainable methods that work with your body for lasting results."
+    metaDescription: "How your period affects the scales, how much to eat, which diets work, why lifting helps, and what changes at menopause."
   },
   {
     id: 7,
