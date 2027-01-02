@@ -10,6 +10,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `npm run build` - production build; the main verification step. Its route table lists the prerendered articles and calculator variants.
 - `npm start` - serve the production build
 - `npm run check:planner` - builds a workout plan for every combination of answers and fails if one breaks a rule. Run it after any change to the planner.
+- `npm run check:prices` - tests the supplement price page and its daily updater. Run it after any change to either.
+
+`.github/workflows/update-prices.yml` runs `scripts/update-prices.mjs` every morning and pushes new prices straight to `main`. It only checks shops marked `auto` in `src/data/supplementPrices.js`. Do not turn a shop on, or disguise the request, if the shop refuses automated checks. Prices older than 30 days are hidden, so the other shops need checking by hand before then.
 
 There is no other test suite. Verify with a build plus a manual check in the browser.
 

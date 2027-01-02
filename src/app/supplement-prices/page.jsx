@@ -1,12 +1,15 @@
 import Link from 'next/link';
 import PageHeader from '../../components/PageHeader';
 import SEO, { FAQPageSchema } from '../../components/SEO';
-import { pricesChecked, products, rankOffers } from '../../data/supplementPrices';
+import { cheapCreatine, groups, MAX_AGE_DAYS, rankOffers, shops } from '../../data/supplementPrices';
 
 const url = 'https://www.6pack.co.nz/supplement-prices/';
-const title = 'Supplement Prices NZ: Cheapest Protein and Creatine';
+const title = 'Supplement Prices NZ: Compare Protein and Creatine';
 const description =
-  'Compare NZ prices for Optimum Nutrition and Musashi protein and creatine, including delivery and the real cost per 25g of protein or 5g of creatine.';
+  'Compare NZ prices for popular protein, creatine and pre-workout, including delivery and the real cost per 25g of protein, 5g of creatine or serve.';
+
+// Rebuild the page daily so old prices drop off even if the price job stops running.
+export const revalidate = 86400;
 
 export const metadata = {
   title,
@@ -24,9 +27,8 @@ export const metadata = {
   twitter: { card: 'summary_large_image', title, description, images: ['/og-image.jpg'] },
 };
 
-const checked = new Date(`${pricesChecked}T12:00:00Z`).toLocaleDateString('en-NZ', {
-  day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
-});
+const day = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-NZ', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+const autoShops = Object.values(shops).filter((s) => s.auto).map((s) => s.name).join(' and ');
 const money = (n) => `$${n.toFixed(2)}`;
 
 const faqs = [
@@ -37,7 +39,7 @@ const faqs = [
   },
   {
     question: 'How often are the prices updated?',
-    answer: `We check them by hand, and the last check was ${checked}. Shops change prices often, so confirm the price before you pay.`,
+    answer: `${autoShops} prices are checked automatically every day. We check the other shops by hand, and every price shows the date we last checked it. We remove any price we haven’t checked for ${MAX_AGE_DAYS} days. Shops change prices often, so confirm the price before you pay.`,
   },
   {
     question: 'Is expensive creatine better than cheap creatine?',
@@ -47,7 +49,7 @@ const faqs = [
   {
     question: 'Why is my favourite shop missing?',
     answer:
-      'This first version covers five shops. Some websites were offline when we checked, including Chemist Warehouse, and some shops’ terms limit how their information can be used.',
+      'We cover six shops so far. Chemist Warehouse’s website was offline when we built this page, and some shops’ terms limit how their information can be used.',
   },
 ];
 
@@ -56,6 +58,7 @@ const td = 'py-3 pr-4 align-top';
 
 function OfferTable({ product, size }) {
   const { rows, margin } = rankOffers(size, product.dose);
+  const notes = rows.filter((row) => row.note);
   return (
     <section className="mt-8">
       <h3 className="text-xl font-extrabold">{size.size}</h3>
@@ -74,6 +77,7 @@ function OfferTable({ product, size }) {
               <tr key={row.shop} className="border-b border-gray-200">
                 <th scope="row" className={`${td} font-medium`}>
                   <a href={row.url} target="_blank" rel="nofollow noopener noreferrer" data-cta={`price_${row.shop}`} className="link">{row.name}</a>
+                  <span className="block text-sm font-normal text-gray-600">{day(row.checked)}</span>
                 </th>
                 <td className={td}>{money(row.price)}</td>
                 <td className={td}>{row.delivery === null ? 'Fee not published' : money(row.total)}</td>
@@ -90,15 +94,24 @@ function OfferTable({ product, size }) {
           {rows[0].name} is cheapest as long as delivery costs less than {money(margin)}.
         </p>
       )}
-      {size.note && <p className="mt-3 text-gray-700">{size.note}</p>}
+      {notes.map((row) => <p key={row.shop} className="mt-3 text-gray-700">{row.note}</p>)}
     </section>
   );
 }
 
 export default function SupplementPricesPage() {
-  const summary = products.flatMap((product) =>
-    product.sizes.map((size) => ({ product, size, best: rankOffers(size, product.dose).best }))
-  );
+  // A comparison needs at least two shops.
+  const sections = groups
+    .map((group) => ({
+      ...group,
+      products: group.products
+        .map((product) => ({ ...product, sizes: product.sizes.filter((size) => rankOffers(size, product.dose).rows.length > 1) }))
+        .filter((product) => product.sizes.length > 0),
+    }))
+    .filter((group) => group.products.length > 0);
+  const cheap = cheapCreatine
+    .map((item) => ({ ...item, best: rankOffers(item, item.dose).best }))
+    .filter((item) => item.best);
 
   return (
     <>
@@ -113,67 +126,75 @@ export default function SupplementPricesPage() {
 
       <PageHeader
         title="Supplement prices in NZ"
-        intro="Where to buy popular protein and creatine for less. We rank shops by the delivered price, then show what you pay for the protein or creatine itself."
+        intro="Where to buy popular protein, creatine and pre-workout for less. We rank shops by the delivered price, then show what you really pay per serve."
       />
 
       <div className="wrap pb-20">
         <div className="max-w-3xl">
-          <p className="text-lg font-bold">Prices checked {checked}. No shop paid to be here.</p>
+          <p className="text-lg font-bold">{autoShops} prices update daily. The rest are checked by hand, with the date beside each one. No shop paid to be here.</p>
 
           <h2 className="display mt-10 text-4xl sm:text-5xl">Best prices at a glance</h2>
-          <div className="mt-4 overflow-x-auto" tabIndex={0} role="region" aria-label="Best prices at a glance">
-            <table className="w-full text-left">
-              <thead>
-                <tr className="border-b-2 border-ink">
-                  <th scope="col" className={th}>Product</th>
-                  <th scope="col" className={th}>Cheapest shop</th>
-                  <th scope="col" className={th}>Cost</th>
-                </tr>
-              </thead>
-              <tbody>
-                {summary.map(({ product, size, best }) => (
-                  <tr key={product.id + size.size} className="border-b border-gray-200">
-                    <th scope="row" className={`${td} font-medium`}>
-                      <a href={`#${product.id}`} className="link">{product.name}</a>, {size.size}
-                    </th>
-                    <td className={td}>
-                      {best.name}, {money(best.total)}{best.delivery === null && ' plus delivery'}
-                    </td>
-                    <td className={td}><strong>{money(best.perDose)}</strong> per {product.unit}</td>
+          {sections.map((group) => (
+            <div key={group.title} className="mt-6 overflow-x-auto" tabIndex={0} role="region" aria-label={`Best ${group.title.toLowerCase()} prices`}>
+              <table className="w-full table-fixed text-left">
+                <thead>
+                  <tr className="border-b-2 border-ink">
+                    <th scope="col" className={`${th} w-2/5`}>{group.title}</th>
+                    <th scope="col" className={th}>Cheapest shop</th>
+                    <th scope="col" className={th}>Cost</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+                </thead>
+                <tbody>
+                  {group.products.flatMap((product) => product.sizes.map((size) => {
+                    const { best } = rankOffers(size, product.dose);
+                    return (
+                      <tr key={size.id} className="border-b border-gray-200">
+                        <th scope="row" className={`${td} font-medium`}>
+                          <a href={`#${product.id}`} className="link">{product.name}</a>, {size.size}
+                        </th>
+                        <td className={td}>{best.name}, {money(best.total)}{best.delivery === null && ' plus delivery'}</td>
+                        <td className={td}><strong>{money(best.perDose)}</strong> per {product.unit}</td>
+                      </tr>
+                    );
+                  }))}
+                </tbody>
+              </table>
+            </div>
+          ))}
 
-          <h2 className="display mt-14 text-4xl sm:text-5xl">Cheapest creatine we found</h2>
-          <p className="mt-4 text-lg leading-relaxed text-gray-700">
-            You don’t need a big brand for creatine. Two plain monohydrate powders
-            at <a href="https://xplosiv.nz/growth-recovery/creatine.html" target="_blank" rel="nofollow noopener noreferrer" data-cta="price_xplosiv" className="link">Xplosiv</a> cost
-            far less per serve than the tubs below, even with $3.99 delivery:
-          </p>
-          <ul className="mt-4 list-disc space-y-2 pl-6 text-lg text-gray-700">
-            <li><strong className="text-ink">Xplosiv Creatine Monohydrate 5lb:</strong> $75.94 delivered, or about 17 cents per 5g. It holds 454 serves, which is 15 months for one person, so check the best before date.</li>
-            <li><strong className="text-ink">NoWhey Creatine Monohydrate 1kg:</strong> $43.95 delivered, or about 22 cents per 5g.</li>
-          </ul>
+          {cheap.length > 0 && (
+            <>
+              <h2 className="display mt-14 text-4xl sm:text-5xl">Shop-brand creatine costs less</h2>
+              <p className="mt-4 text-lg leading-relaxed text-gray-700">
+                You don’t need a big brand for creatine. These are plain monohydrate too, and the prices include delivery:
+              </p>
+              <ul className="mt-4 list-disc space-y-2 pl-6 text-lg text-gray-700">
+                {cheap.map(({ id, name, note, best }) => (
+                  <li key={id}>
+                    <a href={best.url} target="_blank" rel="nofollow noopener noreferrer" data-cta={`price_${best.shop}`} className="link font-bold">{name}</a>: {money(best.total)} from {best.name}, or {Math.round(best.perDose * 100)} cents per 5g. {note}
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
           <p className="mt-4 text-lg leading-relaxed text-gray-700">
             The <a href="https://link.springer.com/article/10.1186/s12970-017-0173-z" target="_blank" rel="noopener noreferrer" className="link">International Society of Sports Nutrition</a> calls
-            monohydrate the most studied and effective form of creatine. We haven’t tested either powder.
+            monohydrate the most studied and effective form of creatine. We haven’t tested any of these powders.
           </p>
 
-          {products.map((product) => (
+          {sections.flatMap((group) => group.products).map((product) => (
             <section key={product.id} id={product.id} className="mt-14 scroll-mt-24">
               <h2 className="display text-4xl sm:text-5xl">{product.name}</h2>
               <p className="mt-3 text-lg text-gray-700">{product.about}</p>
-              {product.sizes.map((size) => <OfferTable key={size.size} product={product} size={size} />)}
+              {product.sizes.map((size) => <OfferTable key={size.id} product={product} size={size} />)}
             </section>
           ))}
 
           <h2 className="display mt-14 text-4xl sm:text-5xl">How we compare</h2>
           <ul className="mt-4 list-disc space-y-2 pl-6 text-lg text-gray-700">
             <li><strong className="text-ink">Delivery counts.</strong> We add each shop’s standard fee for one tub. Rural delivery can cost more, and some shops let you collect for free.</li>
-            <li><strong className="text-ink">Unpublished fees.</strong> Mighty Ape shows delivery at checkout, and Payless doesn’t publish its fee for orders under $100. We allow $5 when ranking them, the highest flat fee the other shops charge.</li>
-            <li><strong className="text-ink">Protein, not powder.</strong> We divide the price by the protein on the label. Other flavours can differ slightly.</li>
+            <li><strong className="text-ink">Unpublished fees.</strong> Mighty Ape shows delivery at checkout, and Payless Supplements doesn’t publish its fee for orders under $100. We allow $5 when ranking them, the highest flat fee the other shops charge.</li>
+            <li><strong className="text-ink">Protein, not powder.</strong> We divide the price by the protein on the label. Other flavours can differ slightly. Pre-workouts are priced per serve, and each has different ingredients, so compare shops and not brands.</li>
             <li><strong className="text-ink">In date and open to everyone.</strong> We leave out members-only prices, sold-out tubs and anything past its best before date.</li>
           </ul>
           <p className="mt-4 text-lg leading-relaxed text-gray-700">

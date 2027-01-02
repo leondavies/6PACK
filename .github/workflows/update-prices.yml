@@ -1,0 +1,49 @@
+name: Update supplement prices
+
+# Every morning in New Zealand (18:17 UTC). Can also be run by hand from the Actions tab.
+on:
+  schedule:
+    - cron: '17 18 * * *'
+  workflow_dispatch:
+  # Trial run when the updater itself changes. Does not publish.
+  pull_request:
+    paths:
+      - scripts/update-prices.mjs
+      - .github/workflows/update-prices.yml
+
+permissions:
+  contents: write
+
+concurrency: update-prices
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.sha || 'main' }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - id: prices
+        run: node scripts/update-prices.mjs
+      - run: node scripts/check-prices.mjs
+      # Never publish prices that break the site.
+      - run: npm ci
+      - run: npm run build
+      - name: Publish
+        if: github.event_name != 'pull_request'
+        run: |
+          git add src/data/supplementOffers.json
+          git diff --cached --quiet && echo "Nothing new" && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update supplement prices"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      # Fails after publishing the good prices, so GitHub emails about the rest.
+      - if: steps.prices.outputs.problems != '0'
+        run: echo "Some prices need a look. See the warnings on this run." && exit 1
