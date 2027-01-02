@@ -35,7 +35,9 @@ export default function WorkoutClient({ workout, params }) {
   const [level, setLevel] = useState("beginner");
   const [location, setLocation] = useState("home");
 
-  const session = workout.workouts[level]?.[location];
+  // Keep all six in the HTML so search engines can read them, and show the chosen one.
+  const sessions = levels.flatMap(([l]) => locations.map(([place]) => ({ key: `${l}-${place}`, ...workout.workouts[l]?.[place] })))
+    .filter((s) => s.exercises);
 
   return (
     <div className="wrap">
@@ -44,8 +46,8 @@ export default function WorkoutClient({ workout, params }) {
         <Choice label="Your level" options={levels} value={level} onChange={setLevel} />
       </div>
 
-      {session && (
-        <section className="mt-10">
+      {sessions.map((session) => (
+        <section key={session.key} hidden={session.key !== `${level}-${location}`} className="mt-10">
           <h2 className="section-title">{session.title}</h2>
           <p className="mt-2 text-lg text-gray-700">
             {session.exercises.length} exercises, {session.duration.replace("-", "–")}
@@ -73,7 +75,7 @@ export default function WorkoutClient({ workout, params }) {
             ))}
           </ol>
         </section>
-      )}
+      ))}
 
       <section className="mt-12 grid gap-8 md:grid-cols-2 md:gap-14">
         <div>

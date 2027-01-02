@@ -930,6 +930,24 @@ const workoutData = {
   }
 };
 
+const keepGoing = {
+  chest: [
+    { href: '/articles/push-up-mistakes-how-to-fix/', label: 'Push-up form', text: 'five common mistakes and how to fix them.' },
+    { href: '/calculators/one-rep-max/bench-press/', label: 'Bench press calculator', text: 'estimate your max and pick working weights.' },
+    { href: '/workouts/legs/', label: 'Leg workouts', text: 'train these on a different day.' },
+  ],
+  legs: [
+    { href: '/articles/deadlift-mastery-perfect-form-avoid-mistakes/', label: 'Deadlift form', text: 'set up and lift safely.' },
+    { href: '/articles/injury-prevention-keep-body-strong-resilient/', label: 'Avoiding injuries', text: 'how fast to build up, and how to warm up.' },
+    { href: '/workouts/chest/', label: 'Chest workouts', text: 'train these on a different day.' },
+  ],
+  core: [
+    { href: '/calculators/body-fat/navy-method/', label: 'Navy body fat calculator', text: 'estimate your body fat with a tape measure.' },
+    { href: '/articles/effective-home-workouts-get-fit-without-gym/', label: 'Home workout plan', text: 'a full-body plan for three days a week.' },
+    { href: '/workouts/legs/', label: 'Leg workouts', text: 'squats and lunges work your core too.' },
+  ],
+};
+
 export async function generateStaticParams() {
   return [
     { slug: 'chest' },
@@ -1012,11 +1030,9 @@ export default async function WorkoutPage(props) {
                 "url": "https://www.6pack.co.nz/og-image.jpg"
               }
             },
-            "datePublished": "2024-01-15",
-            "dateModified": "2024-01-15",
             "mainEntityOfPage": {
               "@type": "WebPage",
-              "@id": `https://www.6pack.co.nz/workouts/${params.slug}`
+              "@id": `https://www.6pack.co.nz/workouts/${params.slug}/`
             },
             "articleSection": "Fitness",
             "keywords": `${params.slug} workout, ${params.slug} exercises, bodyweight training`
@@ -1048,7 +1064,7 @@ export default async function WorkoutPage(props) {
                 "@type": "ListItem",
                 "position": 3,
                 "name": workout.title,
-                "item": `https://www.6pack.co.nz/workouts/${params.slug}`
+                "item": `https://www.6pack.co.nz/workouts/${params.slug}/`
               }
             ]
           }),
@@ -1057,6 +1073,15 @@ export default async function WorkoutPage(props) {
 
       <PageHeader title={workout.title} intro={workout.description} back={{ href: '/workouts/', label: 'All workouts' }} />
       <WorkoutClient workout={workout} params={params} />
+
+      <div className="wrap mt-12">
+        <h2 className="text-2xl font-extrabold">Keep going</h2>
+        <ul className="mt-2 list-disc space-y-2 pl-6 text-gray-700">
+          {keepGoing[params.slug].map(({ href, label, text }) => (
+            <li key={href}><Link href={href} className="link">{label}</Link>: {text}</li>
+          ))}
+        </ul>
+      </div>
 
       <div className="wrap pb-10">
         <RelatedTools category={params.slug === 'core' ? 'Weight Loss' : 'Muscle Building'} />

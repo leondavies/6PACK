@@ -175,7 +175,7 @@ export default function SixPackGuidePage() {
               rows={bodyFat.map((r) => [r.look, r.men, r.women])}
             />
             <p>
-              Find your starting point with the <A href="/calculators/body-fat/">body fat calculator</A>. You only need
+              Find your starting point with the <A href="/calculators/body-fat/">body fat calculator</A>, or use the <A href="/calculators/body-fat/navy-method/">Navy tape-measure method</A>. You only need
               a tape measure. Home methods can be out by a few percentage points, so use the same method each time and
               watch the trend.
             </p>
