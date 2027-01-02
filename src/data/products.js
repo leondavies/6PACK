@@ -5270,7 +5270,7 @@ On the evidence we could find, yes. NZProtein ships from a warehouse in Ōtāhuh
 - **Heavy metals:** arsenic, cadmium and lead were all below the level the lab could measure.
 - **Banned substances:** a [HASTA screen from August 2024](https://admin.nzprotein.co.nz/img/test-reports/HASTA%20sports%20supplements%20test%20Aug24.JPG) found none in four samples, including the whey.
 
-There are limits. Carbs and sodium in the Eurofins sample came back higher than the Gourmet Vanilla label. NZProtein also says it tests from time to time, not every batch. If you could be drug-tested, choose a product where every batch is checked.
+There are limits. Carbs and sodium in the Eurofins sample came back higher than the Gourmet Vanilla label. NZProtein also says it tests from time to time, not every batch. If you could be drug-tested, choose [a protein where every batch is checked](/supplement-prices/tested-protein/).
 
 ## Why Protein Powder Costs So Much Right Now
 

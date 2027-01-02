@@ -136,6 +136,7 @@ export default function SupplementPricesPage() {
           <h2 className="display mt-10 text-4xl sm:text-5xl">Best prices at a glance</h2>
           <p className="mt-4 text-lg text-gray-700">
             For more brands, see our full lists of <Link href="/supplement-prices/whey-protein/" data-cta="prices_whey" className="link">whey protein</Link> and <Link href="/supplement-prices/creatine/" data-cta="prices_creatine_top" className="link">creatine</Link>, ranked by cost.
+            If you play drug-tested sport, start with <Link href="/supplement-prices/tested-protein/" data-cta="prices_tested" className="link">tested protein powders</Link>.
           </p>
           {sections.map((group) => (
             <div key={group.title} className="mt-6 overflow-x-auto" tabIndex={0} role="region" aria-label={`Best ${group.title.toLowerCase()} prices`}>

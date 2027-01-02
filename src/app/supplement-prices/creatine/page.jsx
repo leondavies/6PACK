@@ -120,6 +120,7 @@ export default function CreatinePricesPage() {
           <PriceRanking tubs={tubs} cta="creatine" heading="Creatine" per="5g" format={cents} />
           <p className={p}>
             Want to see what each shop charges for Optimum Nutrition or Musashi creatine? See the <Link href="/supplement-prices/#optimum-creatine" data-cta="creatine_all_prices" className="link">full price comparison</Link>.
+            Buying protein too? We also rank <Link href="/supplement-prices/whey-protein/" data-cta="creatine_whey" className="link">whey protein by cost</Link>.
           </p>
 
           <h2 className={h2}>Compare grams, not serves</h2>
