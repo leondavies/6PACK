@@ -1,5 +1,5 @@
 import { articles } from '../data/products';
-import { pricesChecked } from '../data/supplementPrices';
+import { lastChecked } from '../data/supplementPrices';
 import { getAllLandingPageParams } from '../data/calculatorLandingPages';
 
 export default function sitemap() {
@@ -66,7 +66,7 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/supplement-prices/`,
-      lastModified: new Date(pricesChecked),
+      lastModified: new Date(lastChecked),
       changeFrequency: 'weekly',
       priority: 0.9,
     },

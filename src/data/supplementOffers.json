@@ -1,0 +1,415 @@
+{
+  "optimum-whey-2270": [
+    {
+      "shop": "mightyApe",
+      "price": 153,
+      "checked": "2027-01-02",
+      "url": "https://www.mightyape.co.nz/mn/buy/mighty-ape-optimum-nutrition-gold-standard-100-whey-double-rich-chocolate-227kg-21513026/",
+      "note": "The Mighty Ape price is for Double Rich Chocolate, without a membership."
+    },
+    {
+      "shop": "payless",
+      "price": 169.95,
+      "checked": "2027-01-02",
+      "url": "https://paylesssupplements.co.nz/products/optimum-nutrition-100-whey-5lb"
+    },
+    {
+      "shop": "xplosiv",
+      "price": 179.95,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/optimum-nutrition-gold-standard-whey-100-5lb.html"
+    },
+    {
+      "shop": "sportsfuel",
+      "price": 199.94,
+      "checked": "2027-01-02",
+      "url": "https://www.sportsfuel.co.nz/products/optimum-gold-standard-100-whey-protein"
+    },
+    {
+      "shop": "nzMuscle",
+      "price": 199.95,
+      "checked": "2027-01-02",
+      "url": "https://nzmuscle.co.nz/products/optimum-nutrition-gold-standard-100-whey-protein"
+    }
+  ],
+  "optimum-whey-907": [
+    {
+      "shop": "payless",
+      "price": 84.95,
+      "checked": "2027-01-02",
+      "url": "https://paylesssupplements.co.nz/products/optimum-nutrition-100-whey-protein-2lb"
+    },
+    {
+      "shop": "xplosiv",
+      "price": 98.95,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/optimum-nutrition-100-gold-standard-whey-2lb.html"
+    },
+    {
+      "shop": "nzMuscle",
+      "price": 99.95,
+      "checked": "2027-01-02",
+      "url": "https://nzmuscle.co.nz/products/optimum-nutrition-gold-standard-100-whey-protein",
+      "note": "Some flavours cost $109.95 at NZ Muscle, including Double Rich Chocolate."
+    },
+    {
+      "shop": "sportsfuel",
+      "price": 109.94,
+      "checked": "2027-01-02",
+      "url": "https://www.sportsfuel.co.nz/products/optimum-gold-standard-100-whey-protein"
+    }
+  ],
+  "musashi-whey-2000": [
+    {
+      "shop": "payless",
+      "price": 139.95,
+      "checked": "2027-01-02",
+      "url": "https://paylesssupplements.co.nz/products/musashi-100-whey"
+    },
+    {
+      "shop": "xplosiv",
+      "price": 143.95,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/musashi-100-whey-2kg.html"
+    },
+    {
+      "shop": "sportsfuel",
+      "price": 149.94,
+      "checked": "2027-01-02",
+      "url": "https://www.sportsfuel.co.nz/products/musashi-100-whey-900g"
+    },
+    {
+      "shop": "nzMuscle",
+      "price": 149.95,
+      "checked": "2027-01-02",
+      "url": "https://nzmuscle.co.nz/products/musashi-100-whey-protein"
+    }
+  ],
+  "musashi-whey-900": [
+    {
+      "shop": "payless",
+      "price": 64.95,
+      "checked": "2027-01-02",
+      "url": "https://paylesssupplements.co.nz/products/musashi-100-whey"
+    },
+    {
+      "shop": "nzMuscle",
+      "price": 69.95,
+      "checked": "2027-01-02",
+      "url": "https://nzmuscle.co.nz/products/musashi-100-whey-protein"
+    },
+    {
+      "shop": "xplosiv",
+      "price": 71.95,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/musashi-100-whey-909g.html"
+    },
+    {
+      "shop": "sportsfuel",
+      "price": 79.94,
+      "checked": "2027-01-02",
+      "url": "https://www.sportsfuel.co.nz/products/musashi-100-whey-900g"
+    }
+  ],
+  "musashi-high-protein-2000": [
+    {
+      "shop": "xplosiv",
+      "price": 121.45,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/musashi-high-protein-2-kg.html"
+    },
+    {
+      "shop": "nzMuscle",
+      "price": 124.95,
+      "checked": "2027-01-02",
+      "url": "https://nzmuscle.co.nz/products/musashi-high-protein-powder"
+    },
+    {
+      "shop": "sportsfuel",
+      "price": 134.94,
+      "checked": "2027-01-02",
+      "url": "https://www.sportsfuel.co.nz/products/musashi-high-protein-2kg"
+    }
+  ],
+  "musashi-high-protein-900": [
+    {
+      "shop": "xplosiv",
+      "price": 62.95,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/musashi-high-protein-900g.html"
+    },
+    {
+      "shop": "nzMuscle",
+      "price": 62.95,
+      "checked": "2027-01-02",
+      "url": "https://nzmuscle.co.nz/products/musashi-high-protein-powder"
+    },
+    {
+      "shop": "sportsfuel",
+      "price": 69.94,
+      "checked": "2027-01-02",
+      "url": "https://www.sportsfuel.co.nz/products/musashi-high-protein-2kg"
+    }
+  ],
+  "muscletech-whey-gold-2270": [
+    {
+      "shop": "xplosiv",
+      "price": 159.96,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/muscletech-nitro-tech-100-whey-gold-5lb.html"
+    },
+    {
+      "shop": "sportsfuel",
+      "price": 199.95,
+      "checked": "2027-01-02",
+      "url": "https://www.sportsfuel.co.nz/products/nitro-tech-100-whey-gold-5-5lb"
+    }
+  ],
+  "optimum-isolate-2270": [
+    {
+      "shop": "payless",
+      "price": 219.95,
+      "checked": "2027-01-02",
+      "url": "https://paylesssupplements.co.nz/products/optimum-nutrition-gold-standard-100-whey-isolate-5lb-1",
+      "note": "The Payless price includes two free Amino Energy drinks."
+    },
+    {
+      "shop": "xplosiv",
+      "price": 242.95,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/optimum-nutrition-gold-standard-100-whey-isolate-5lb.html"
+    },
+    {
+      "shop": "sportsfuel",
+      "price": 269.94,
+      "checked": "2027-01-02",
+      "url": "https://www.sportsfuel.co.nz/products/optimum-nutrition-gold-standard-100-whey-isolate-5lb"
+    },
+    {
+      "shop": "nzMuscle",
+      "price": 269.95,
+      "checked": "2027-01-02",
+      "url": "https://nzmuscle.co.nz/products/optimum-nutrition-gold-standard-isolate"
+    }
+  ],
+  "optimum-isolate-1360": [
+    {
+      "shop": "payless",
+      "price": 139.95,
+      "checked": "2027-01-02",
+      "url": "https://paylesssupplements.co.nz/products/optimum-nutrition-gold-standard-100-isolate-1-36kg"
+    },
+    {
+      "shop": "xplosiv",
+      "price": 161.95,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/optimum-nutrition-100-gold-standard-isolate-3-lb.html"
+    },
+    {
+      "shop": "sportsfuel",
+      "price": 179.94,
+      "checked": "2027-01-02",
+      "url": "https://www.sportsfuel.co.nz/products/optimum-nutrition-gold-standard-100-whey-isolate-5lb"
+    },
+    {
+      "shop": "nzMuscle",
+      "price": 179.95,
+      "checked": "2027-01-02",
+      "url": "https://nzmuscle.co.nz/products/optimum-nutrition-gold-standard-isolate"
+    }
+  ],
+  "rule1-isolate-2270": [
+    {
+      "shop": "xplosiv",
+      "price": 231.96,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/rule-1-protein-isolate-5lb.html"
+    },
+    {
+      "shop": "payless",
+      "price": 235.95,
+      "checked": "2027-01-02",
+      "url": "https://paylesssupplements.co.nz/products/rule-1"
+    },
+    {
+      "shop": "sportsfuel",
+      "price": 289.95,
+      "checked": "2027-01-02",
+      "url": "https://www.sportsfuel.co.nz/products/r1-protein-5lb"
+    }
+  ],
+  "xplosiv-creatine-2270": [
+    {
+      "shop": "xplosiv",
+      "price": 71.95,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/xplosiv-creatine-monohydrate-5lb.html"
+    }
+  ],
+  "nowhey-creatine-1000": [
+    {
+      "shop": "xplosiv",
+      "price": 39.96,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/nowhey-creatine-monohydrate-1kg.html"
+    }
+  ],
+  "optimum-creatine-1200": [
+    {
+      "shop": "xplosiv",
+      "price": 89.95,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/optimum-nutrition-creatine-powder-1-2kg.html"
+    },
+    {
+      "shop": "sportsfuel",
+      "price": 99.94,
+      "checked": "2027-01-02",
+      "url": "https://www.sportsfuel.co.nz/products/on-creatine-300g"
+    },
+    {
+      "shop": "nzMuscle",
+      "price": 99.95,
+      "checked": "2027-01-02",
+      "url": "https://nzmuscle.co.nz/products/optimum-nutrition-creatine-powder"
+    }
+  ],
+  "optimum-creatine-600": [
+    {
+      "shop": "xplosiv",
+      "price": 53.95,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/optimum-nutrition-creatine-powder-600g.html"
+    },
+    {
+      "shop": "payless",
+      "price": 56.95,
+      "checked": "2027-01-02",
+      "url": "https://paylesssupplements.co.nz/products/optimum-nutrition-creatine-600g"
+    },
+    {
+      "shop": "sportsfuel",
+      "price": 59.94,
+      "checked": "2027-01-02",
+      "url": "https://www.sportsfuel.co.nz/products/on-creatine-300g"
+    },
+    {
+      "shop": "nzMuscle",
+      "price": 59.95,
+      "checked": "2027-01-02",
+      "url": "https://nzmuscle.co.nz/products/optimum-nutrition-creatine-powder"
+    }
+  ],
+  "optimum-creatine-300": [
+    {
+      "shop": "xplosiv",
+      "price": 35.95,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/optimum-nutrition-creatine-powder-300g.html"
+    },
+    {
+      "shop": "payless",
+      "price": 39.85,
+      "checked": "2027-01-02",
+      "url": "https://paylesssupplements.co.nz/products/optimum-nutrition-micronised-creatine-powder"
+    },
+    {
+      "shop": "sportsfuel",
+      "price": 39.94,
+      "checked": "2027-01-02",
+      "url": "https://www.sportsfuel.co.nz/products/on-creatine-300g"
+    },
+    {
+      "shop": "nzMuscle",
+      "price": 39.95,
+      "checked": "2027-01-02",
+      "url": "https://nzmuscle.co.nz/products/optimum-nutrition-creatine-powder"
+    }
+  ],
+  "musashi-creatine-600": [
+    {
+      "shop": "payless",
+      "price": 54.95,
+      "checked": "2027-01-02",
+      "url": "https://paylesssupplements.co.nz/products/musashi-100-creatine"
+    },
+    {
+      "shop": "sportsfuel",
+      "price": 59.94,
+      "checked": "2027-01-02",
+      "url": "https://www.sportsfuel.co.nz/products/musashi-100-creatine"
+    }
+  ],
+  "musashi-creatine-350": [
+    {
+      "shop": "payless",
+      "price": 34.95,
+      "checked": "2027-01-02",
+      "url": "https://paylesssupplements.co.nz/products/musashi-100-creatine"
+    },
+    {
+      "shop": "sportsfuel",
+      "price": 39.94,
+      "checked": "2027-01-02",
+      "url": "https://www.sportsfuel.co.nz/products/musashi-100-creatine"
+    },
+    {
+      "shop": "nzMuscle",
+      "price": 39.95,
+      "checked": "2027-01-02",
+      "url": "https://nzmuscle.co.nz/products/musashi-100-creatine-350g"
+    }
+  ],
+  "curse-50": [
+    {
+      "shop": "xplosiv",
+      "price": 38.46,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/jnx-sports-the-curse-pre-workout.html"
+    },
+    {
+      "shop": "nzMuscle",
+      "price": 49.95,
+      "checked": "2027-01-02",
+      "url": "https://nzmuscle.co.nz/products/jnx-sports-the-curse"
+    },
+    {
+      "shop": "payless",
+      "price": 54.9,
+      "checked": "2027-01-02",
+      "url": "https://paylesssupplements.co.nz/products/jnx-sports-the-curse"
+    },
+    {
+      "shop": "sportsfuel",
+      "price": 54.94,
+      "checked": "2027-01-02",
+      "url": "https://www.sportsfuel.co.nz/products/cobra-labs-the-curse-pre-workout"
+    }
+  ],
+  "musashi-preworkout-225": [
+    {
+      "shop": "xplosiv",
+      "price": 35.95,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/musashi-pre-workout.html"
+    },
+    {
+      "shop": "sportsfuel",
+      "price": 39.94,
+      "checked": "2027-01-02",
+      "url": "https://www.sportsfuel.co.nz/products/musashi-pre-workout"
+    },
+    {
+      "shop": "nzMuscle",
+      "price": 39.95,
+      "checked": "2027-01-02",
+      "url": "https://nzmuscle.co.nz/products/musashi-preworkout"
+    },
+    {
+      "shop": "payless",
+      "price": 39.95,
+      "checked": "2027-01-02",
+      "url": "https://paylesssupplements.co.nz/products/musashi-pre-workout"
+    }
+  ]
+}

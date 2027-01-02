@@ -1,178 +1,154 @@
-// Prices for /supplement-prices/. Every price was read on the shop's own product page
-// on `pricesChecked`. When you update prices, check every row, then change the date.
-// Leave out tubs that are past their best before date, sold out or members-only.
-export const pricesChecked = '2027-01-02';
+// Products and maths for /supplement-prices/. The prices themselves are in
+// supplementOffers.json, keyed by size id. scripts/update-prices.mjs rewrites the ones
+// for shops marked `auto` every day; the rest are checked by hand.
+import offers from './supplementOffers.json' with { type: 'json' };
 
 // Standard NZ delivery. `fee: null` means the shop doesn't publish it.
+// Only set `auto` for a shop that allows automated checks. NZ Muscle, Sportsfuel and
+// Payless refuse them (HTTP 429), so they need a product feed or their permission.
 export const shops = {
   mightyApe: { name: 'Mighty Ape', freeOver: null, fee: null },
   nzMuscle: { name: 'NZ Muscle', freeOver: 70, fee: 5 },
-  payless: { name: 'Payless Supplements', freeOver: 100, fee: null },
+  payless: { name: 'Payless', freeOver: 100, fee: null },
   sportsfuel: { name: 'Sportsfuel', freeOver: 70, fee: 3.95 },
-  xplosiv: { name: 'Xplosiv', freeOver: 100, fee: 3.99 },
+  xplosiv: { name: 'Xplosiv', freeOver: 100, fee: 3.99, auto: true },
 };
+
+// A price nobody has checked for this long is hidden.
+export const MAX_AGE_DAYS = 30;
 
 // The highest flat fee above. Only used to rank shops that don't publish a fee.
 const ASSUMED_FEE = 5;
 
-const nzm = 'https://nzmuscle.co.nz/products/';
-const sf = 'https://www.sportsfuel.co.nz/products/';
-const pl = 'https://paylesssupplements.co.nz/products/';
-const xp = 'https://xplosiv.nz/';
+// `amount` is how much of `unit` the tub holds, from the label; `dose` is what we price.
+const protein = { unit: '25g protein', dose: 25 };
+const creatine = { unit: '5g creatine', dose: 5 };
+const serve = { unit: 'serve', dose: 1 };
 
-// `amount` is grams of protein (or creatine) in the tub; `dose` is what we price.
-export const products = [
+export const groups = [
   {
-    id: 'optimum-whey',
-    name: 'Optimum Nutrition Gold Standard 100% Whey',
-    unit: '25g protein',
-    dose: 25,
-    about:
-      'The label gives 24g of protein per scoop, with whey isolate listed first. Sportsfuel lists it as Informed Choice certified.',
-    sizes: [
+    title: 'Whey protein',
+    products: [
       {
-        size: '2.27kg (5lb)',
-        amount: 74 * 24,
-        offers: [
-          { shop: 'mightyApe', price: 153, url: 'https://www.mightyape.co.nz/mn/buy/mighty-ape-optimum-nutrition-gold-standard-100-whey-double-rich-chocolate-227kg-21513026/' },
-          { shop: 'payless', price: 169.95, url: `${pl}optimum-nutrition-100-whey-5lb` },
-          { shop: 'xplosiv', price: 179.95, url: `${xp}optimum-nutrition-gold-standard-whey-100-5lb.html` },
-          { shop: 'sportsfuel', price: 199.94, url: `${sf}optimum-gold-standard-100-whey-protein` },
-          { shop: 'nzMuscle', price: 199.95, url: `${nzm}optimum-nutrition-gold-standard-100-whey-protein` },
+        id: 'optimum-whey', name: 'Optimum Nutrition Gold Standard 100% Whey', ...protein,
+        about: 'The label gives 24g of protein per scoop, with whey isolate listed first. Sportsfuel lists it as Informed Choice certified.',
+        sizes: [
+          { id: 'optimum-whey-2270', size: '2.27kg (5lb)', amount: 74 * 24 },
+          { id: 'optimum-whey-907', size: '907g (2lb)', amount: 907 * 0.79 },
         ],
-        note: 'The Mighty Ape price is for Double Rich Chocolate without a membership. Payless also had a $119.95 tub, but it was marked best before September 2026, so we left it out.',
       },
       {
-        size: '907g (2lb)',
-        amount: 907 * 0.79,
-        offers: [
-          { shop: 'payless', price: 84.95, url: `${pl}optimum-nutrition-100-whey-protein-2lb` },
-          { shop: 'xplosiv', price: 98.95, url: `${xp}optimum-nutrition-100-gold-standard-whey-2lb.html` },
-          { shop: 'nzMuscle', price: 99.95, url: `${nzm}optimum-nutrition-gold-standard-100-whey-protein` },
-          { shop: 'sportsfuel', price: 109.94, url: `${sf}optimum-gold-standard-100-whey-protein` },
+        id: 'musashi-whey', name: 'Musashi 100% Whey', ...protein,
+        about: 'The vanilla label gives 77.9g of protein per 100g. Musashi says every batch is tested for banned substances.',
+        sizes: [
+          { id: 'musashi-whey-2000', size: '2kg', amount: 2000 * 0.779 },
+          { id: 'musashi-whey-900', size: '900g', amount: 900 * 0.779 },
         ],
-        note: 'NZ Muscle had four flavours at $99.95. Double Rich Chocolate and some others were $109.95.',
+      },
+      {
+        id: 'musashi-high-protein', name: 'Musashi High Protein', ...protein,
+        about: 'A blend of whey, milk powders and pea protein. It has less protein than the wheys above, at 30g per 45g serve, so compare the cost per 25g and not the tub price.',
+        sizes: [
+          { id: 'musashi-high-protein-2000', size: '2kg', amount: (2000 * 30) / 45 },
+          { id: 'musashi-high-protein-900', size: '900g', amount: (900 * 30) / 45 },
+        ],
+      },
+      {
+        id: 'muscletech-whey-gold', name: 'MuscleTech Nitro-Tech 100% Whey Gold', ...protein,
+        about: 'Whey isolate and peptides, with 24g of protein per scoop and 69 serves in the tub.',
+        sizes: [{ id: 'muscletech-whey-gold-2270', size: '5lb', amount: 69 * 24 }],
       },
     ],
   },
   {
-    id: 'musashi-whey',
-    name: 'Musashi 100% Whey',
-    unit: '25g protein',
-    dose: 25,
-    about: 'The vanilla label gives 77.9g of protein per 100g. Musashi says every batch is tested for banned substances.',
-    sizes: [
+    title: 'Whey isolate',
+    products: [
       {
-        size: '2kg',
-        amount: 2000 * 0.779,
-        offers: [
-          { shop: 'payless', price: 139.95, url: `${pl}musashi-100-whey` },
-          { shop: 'xplosiv', price: 143.95, url: `${xp}musashi-100-whey-2kg.html` },
-          { shop: 'sportsfuel', price: 149.94, url: `${sf}musashi-100-whey-900g` },
-          { shop: 'nzMuscle', price: 149.95, url: `${nzm}musashi-100-whey-protein` },
+        id: 'optimum-isolate', name: 'Optimum Nutrition Gold Standard Isolate', ...protein,
+        about: 'Filtered to remove most of the fat and carbs, with 25g of protein per serve. You pay more for that than for standard whey.',
+        sizes: [
+          { id: 'optimum-isolate-2270', size: '5lb', amount: 76 * 25 },
+          { id: 'optimum-isolate-1360', size: '3lb', amount: 44 * 25 },
         ],
-        note: 'Musashi lists the same tub at $202.90 on its own website.',
       },
       {
-        size: '900g',
-        amount: 900 * 0.779,
-        offers: [
-          { shop: 'payless', price: 64.95, url: `${pl}musashi-100-whey` },
-          { shop: 'nzMuscle', price: 69.95, url: `${nzm}musashi-100-whey-protein` },
-          { shop: 'xplosiv', price: 71.95, url: `${xp}musashi-100-whey-909g.html` },
-          { shop: 'sportsfuel', price: 79.94, url: `${sf}musashi-100-whey-900g` },
-        ],
+        id: 'rule1-isolate', name: 'Rule 1 Protein Isolate', ...protein,
+        about: 'Whey isolate and hydrolysate, with 25g of protein per serve and 71 serves. Xplosiv lists it as Informed Choice certified.',
+        sizes: [{ id: 'rule1-isolate-2270', size: '5lb', amount: 71 * 25 }],
       },
     ],
   },
   {
-    id: 'optimum-creatine',
-    name: 'Optimum Nutrition Creatine Powder',
-    unit: '5g creatine',
-    dose: 5,
-    about: 'Plain creatine monohydrate with nothing added.',
-    sizes: [
+    title: 'Creatine',
+    products: [
       {
-        size: '1.2kg',
-        amount: 1200,
-        offers: [
-          { shop: 'xplosiv', price: 89.95, url: `${xp}optimum-nutrition-creatine-powder-1-2kg.html` },
-          { shop: 'sportsfuel', price: 99.94, url: `${sf}on-creatine-300g` },
-          { shop: 'nzMuscle', price: 99.95, url: `${nzm}optimum-nutrition-creatine-powder` },
+        id: 'optimum-creatine', name: 'Optimum Nutrition Creatine Powder', ...creatine,
+        about: 'Plain creatine monohydrate with nothing added.',
+        sizes: [
+          { id: 'optimum-creatine-1200', size: '1.2kg', amount: 1200 },
+          { id: 'optimum-creatine-600', size: '600g', amount: 600 },
+          { id: 'optimum-creatine-300', size: '300g', amount: 300 },
         ],
       },
       {
-        size: '600g',
-        amount: 600,
-        offers: [
-          { shop: 'xplosiv', price: 53.95, url: `${xp}optimum-nutrition-creatine-powder-600g.html` },
-          { shop: 'payless', price: 56.95, url: `${pl}optimum-nutrition-creatine-600g` },
-          { shop: 'sportsfuel', price: 59.94, url: `${sf}on-creatine-300g` },
-          { shop: 'nzMuscle', price: 59.95, url: `${nzm}optimum-nutrition-creatine-powder` },
-        ],
-      },
-      {
-        size: '300g',
-        amount: 300,
-        offers: [
-          { shop: 'xplosiv', price: 35.95, url: `${xp}optimum-nutrition-creatine-powder-300g.html` },
-          { shop: 'payless', price: 39.85, url: `${pl}optimum-nutrition-micronised-creatine-powder` },
-          { shop: 'sportsfuel', price: 39.94, url: `${sf}on-creatine-300g` },
-          { shop: 'nzMuscle', price: 39.95, url: `${nzm}optimum-nutrition-creatine-powder` },
+        id: 'musashi-creatine', name: 'Musashi 100% Creatine', ...creatine,
+        about: 'The unflavoured powder, not the flavoured version, capsules or chewable tablets.',
+        sizes: [
+          { id: 'musashi-creatine-600', size: '600g', amount: 600 },
+          { id: 'musashi-creatine-350', size: '350g', amount: 350 },
         ],
       },
     ],
   },
   {
-    id: 'musashi-creatine',
-    name: 'Musashi 100% Creatine',
-    unit: '5g creatine',
-    dose: 5,
-    about: 'The unflavoured powder, not the flavoured version, capsules or chewable tablets.',
-    sizes: [
+    title: 'Pre-workout',
+    products: [
       {
-        size: '600g',
-        amount: 600,
-        offers: [
-          { shop: 'payless', price: 54.95, url: `${pl}musashi-100-creatine` },
-          { shop: 'sportsfuel', price: 59.94, url: `${sf}musashi-100-creatine` },
-        ],
-        note: 'Sold out at NZ Muscle when we checked.',
+        id: 'curse', name: 'JNX Sports The Curse', ...serve,
+        about: 'Xplosiv lists 147mg of caffeine and says to take one or two scoops. We price one scoop, so two would double the cost.',
+        sizes: [{ id: 'curse-50', size: '50 serves', amount: 50 }],
       },
       {
-        size: '350g',
-        amount: 350,
-        offers: [
-          { shop: 'payless', price: 34.95, url: `${pl}musashi-100-creatine` },
-          { shop: 'sportsfuel', price: 39.94, url: `${sf}musashi-100-creatine` },
-          { shop: 'nzMuscle', price: 39.95, url: `${nzm}musashi-100-creatine-350g` },
-        ],
+        id: 'musashi-preworkout', name: 'Musashi Pre-Workout', ...serve,
+        about: 'One scoop has 250mg of caffeine. Musashi advises against it for children under 15, pregnant or breastfeeding women and anyone sensitive to caffeine.',
+        sizes: [{ id: 'musashi-preworkout-225', size: '225g (25 serves)', amount: 25 }],
       },
     ],
   },
 ];
 
+// Shop-brand creatine sold by one shop, so there is nothing to compare it with.
+export const cheapCreatine = [
+  { id: 'xplosiv-creatine-2270', name: 'Xplosiv Creatine Monohydrate 5lb', amount: 454 * 5, note: 'It holds 454 serves, which is 15 months for one person, so check the best before date.' },
+  { id: 'nowhey-creatine-1000', name: 'NoWhey Creatine Monohydrate 1kg', amount: 1000 },
+].map((item) => ({ ...item, ...creatine }));
+
 // Work out delivery, the delivered total and the cost per dose, cheapest first.
-export function rankOffers(size, dose) {
-  const rows = size.offers.map((offer) => {
-    const shop = shops[offer.shop];
-    const free = shop.freeOver !== null && offer.price > shop.freeOver;
-    const delivery = free ? 0 : shop.fee;
-    const total = offer.price + (delivery ?? 0);
-    return {
-      ...offer,
-      name: shop.name,
-      delivery,
-      total,
-      perDose: (total / size.amount) * dose,
-      rank: offer.price + (delivery ?? ASSUMED_FEE),
-    };
-  });
-  rows.sort((a, b) => a.rank - b.rank);
+// Leaves out sold-out tubs and prices that are too old to trust.
+export function rankOffers(size, dose, now = Date.now(), source = offers) {
+  const rows = (source[size.id] || [])
+    .filter((o) => !o.soldOut && now - Date.parse(o.checked) < (MAX_AGE_DAYS + 1) * 864e5)
+    .map((offer) => {
+      const shop = shops[offer.shop];
+      const free = shop.freeOver !== null && offer.price > shop.freeOver;
+      const delivery = free ? 0 : shop.fee;
+      const total = offer.price + (delivery ?? 0);
+      return {
+        ...offer,
+        name: shop.name,
+        delivery,
+        total,
+        perDose: (total / size.amount) * dose,
+        rank: offer.price + (delivery ?? ASSUMED_FEE),
+      };
+    })
+    .sort((a, b) => a.rank - b.rank);
 
   // If the cheapest shop hides its delivery fee, how high could it go before it loses?
-  const [best, ...others] = rows;
+  const [best = null, ...others] = rows;
   const nextKnown = others.filter((r) => r.delivery !== null).sort((a, b) => a.total - b.total)[0];
-  const margin = best.delivery === null && nextKnown ? nextKnown.total - best.price : null;
+  const margin = best && best.delivery === null && nextKnown ? nextKnown.total - best.price : null;
   return { rows, best, margin };
 }
+
+export const lastChecked = Object.values(offers).flat().map((o) => o.checked).sort().at(-1);
