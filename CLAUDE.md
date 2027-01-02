@@ -70,6 +70,13 @@ The data for the chest, legs and core guides is inline in `src/app/workouts/[slu
 
 The macro and BMR calculators do not give weight-loss targets below a BMI of 18.5 (`src/utils/bodyWeight.js`).
 
+### Email
+
+`/api/plan-email/` emails a plan and `/api/email-confirm/` adds an address to the mailing list, both through Brevo (`src/utils/mailer.js`, server only). The email itself is `src/utils/planEmail.js`, which shares its wording with the page through `src/utils/planText.js`. The form is hidden unless `BREVO_API_KEY` and `BREVO_LIST_ID` are set at build time. Setup is in `docs/email.md`.
+
+- An address joins the list only after the box is ticked and the emailed link confirmed. Never tick the box by default, make it a condition of getting the plan, or add anyone another way.
+- Keep promotions out of the plan email, and never log or track an address.
+
 ### Gym finder
 
 `src/app/gym-finder/page.jsx` calls `src/services/googlePlaces.js`, which calls the proxies in `src/app/api/` (`geocode`, `autocomplete`, `gyms/nearby`, `gyms/photo`), which call Google. If that fails, the page falls back to the static list in `src/data/gyms.js`, whose ratings, hours, phone numbers and photos are unchecked, so the page shows only names, addresses and websites from it. The photo route must never send the Google URL to the browser, because it contains the API key. Each API route repeats its own CORS origin allowlist, so change all four together.
