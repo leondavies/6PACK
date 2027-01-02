@@ -31,7 +31,33 @@ export default function CalculatorGuide({ guide }) {
             {guide.sections.map((section) => (
               <section key={section.heading} className="grid gap-2 border-b border-gray-200 py-8 md:grid-cols-[1fr_2fr] md:gap-8">
                 <h2 className="text-2xl font-extrabold leading-tight">{section.heading}</h2>
-                <p className="max-w-2xl text-lg leading-relaxed text-gray-700">{section.body}</p>
+                <div className="min-w-0 max-w-2xl">
+                  <p className="text-lg leading-relaxed text-gray-700">{section.body}</p>
+                  {section.table && (
+                    <div className="mt-5 overflow-x-auto" tabIndex={0} role="region" aria-label={section.heading}>
+                      <table className="w-full text-left">
+                        <thead>
+                          <tr className="border-b-2 border-ink">
+                            {section.table.head.map((cell, i) => (
+                              <th key={i} scope="col" className="py-2 pr-4 font-bold">{cell}</th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {section.table.rows.map((row) => (
+                            <tr key={row[0]} className="border-b border-gray-200">
+                              {row.map((cell, i) => (
+                                i === 0
+                                  ? <th key={i} scope="row" className="whitespace-nowrap py-2 pr-4 font-bold">{cell}</th>
+                                  : <td key={i} className="py-2 pr-4 text-gray-700">{cell}</td>
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
+                </div>
               </section>
             ))}
           </div>
@@ -68,6 +94,9 @@ export default function CalculatorGuide({ guide }) {
         <div>
           <h2 className="mb-2 text-xl font-bold">Read next</h2>
           <ul>
+            <li>
+              <Link href="/workout-planner/" data-cta="calculator_planner" className={linkClass}>Build a free 8-week workout plan</Link>
+            </li>
             <li>
               <Link href="/how-to-get-a-six-pack/" className={linkClass}>How to get a six pack</Link>
             </li>

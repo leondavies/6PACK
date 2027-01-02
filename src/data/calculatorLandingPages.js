@@ -11,9 +11,9 @@ export const calculatorLandingPages = {
     {
       slug: 'tdee-calculator',
       // --- SEO metadata ---
-      metaTitle: 'TDEE Calculator NZ – Total Daily Energy Expenditure | 6Pack NZ',
+      metaTitle: 'TDEE Calculator NZ: Daily Calories and Kilojoules | 6Pack NZ',
       metaDescription:
-        'Free TDEE calculator for New Zealanders. Work out your total daily energy expenditure (maintenance calories) using the Mifflin-St Jeor equation, then set a deficit or surplus.',
+        'Free TDEE calculator for New Zealanders. Find the calories you burn in a day, see how to work out TDEE by hand, and convert it to kilojoules for NZ food labels.',
       keywords: [
         'TDEE calculator NZ',
         'total daily energy expenditure',
@@ -35,6 +35,19 @@ export const calculatorLandingPages = {
           body: 'TDEE starts with your Basal Metabolic Rate (BMR) — the energy you burn at complete rest — calculated from your age, height, weight and sex. We then multiply your BMR by an activity multiplier (1.2 for sedentary up to ~1.9 for athletes) to account for movement and exercise. The result is your estimated maintenance calories: eat that amount and your weight stays roughly stable.',
         },
         {
+          heading: 'How to calculate TDEE by hand',
+          body: 'First work out your BMR: 10 × weight in kg, plus 6.25 × height in cm, minus 5 × age. Add 5 for men or subtract 161 for women. Then multiply by your activity factor. Two worked examples:',
+          table: {
+            head: ['', 'Man, 30, 80kg, 180cm', 'Woman, 30, 65kg, 165cm'],
+            rows: [
+              ['BMR', '1,780 calories', '1,370 calories'],
+              ['Activity factor', '1.55 (moderately active)', '1.375 (lightly active)'],
+              ['TDEE', '2,759 calories', '1,884 calories'],
+              ['In kilojoules', '11,544 kJ', '7,883 kJ'],
+            ],
+          },
+        },
+        {
           heading: 'TDEE vs BMR — what is the difference?',
           body: 'BMR is what you would burn lying in bed all day. TDEE is BMR plus everything else you do. For example, a BMR of 1,600 calories with a moderately active lifestyle (×1.55) gives a TDEE of about 2,480 calories. You always eat relative to TDEE, not BMR — dropping to BMR would mean a severe, unsustainable deficit.',
         },
@@ -44,7 +57,7 @@ export const calculatorLandingPages = {
         },
         {
           heading: 'A note for Kiwis: calories vs kilojoules',
-          body: 'New Zealand food labels list energy in kilojoules (kJ), not calories. To convert, multiply calories by 4.184 to get kilojoules (or divide kJ by 4.184 for calories). So a 2,000 calorie TDEE is about 8,370 kJ. Keep this handy when you read the back of a packet at Pak’nSave or Countdown.',
+          body: 'New Zealand food labels list energy in kilojoules (kJ), not calories. To convert, multiply calories by 4.184 to get kilojoules (or divide kJ by 4.184 for calories). So a 2,000 calorie TDEE is about 8,370 kJ. Keep this handy when you read the back of a packet at Pak’nSave or Woolworths.',
         },
       ],
       faqs: [
@@ -295,6 +308,43 @@ export const calculatorLandingPages = {
         {
           heading: 'How your bench 1RM is estimated',
           body: 'Rather than guess, the calculator blends two proven rep-max formulas. Brzycki: weight × (36 ÷ (37 − reps)). Epley: weight × (1 + reps ÷ 30). Averaging the two smooths out their individual quirks. Accuracy is highest at low reps — a set of 3–5 reps predicts your max far more reliably than a set of 12, where fatigue and rep technique vary too much.',
+        },
+        {
+          heading: 'Bench press max chart in kilograms',
+          body: 'Find the weight you lifted, then read across to the reps you managed. The number is your estimated bench PR (personal record) for one rep, using the same formulas as the calculator.',
+          table: {
+            head: ['Weight', '3 reps', '4 reps', '5 reps', '6 reps', '8 reps'],
+            rows: [
+              ['40kg', '43kg', '44kg', '46kg', '47kg', '50kg'],
+              ['50kg', '54kg', '56kg', '57kg', '59kg', '63kg'],
+              ['60kg', '65kg', '67kg', '69kg', '71kg', '75kg'],
+              ['70kg', '76kg', '78kg', '80kg', '83kg', '88kg'],
+              ['80kg', '86kg', '89kg', '92kg', '94kg', '100kg'],
+              ['90kg', '97kg', '100kg', '103kg', '106kg', '113kg'],
+              ['100kg', '108kg', '111kg', '115kg', '118kg', '125kg'],
+              ['120kg', '130kg', '133kg', '138kg', '142kg', '150kg'],
+            ],
+          },
+        },
+        {
+          heading: 'Bench press max chart in pounds',
+          body: 'Following an American program? For example, 155 lb for 6 reps works out to an estimated max of about 183 lb.',
+          table: {
+            head: ['Weight', '3 reps', '4 reps', '5 reps', '6 reps', '8 reps'],
+            rows: [
+              ['95 lb', '103 lb', '106 lb', '109 lb', '112 lb', '119 lb'],
+              ['115 lb', '124 lb', '128 lb', '132 lb', '136 lb', '144 lb'],
+              ['135 lb', '146 lb', '150 lb', '155 lb', '159 lb', '169 lb'],
+              ['155 lb', '167 lb', '172 lb', '178 lb', '183 lb', '194 lb'],
+              ['175 lb', '189 lb', '195 lb', '201 lb', '207 lb', '219 lb'],
+              ['185 lb', '200 lb', '206 lb', '212 lb', '218 lb', '232 lb'],
+              ['205 lb', '221 lb', '228 lb', '235 lb', '242 lb', '257 lb'],
+              ['225 lb', '243 lb', '250 lb', '258 lb', '266 lb', '282 lb'],
+              ['275 lb', '297 lb', '306 lb', '315 lb', '325 lb', '345 lb'],
+              ['295 lb', '318 lb', '328 lb', '338 lb', '348 lb', '370 lb'],
+              ['315 lb', '340 lb', '350 lb', '361 lb', '372 lb', '395 lb'],
+            ],
+          },
         },
         {
           heading: 'Bench press form for a true max',

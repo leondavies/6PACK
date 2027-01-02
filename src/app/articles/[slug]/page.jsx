@@ -77,6 +77,9 @@ export default async function ArticlePage(props) {
       return `<h${level} id="${id}">${text}</h${level}>`;
     });
     
+    // Let wide tables scroll sideways on phones
+    html = html.replace(/<table>/g, '<div class="overflow-x-auto" tabindex="0" role="region" aria-label="Comparison table"><table>').replace(/<\/table>/g, '</table></div>');
+
     // Fix TLDR formatting - convert bullet points to proper list items
     html = html.replace(
       /<h2 id="tldr">TLDR<\/h2>\s*<p>(.*?)<\/p>/s,
@@ -106,8 +109,9 @@ export default async function ArticlePage(props) {
     return notFound();
   }
 
-  const relatedArticles = articles
-    .filter(a => a.id !== article.id)
+  // Start from the next article and wrap around, so every article gets linked to
+  const position = articles.indexOf(article);
+  const relatedArticles = [...articles.slice(position + 1), ...articles.slice(0, position)]
     .sort((a, b) => (b.category === article.category) - (a.category === article.category))
     .slice(0, 3);
 
@@ -200,7 +204,7 @@ export default async function ArticlePage(props) {
         />
 
         <div className="mt-10 grid gap-12 lg:grid-cols-[minmax(0,44rem)_1fr] lg:gap-16">
-          <div>
+          <div className="min-w-0">
             <article className="prose prose-lg max-w-none">
               <div dangerouslySetInnerHTML={{ __html: processedContent }} />
             </article>
