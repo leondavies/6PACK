@@ -9,6 +9,7 @@ import { track } from '../../utils/analytics';
 export default function ConfirmEmail() {
   const [status, setStatus] = useState('idle');
   const [error, setError] = useState('');
+  const [list, setList] = useState('');
 
   const confirm = async () => {
     setStatus('sending');
@@ -19,8 +20,10 @@ export default function ConfirmEmail() {
         headers: { 'content-type': 'application/json' },
         body: JSON.stringify({ token: window.location.hash.slice(1) }),
       });
-      if (!response.ok) throw new Error((await response.json()).error);
-      track('email_confirmed');
+      const result = await response.json();
+      if (!response.ok) throw new Error(result.error);
+      track('email_confirmed', { list: result.list });
+      setList(result.list);
       setStatus('done');
     } catch (problem) {
       setError(problem instanceof TypeError || problem instanceof SyntaxError || !problem.message ? 'That didn’t work. Check your connection and try again.' : problem.message);
@@ -33,7 +36,7 @@ export default function ConfirmEmail() {
       <div role="status">
         {status === 'done' && (
           <p className="max-w-2xl text-lg leading-relaxed">
-            You’re on the list. While you’re here, read <Link href="/how-to-get-a-six-pack/" className="link">how to get a six pack</Link> or
+            You’re on the list.{list === 'program' && ' We’ll email you when the program is ready.'} While you’re here, read <Link href="/how-to-get-a-six-pack/" className="link">how to get a six pack</Link> or
             go back to the <Link href="/workout-planner/" className="link">workout planner</Link>.
           </p>
         )}

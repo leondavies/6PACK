@@ -34,7 +34,7 @@ export default function PrivacyPage() {
             <ul className="list-disc pl-6 mb-4 text-gray-700">
               <li>Personal measurements (height, weight, age, gender)</li>
               <li>Fitness goals and activity levels</li>
-              <li>Email address (if you ask for a plan by email or join our mailing list)</li>
+              <li>Email address (if you ask for a plan by email, join our mailing list or ask to hear about our six pack program)</li>
               <li>Contact information (if you reach out to us)</li>
             </ul>
 
@@ -88,6 +88,10 @@ export default function PrivacyPage() {
               build it. The answers to the safety questions are not included. Our email provider, Brevo, sends it and keeps
               a record of the emails it sends. We add you to our mailing list only if you tick the box and then confirm from
               your inbox. Every newsletter has an unsubscribe link, and you can ask us to delete your address at any time.
+            </p>
+            <p>
+              If you ask us to tell you when the six pack program is ready, we email you a link and add you to a separate list
+              only after you confirm. We use that list for news about the program and nothing else.
             </p>
             <p>
               Brevo also records when the emails we send you are opened and which links in them are clicked. It does this

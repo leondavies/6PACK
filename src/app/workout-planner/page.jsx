@@ -116,7 +116,8 @@ export default function WorkoutPlannerPage() {
               <p>
                 Want one body part only? See the <Link href="/workouts/" className="link">chest, leg and core workouts</Link>.
                 Training for visible abs? Start with the{' '}
-                <Link href="/how-to-get-a-six-pack/" className="link">six pack guide</Link>.
+                <Link href="/how-to-get-a-six-pack/" className="link">six pack guide</Link>, or try the{' '}
+                <Link href="/six-pack-program/" data-cta="planner_program" className="link">free first week</Link> of our 12-week program.
               </p>
             </div>
           </div>

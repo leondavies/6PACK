@@ -1,8 +1,9 @@
 # Email
 
 Visitors can email themselves their workout plan and, if they tick a box and confirm
-from their inbox, join the mailing list. Both run on [Brevo](https://www.brevo.com).
-The form is hidden until the settings below exist.
+from their inbox, join the mailing list. A second form on
+`/six-pack-program/` lets people ask to hear when the program is ready. All of it runs on [Brevo](https://www.brevo.com).
+Each form is hidden until its settings below exist.
 
 ## Turn it on
 
@@ -21,6 +22,7 @@ The form is hidden until the settings below exist.
    |---|---|
    | `BREVO_API_KEY` | the key. Mark it sensitive |
    | `BREVO_LIST_ID` | the list's number |
+   | `BREVO_PROGRAM_LIST_ID` | a second list's number, called "Six pack program". Shows the form on `/six-pack-program/` |
    | `EMAIL_FROM` | only if not `info@6pack.co.nz` |
 
 6. Build a plan on the site, tick the box, email it to yourself, confirm, and check that
@@ -32,10 +34,12 @@ The form is hidden until the settings below exist.
   visitor appears in the email.
 - Ticking the box adds a confirm button to that email. Its link lasts seven days and
   opens `/email-confirm/`, where a button calls `/api/email-confirm/` to add the address.
+- `/api/program-signup/` sends only a confirm link. The link says which list it is for, so the
+  same page and route add the address to the program list.
 - Changing `BREVO_API_KEY` cancels confirm links that have not been used.
-- Limits: five plans an hour per visitor and three per address, counted per server, so
+- Limits: five emails an hour per visitor and three per address across both forms, counted per server, so
   treat them as a speed bump. If someone abuses the form, add a rate limit rule for
-  `/api/plan-email` in Vercel's firewall.
+  `/api/plan-email` and `/api/program-signup` in Vercel's firewall.
 
 ## Rules for sending newsletters
 
@@ -44,5 +48,7 @@ The form is hidden until the settings below exist.
   collected addresses.
 - Send from Brevo campaigns, which add the unsubscribe link, and say who you are with a
   contact address.
+- The program list is only for news about the program. Do not send it newsletters or merge it
+  into the newsletter list.
 - Keep ads out of the plan email itself. People who did not tick the box only asked for
   their plan.

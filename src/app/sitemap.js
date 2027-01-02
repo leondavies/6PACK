@@ -65,6 +65,11 @@ export default function sitemap() {
       priority: 0.9,
     },
     {
+      url: `${baseUrl}/six-pack-program/`,
+      changeFrequency: 'monthly',
+      priority: 0.9,
+    },
+    {
       url: `${baseUrl}/supplement-prices/tested-protein/`,
       lastModified: new Date(lastChecked),
       changeFrequency: 'daily',

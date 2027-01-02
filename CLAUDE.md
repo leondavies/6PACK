@@ -77,8 +77,16 @@ The macro and BMR calculators do not give weight-loss targets below a BMI of 18.
 
 `/api/plan-email/` emails a plan and `/api/email-confirm/` adds an address to the mailing list, both through Brevo (`src/utils/mailer.js`, server only). The email itself is `src/utils/planEmail.js`, which shares its wording with the page through `src/utils/planText.js`. The form is hidden unless `BREVO_API_KEY` and `BREVO_LIST_ID` are set at build time. Setup is in `docs/email.md`.
 
-- An address joins the list only after the box is ticked and the emailed link confirmed. Never tick the box by default, make it a condition of getting the plan, or add anyone another way.
+- An address joins the newsletter list only after the box is ticked and the emailed link confirmed. Never tick the box by default, make it a condition of getting the plan, or add anyone another way.
 - Keep promotions out of the plan email, and never log or track an address.
+
+### Six pack program
+
+`/six-pack-program/` describes the 12-week program and gives week 1 away (`src/data/programWeek1.js`). `/api/program-signup/` lets people ask to hear when it is ready; the form is hidden unless `BREVO_PROGRAM_LIST_ID` is also set at build time.
+
+- The full program is paid content and this repository is public. Never commit weeks 2–12, the meals or the PDF.
+- The program is not on sale and no trainer has checked it. Keep saying both until the owner says that has changed.
+- The program list is only for news about the program, and an address joins it only through the emailed link.
 
 ### Gym finder
 
