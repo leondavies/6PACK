@@ -1,7 +1,7 @@
 // Tests for the price page. Run with `npm run check:prices`.
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { groups, cheapCreatine, creatineTubs, wheyTubs, rankCreatine, rankOffers, rankWhey, shops, MAX_AGE_DAYS } from '../src/data/supplementPrices.js';
+import { groups, cheapCreatine, creatineTubs, wheyTubs, rankCreatine, rankOffers, rankWhey, shops, everyBatch, MAX_AGE_DAYS } from '../src/data/supplementPrices.js';
 import { applyReading, readPrice } from './update-prices.mjs';
 
 const data = JSON.parse(fs.readFileSync(new URL('../src/data/supplementOffers.json', import.meta.url), 'utf8'));
@@ -76,5 +76,9 @@ for (const ranked of [rankCreatine(latest, data), rankWhey(latest, data)]) {
   assert.ok(ranked.every((t, i) => !i || ranked[i - 1].best.rank / ranked[i - 1].amount <= t.best.rank / t.amount));
 }
 assert.ok(wheyTubs.every((t) => ['whey', 'isolate', 'blend'].includes(t.type)));
+// A tested claim needs a link to the tester's own list.
+const testers = { 'Informed Sport': 'https://sport.wetestyoutrust.com/', 'Informed Choice': 'https://choice.wetestyoutrust.com/', HASTA: 'https://hasta.org.au/product/' };
+assert.ok(wheyTubs.every((t) => (t.tested ? t.listing?.startsWith(testers[t.tested]) : !t.listing)));
+assert.ok(rankWhey(latest, data).some((t) => everyBatch.includes(t.tested)), 'no every-batch protein to show');
 
 console.log(`Price checks passed: ${sizes.length} sizes, ${Object.values(data).flat().length} prices.`);

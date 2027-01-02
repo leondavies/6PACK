@@ -875,5 +875,22 @@
       "checked": "2027-01-02",
       "url": "https://xplosiv.nz/athletech-purest-nz-whey-5lb-athpurestwhey5lb.html"
     }
+  ],
+  "musashi-isolate-900": [
+    {
+      "shop": "sprintFit",
+      "price": 107.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/6150/musashi-whey-protein-isolate",
+      "variant": "900G"
+    }
+  ],
+  "athletech-pro6-2270": [
+    {
+      "shop": "xplosiv",
+      "price": 103.96,
+      "checked": "2027-01-02",
+      "url": "https://xplosiv.nz/athletech-pro-6-whey-5lb.html"
+    }
   ]
 }

@@ -150,7 +150,9 @@ export default function WheyPricesPage() {
 
           <h2 id="tested" className={`${h2} scroll-mt-24`}>If you play drug-tested sport</h2>
           <p className={p}>
-            We show a tester’s name where a shop or brand says the product is certified. Match the batch number on your tub to the tester’s list before you use it.
+            We only show a tester’s name when the product is on that tester’s own list. Some testers check every batch and some only spot-check, so
+            see <Link href="/supplement-prices/tested-protein/" data-cta="whey_tested" className="link">tested protein powders compared</Link> before you choose.
+            Match the batch number on your tub to the tester’s list before you use it.
             It lowers your risk but doesn’t remove it. <a href="https://drugfreesport.org.nz/supplements/" target="_blank" rel="noopener noreferrer" className="link">Drug Free Sport NZ</a> says even a tested batch can’t be guaranteed free of banned substances.
           </p>
 

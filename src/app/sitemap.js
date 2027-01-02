@@ -65,6 +65,12 @@ export default function sitemap() {
       priority: 0.9,
     },
     {
+      url: `${baseUrl}/supplement-prices/tested-protein/`,
+      lastModified: new Date(lastChecked),
+      changeFrequency: 'daily',
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/supplement-prices/whey-protein/`,
       lastModified: new Date(lastChecked),
       changeFrequency: 'daily',

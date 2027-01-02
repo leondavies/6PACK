@@ -155,13 +155,36 @@ export const creatineTubs = [
 // not the name on the tub: 'whey' has no other protein source, 'isolate' is whey isolate or
 // hydrolysate, and 'blend' adds milk protein, caseinate, plant protein or creamer.
 // Protein is serves x grams per serve from the label or shop page.
+//
+// `tested` is only set when the product is on the tester's own list, and `listing` is that
+// page. Lists last checked 2 January 2027. Musashi High Protein and Xplosiv Natural NZ Isolate
+// are left out because we couldn't find them there.
+const sportList = 'https://sport.wetestyoutrust.com/supplement-search';
+const choiceList = 'https://choice.wetestyoutrust.com/supplement-search';
+const hastaList = 'https://hasta.org.au/product';
+const listings = {
+  optimumWhey: { tested: 'Informed Choice', listing: `${choiceList}/optimum-nutrition/gold-standard-100-whey` },
+  optimumIsolate: { tested: 'Informed Choice', listing: `${choiceList}/brand/optimum-nutrition` },
+  musashiWhey: { tested: 'Informed Sport', listing: `${sportList}/musashi/100-whey-whey-protein` },
+  musashiIsolate: { tested: 'Informed Sport', listing: `${sportList}/musashi/musashi-wpi` },
+  musclepharm: { tested: 'Informed Sport', listing: `${sportList}/musclepharm/combat-100-whey` },
+  rule1Whey: { tested: 'Informed Choice', listing: `${choiceList}/rule-one-proteins/whey-protein` },
+  rule1Isolate: { tested: 'Informed Choice', listing: `${choiceList}/rule-one-proteins/r1-protein` },
+  dymatize: { tested: 'Informed Choice', listing: `${choiceList}/dymatize-nutrition/iso100-hydrolyzed-protein-powder-usa` },
+  pvl: { tested: 'Informed Choice', listing: `${choiceList}/pvl/gold-series-100-whey-isogold` },
+  xplosivWhey: { tested: 'HASTA', listing: `${hastaList}/nz-whey/` },
+  iso27: { tested: 'HASTA', listing: `${hastaList}/iso-27/` },
+  pro6: { tested: 'HASTA', listing: `${hastaList}/pro-6-protein/` },
+};
+// These test every batch. Informed Choice spot-checks batches bought from shops.
+export const everyBatch = ['Informed Sport', 'HASTA'];
 const wheyTypes = {
-  'optimum-whey': { type: 'whey', tested: 'Informed Choice' },
-  'musashi-whey': { type: 'whey', tested: 'Informed Sport' },
+  'optimum-whey': { type: 'whey', ...listings.optimumWhey },
+  'musashi-whey': { type: 'whey', ...listings.musashiWhey },
   'muscletech-whey-gold': { type: 'whey' },
-  'musashi-high-protein': { type: 'blend', tested: 'Informed Sport' },
-  'optimum-isolate': { type: 'isolate', tested: 'Informed Choice' },
-  'rule1-isolate': { type: 'isolate', tested: 'Informed Choice' },
+  'musashi-high-protein': { type: 'blend' },
+  'optimum-isolate': { type: 'isolate', ...listings.optimumIsolate },
+  'rule1-isolate': { type: 'isolate', ...listings.rule1Isolate },
 };
 export const wheyTubs = [
   ...groups.flatMap((g) => g.products)
@@ -170,23 +193,25 @@ export const wheyTubs = [
   { id: 'balance-whey-2000', type: 'whey', name: 'Balance 100% Whey', size: '2kg', amount: 71 * 21 },
   { id: 'balance-whey-1000', type: 'whey', name: 'Balance 100% Whey', size: '1kg', amount: 35 * 21 },
   { id: 'basic-whey-2270', type: 'whey', name: 'Basic Supplements Basic Whey', size: '5lb', amount: 64 * 24 },
-  { id: 'musclepharm-whey-2270', type: 'whey', name: 'MusclePharm Combat 100% Whey', size: '5lb', amount: 67 * 24, tested: 'Informed Choice' },
-  { id: 'rule1-whey-2270', type: 'whey', name: 'Rule 1 Whey', size: '5lb', amount: 68 * 24, tested: 'Informed Choice' },
-  { id: 'rule1-whey-907', type: 'whey', name: 'Rule 1 Whey', size: '2lb', amount: 28 * 24, tested: 'Informed Choice' },
+  { id: 'musclepharm-whey-2270', type: 'whey', name: 'MusclePharm Combat 100% Whey', size: '5lb', amount: 67 * 24, ...listings.musclepharm },
+  { id: 'rule1-whey-2270', type: 'whey', name: 'Rule 1 Whey', size: '5lb', amount: 68 * 24, ...listings.rule1Whey },
+  { id: 'rule1-whey-907', type: 'whey', name: 'Rule 1 Whey', size: '2lb', amount: 28 * 24, ...listings.rule1Whey },
   { id: 'ghost-whey-907', type: 'whey', name: 'Ghost Whey', size: '2lb', amount: 26 * 25 },
   { id: 'nothing-naughty-whey-1000', type: 'whey', name: 'Nothing Naughty Whey', size: '1kg', amount: 40 * 17.7 },
   { id: 'eat-me-whey-1000', type: 'whey', name: 'Eat Me Premium 100% Whey', size: '1kg', amount: (1000 * 23) / 31 },
-  { id: 'xplosiv-whey-2270', type: 'whey', name: 'Xplosiv NZ Whey', size: '5lb', amount: 75 * 22, tested: 'HASTA' },
-  { id: 'dymatize-isolate-2270', type: 'isolate', name: 'Dymatize ISO100', size: '5lb', amount: 70 * 25, tested: 'Informed Choice' },
-  { id: 'dymatize-isolate-1360', type: 'isolate', name: 'Dymatize ISO100', size: '3lb', amount: 42 * 25, tested: 'Informed Choice' },
-  { id: 'athletech-isolate-2270', type: 'isolate', name: 'Athletech ISO 27', size: '5lb', amount: (2270 * 27.1) / 34 },
-  { id: 'athletech-isolate-907', type: 'isolate', name: 'Athletech ISO 27', size: '2lb', amount: (907 * 27.1) / 34 },
-  { id: 'pvl-isolate-2270', type: 'isolate', name: 'PVL IsoGold', size: '5lb', amount: 76 * 27, tested: 'Informed Choice' },
+  { id: 'xplosiv-whey-2270', type: 'whey', name: 'Xplosiv NZ Whey', size: '5lb', amount: 75 * 22, ...listings.xplosivWhey },
+  { id: 'dymatize-isolate-2270', type: 'isolate', name: 'Dymatize ISO100', size: '5lb', amount: 70 * 25, ...listings.dymatize },
+  { id: 'dymatize-isolate-1360', type: 'isolate', name: 'Dymatize ISO100', size: '3lb', amount: 42 * 25, ...listings.dymatize },
+  { id: 'athletech-isolate-2270', type: 'isolate', name: 'Athletech ISO 27', size: '5lb', amount: (2270 * 27.1) / 34, ...listings.iso27 },
+  { id: 'athletech-isolate-907', type: 'isolate', name: 'Athletech ISO 27', size: '2lb', amount: (907 * 27.1) / 34, ...listings.iso27 },
+  { id: 'pvl-isolate-2270', type: 'isolate', name: 'PVL IsoGold', size: '5lb', amount: 76 * 27, ...listings.pvl },
+  { id: 'musashi-isolate-900', type: 'isolate', name: 'Musashi Whey Protein Isolate', size: '900g', amount: 30 * 23.5, ...listings.musashiIsolate },
   { id: 'basic-isolate-2270', type: 'isolate', name: 'Basic Supplements Isolate', size: '5lb', amount: 72 * 26 },
   { id: 'feral-blend-2270', type: 'blend', name: 'Pack Nutrition Feral Whey Protein', size: '5lb', amount: 58 * 21.7 },
   { id: 'xplosiv-blend-2270', type: 'blend', name: 'Xplosiv NZ Whey Blend', size: '5lb', amount: 58 * 22.4 },
   { id: 'optimum-performance-1950', type: 'blend', name: 'Optimum Nutrition Performance Whey', size: '1.95kg', amount: 50 * 22 },
   { id: 'athletech-purest-2270', type: 'blend', name: 'Athletech Pürest NZ Whey+', size: '5lb', amount: 57 * 25 },
+  { id: 'athletech-pro6-2270', type: 'blend', name: 'Athletech Pro 6 Whey', size: '5lb', amount: 53 * 21.5, ...listings.pro6 },
 ];
 
 export const rankCreatine = (now, source) => rankTubs(creatineTubs, creatine.dose, now, source);

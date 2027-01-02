@@ -29,7 +29,10 @@ export function PriceRanking({ tubs, cta, heading, per, format = money }) {
             <tr key={tub.id} className="border-b border-gray-200">
               <th scope="row" className={`${td} font-medium`}>
                 {tub.name}
-                <span className="block text-sm font-normal text-gray-600">{tub.size}{tub.tested && `, ${tub.tested}`}</span>
+                <span className="block text-sm font-normal text-gray-600">{tub.size}{tub.tested && ', '}
+                  {tub.listing
+                    ? <a href={tub.listing} target="_blank" rel="noopener noreferrer" data-cta={`${cta}_tester`} className="link">{tub.tested}</a>
+                    : tub.tested}</span>
               </th>
               <td className={td}>
                 <ShopLink tub={tub} cta={cta}>{tub.best.name}</ShopLink>
