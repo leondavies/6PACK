@@ -1,4 +1,5 @@
 import { articles } from '../data/products';
+import { pricesChecked } from '../data/supplementPrices';
 import { getAllLandingPageParams } from '../data/calculatorLandingPages';
 
 export default function sitemap() {
@@ -61,6 +62,12 @@ export default function sitemap() {
     {
       url: `${baseUrl}/workout-planner/`,
       changeFrequency: 'monthly',
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/supplement-prices/`,
+      lastModified: new Date(pricesChecked),
+      changeFrequency: 'weekly',
       priority: 0.9,
     },
     {

@@ -9,6 +9,7 @@ const columns = [
       ['/workout-planner/', 'Workout planner'],
       ['/workouts/', 'Workouts'],
       ['/articles/', 'Articles'],
+      ['/supplement-prices/', 'Supplement prices'],
       ['/gym-finder/', 'Gym finder'],
     ],
   },

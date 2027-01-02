@@ -5247,18 +5247,18 @@ We read the labels and did the maths. We haven't taste-tested or lab-tested anyt
 | Sugars per 100g | 3g | 6.8g | 6.8g |
 | First ingredient | Whey isolate | Whey concentrate | Whey concentrate |
 | Contains soy | Yes | Yes | Not listed |
-| Price we saw | $153 for 2.27kg | $202.90 for 2kg | $75 for 1kg |
-| Cost per 25g of protein | **$2.15** | **$3.26** | **$2.37** |
+| Price we saw | $153 for 2.27kg | $139.95 for 2kg | $75 for 1kg |
+| Cost per 25g of protein | **$2.15** | **$2.25** | **$2.37** |
 
-Labels and prices are from [Mighty Ape](https://www.mightyape.co.nz/mn/buy/mighty-ape-optimum-nutrition-gold-standard-100-whey-double-rich-chocolate-227kg-21513026/), [Musashi NZ](https://nz.musashi.com/products/100-whey-protein-powder) and [NZProtein](https://www.nzprotein.co.nz/product/nz-whey-1kg-2-2lbs) on 2 January 2027. They are non-member prices before delivery. Other flavours and shops will differ.
+Labels are from [Mighty Ape](https://www.mightyape.co.nz/mn/buy/mighty-ape-optimum-nutrition-gold-standard-100-whey-double-rich-chocolate-227kg-21513026/), [Musashi NZ](https://nz.musashi.com/products/100-whey-protein-powder) and [NZProtein](https://www.nzprotein.co.nz/product/nz-whey-1kg-2-2lbs) on 2 January 2027. So are the Optimum and NZProtein prices. The Musashi price is from [Payless Supplements](https://paylesssupplements.co.nz/products/musashi-100-whey) the same day. All are non-member prices before delivery. Other flavours and shops will differ.
 
-**Prices move a lot.** The Optimum tub was marked down from $189, which would make it $2.66. Musashi's member price was $162.32, which brings it down to $2.60. Check today's price before you decide.
+**Prices move a lot.** The same Optimum tub cost $199.95 at another NZ shop, or $2.81 per 25g of protein. Musashi lists its tub at $202.90 on its own site, or $3.26. See our [NZ supplement price comparison](/supplement-prices/) before you buy.
 
 ## Optimum Nutrition vs Musashi
 
-**Pick Optimum Nutrition if** you want less fat and sugar, or it's on special. Whey isolate is its first ingredient, and it had the lowest cost per 25g of protein on the day we checked.
+**Pick Optimum Nutrition if** you want less fat and sugar, or it's on special. Whey isolate is its first ingredient, and it was the cheapest of the three on the day we checked, though only just.
 
-**Pick Musashi if** you play drug-tested sport. Its 100% Whey carries the Informed Sport logo, and [Musashi says every batch is tested for banned substances](https://musashi.com/informed-sport-certification). We didn't see a testing logo on the Optimum label we checked, so look at the tub itself.
+**Pick Musashi if** you play drug-tested sport. Its 100% Whey carries the Informed Sport logo, and [Musashi says every batch is tested for banned substances](https://musashi.com/informed-sport-certification). [Sportsfuel lists Optimum as Informed Choice certified](https://www.sportsfuel.co.nz/collections/optimum-nutrition), but we didn't see the logo on the label we checked, so look at the tub itself.
 
 **If neither applies, buy the cheaper one.** A scoop of Optimum has 24g of protein and a scoop of Musashi has 25.7g, mostly because Musashi's scoop is bigger. Your muscles won't notice.
 
@@ -5360,7 +5360,7 @@ Check with your GP or pharmacist before using supplements if you are pregnant, h
 ## TLDR
 
 • **The big brands are close**: Optimum, Musashi and NZProtein all have 77.9-79g of protein per 100g
-• **Optimum was cheapest when we checked**: $2.15 per 25g of protein on special, against $2.37 for NZProtein and $3.26 for Musashi at full price
+• **Optimum was cheapest when we checked**: $2.15 per 25g of protein on special, against $2.25 for Musashi and $2.37 for NZProtein. Prices vary a lot between shops
 • **Musashi suits drug-tested athletes**: It says every batch of its 100% Whey is tested
 • **Work out the real price**: Cost per 25g of protein beats cost per tub or per scoop
 • **Read the ingredients**: Watch for added glycine or taurine and blends with no amounts
