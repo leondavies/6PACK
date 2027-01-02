@@ -39,8 +39,8 @@ const faqs = [
     answer: 'The plan is $39, paid once, with no subscription. It isn’t on sale yet.',
   },
   {
-    question: 'Has a trainer checked it?',
-    answer: 'Not yet. We won’t sell it until a registered NZ exercise professional has been through the whole program.',
+    question: 'Did a trainer write it?',
+    answer: 'No. We built it from published research and standard training practice, and the program lists its sources. It’s general information, not personal coaching.',
   },
   {
     question: 'Do I need a gym?',
@@ -135,8 +135,7 @@ export default function SixPackProgramPage() {
 
       <div className="wrap pb-20">
         <p className="max-w-2xl border-l-4 border-ink pl-4 leading-relaxed">
-          <strong>It’s written, but it’s not on sale yet.</strong> No trainer has checked it so far. We want a registered NZ
-          exercise professional to go through it first.{canSignUp && <> <a href="#tell-me" className="link">Get an email when it’s ready</a>.</>}
+          <strong>The full program isn’t on sale yet.</strong> Week 1 is free and ready to use now.{canSignUp && <> <a href="#tell-me" className="link">Get an email when it’s ready</a>.</>}
         </p>
         <p className="mt-6 flex flex-wrap gap-3">
           <a href="#gym" data-cta="program_week1_gym" className="btn">Free gym week</a>

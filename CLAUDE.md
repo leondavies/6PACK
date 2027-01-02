@@ -85,7 +85,8 @@ The macro and BMR calculators do not give weight-loss targets below a BMI of 18.
 `/six-pack-program/` describes the 12-week program and gives week 1 away (`src/data/programWeek1.js`). `/api/program-signup/` lets people ask to hear when it is ready; the form is hidden unless `BREVO_PROGRAM_LIST_ID` is also set at build time.
 
 - The full program is paid content and this repository is public. Never commit weeks 2–12, the meals or the PDF.
-- The program is not on sale and no trainer has checked it. Keep saying both until the owner says that has changed.
+- The program is not on sale yet. Keep saying so until the owner says that has changed.
+- The owner has decided to sell it without a trainer's review. Never say or imply that a trainer wrote or checked it.
 - The program list is only for news about the program, and an address joins it only through the emailed link.
 
 ### Gym finder
