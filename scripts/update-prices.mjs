@@ -13,15 +13,20 @@ const MAX_CHANGE = 0.4;
 
 // Cheapest in-stock NZD price in the page's schema.org data. Returns null if there is no
 // product data at all, or { soldOut: true } if there is but nothing can be bought.
-export function readPrice(html) {
+// `variant` picks one size on pages that list several, whose variants are named
+// "5Lb / Vanilla". A size that has vanished returns null, so a person looks at it.
+export function readPrice(html, variant) {
   const found = [];
-  const walk = (node, name) => {
-    if (Array.isArray(node)) return node.forEach((n) => walk(n, name));
+  const walk = (node, name, size = '') => {
+    if (Array.isArray(node)) return node.forEach((n) => walk(n, name, size));
     if (!node || typeof node !== 'object') return;
     const label = `${name} ${node.name || ''}`;
-    if (node['@type'] === 'Offer' && node.price !== undefined) found.push({ ...node, label });
+    const ownSize = (node['@type'] === 'Product' ? node.name || '' : size).split('/')[0].trim().toLowerCase();
+    if (node['@type'] === 'Offer' && node.price !== undefined && (!variant || ownSize === variant.toLowerCase())) {
+      found.push({ ...node, label });
+    }
     for (const [key, value] of Object.entries(node)) {
-      if (key !== 'isRelatedTo' && key !== 'isSimilarTo') walk(value, label);
+      if (key !== 'isRelatedTo' && key !== 'isSimilarTo') walk(value, label, ownSize);
     }
   };
   for (const [, json] of html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/g)) {
@@ -61,30 +66,38 @@ async function main() {
   const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Pacific/Auckland' }).format(new Date());
   const todo = Object.values(data).flat().filter((o) => shops[o.shop].auto);
   const refused = new Set();
+  const pages = new Map(); // Sizes that share a page share one request.
   const problems = [];
   let updated = 0;
 
   for (const offer of todo) {
     if (refused.has(offer.shop)) continue;
     const before = offer.soldOut ? 'sold out' : `$${offer.price}`;
+    const seen = pages.has(offer.url);
     try {
-      const res = await fetch(offer.url, { headers: HEADERS, signal: AbortSignal.timeout(20000) });
+      if (!seen) {
+        pages.set(offer.url, null);
+        const reply = await fetch(offer.url, { headers: HEADERS, signal: AbortSignal.timeout(20000) });
+        pages.set(offer.url, { ok: reply.ok, status: reply.status, html: await reply.text() });
+      }
+      const res = pages.get(offer.url);
+      if (!res) throw new Error('page did not load');
       if (res.status === 403 || res.status === 429) {
         refused.add(offer.shop);
         problems.push(`${shops[offer.shop].name} refused the check (${res.status}), so we stopped asking`);
         continue;
       }
-      const problem = res.ok ? applyReading(offer, readPrice(await res.text()), today) : `page returned ${res.status}`;
-      if (problem) problems.push(`${offer.url}: ${problem}`);
+      const problem = res.ok ? applyReading(offer, readPrice(res.html, offer.variant), today) : `page returned ${res.status}`;
+      if (problem) problems.push(`${offer.url} ${offer.variant || ''}: ${problem}`);
       else {
         updated += 1;
         const after = offer.soldOut ? 'sold out' : `$${offer.price}`;
-        console.log(`${before === after ? 'same   ' : 'CHANGED'} ${before} -> ${after} ${offer.url}`);
+        console.log(`${before === after ? 'same   ' : 'CHANGED'} ${before} -> ${after} ${offer.url} ${offer.variant || ''}`);
       }
     } catch (error) {
       problems.push(`${offer.url}: ${error.message}`);
     }
-    await new Promise((done) => setTimeout(done, GAP_MS));
+    if (!seen) await new Promise((done) => setTimeout(done, GAP_MS));
   }
 
   fs.writeFileSync(FILE, `${JSON.stringify(data, null, 2)}\n`);

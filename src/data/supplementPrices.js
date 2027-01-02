@@ -11,6 +11,7 @@ export const shops = {
   nzMuscle: { name: 'NZ Muscle', freeOver: 70, fee: 5 },
   payless: { name: 'Payless', freeOver: 100, fee: null },
   sportsfuel: { name: 'Sportsfuel', freeOver: 70, fee: 3.95 },
+  sprintFit: { name: 'Sprint Fit', freeOver: 70, fee: 3.9, auto: true },
   xplosiv: { name: 'Xplosiv', freeOver: 100, fee: 3.99, auto: true },
 };
 

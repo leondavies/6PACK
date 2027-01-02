@@ -49,7 +49,7 @@ const faqs = [
   {
     question: 'Why is my favourite shop missing?',
     answer:
-      'We cover five shops so far. Chemist Warehouse’s website was offline when we built this page, and some shops’ terms limit how their information can be used.',
+      'We cover six shops so far. Chemist Warehouse’s website was offline when we built this page, and some shops’ terms limit how their information can be used.',
   },
 ];
 

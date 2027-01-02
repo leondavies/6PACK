@@ -30,6 +30,13 @@
       "price": 199.95,
       "checked": "2027-01-02",
       "url": "https://nzmuscle.co.nz/products/optimum-nutrition-gold-standard-100-whey-protein"
+    },
+    {
+      "shop": "sprintFit",
+      "price": 159.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/120/gold-standard-whey",
+      "variant": "5Lb"
     }
   ],
   "optimum-whey-907": [
@@ -57,6 +64,13 @@
       "price": 109.94,
       "checked": "2027-01-02",
       "url": "https://www.sportsfuel.co.nz/products/optimum-gold-standard-100-whey-protein"
+    },
+    {
+      "shop": "sprintFit",
+      "price": 87.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/120/gold-standard-whey",
+      "variant": "2Lb"
     }
   ],
   "musashi-whey-2000": [
@@ -83,6 +97,13 @@
       "price": 149.95,
       "checked": "2027-01-02",
       "url": "https://nzmuscle.co.nz/products/musashi-100-whey-protein"
+    },
+    {
+      "shop": "sprintFit",
+      "price": 127.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/3619/musashi-100-whey-protein",
+      "variant": "2 Kg"
     }
   ],
   "musashi-whey-900": [
@@ -109,6 +130,13 @@
       "price": 79.94,
       "checked": "2027-01-02",
       "url": "https://www.sportsfuel.co.nz/products/musashi-100-whey-900g"
+    },
+    {
+      "shop": "sprintFit",
+      "price": 63.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/3619/musashi-100-whey-protein",
+      "variant": "900G"
     }
   ],
   "musashi-high-protein-2000": [
@@ -129,6 +157,13 @@
       "price": 134.94,
       "checked": "2027-01-02",
       "url": "https://www.sportsfuel.co.nz/products/musashi-high-protein-2kg"
+    },
+    {
+      "shop": "sprintFit",
+      "price": 107.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/2672/musashi-high-protein-powder",
+      "variant": "2 Kg"
     }
   ],
   "musashi-high-protein-900": [
@@ -149,6 +184,13 @@
       "price": 69.94,
       "checked": "2027-01-02",
       "url": "https://www.sportsfuel.co.nz/products/musashi-high-protein-2kg"
+    },
+    {
+      "shop": "sprintFit",
+      "price": 55.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/2672/musashi-high-protein-powder",
+      "variant": "900G"
     }
   ],
   "muscletech-whey-gold-2270": [
@@ -190,6 +232,13 @@
       "price": 269.95,
       "checked": "2027-01-02",
       "url": "https://nzmuscle.co.nz/products/optimum-nutrition-gold-standard-isolate"
+    },
+    {
+      "shop": "sprintFit",
+      "price": 215.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/3572/optimum-nutrition-gold-standard-100-isolate",
+      "variant": "76 Serves"
     }
   ],
   "optimum-isolate-1360": [
@@ -216,6 +265,13 @@
       "price": 179.95,
       "checked": "2027-01-02",
       "url": "https://nzmuscle.co.nz/products/optimum-nutrition-gold-standard-isolate"
+    },
+    {
+      "shop": "sprintFit",
+      "price": 143.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/3572/optimum-nutrition-gold-standard-100-isolate",
+      "variant": "44 Serves"
     }
   ],
   "rule1-isolate-2270": [
@@ -236,6 +292,13 @@
       "price": 289.95,
       "checked": "2027-01-02",
       "url": "https://www.sportsfuel.co.nz/products/r1-protein-5lb"
+    },
+    {
+      "shop": "sprintFit",
+      "price": 231.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/3992/rule-1-r1-protein-isolate",
+      "variant": "5Lb"
     }
   ],
   "xplosiv-creatine-2270": [
@@ -272,6 +335,13 @@
       "price": 99.95,
       "checked": "2027-01-02",
       "url": "https://nzmuscle.co.nz/products/optimum-nutrition-creatine-powder"
+    },
+    {
+      "shop": "sprintFit",
+      "price": 79.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/219/optimum-nutrition-micronised-creatine-powder",
+      "variant": "1.20 Kg"
     }
   ],
   "optimum-creatine-600": [
@@ -298,6 +368,13 @@
       "price": 59.95,
       "checked": "2027-01-02",
       "url": "https://nzmuscle.co.nz/products/optimum-nutrition-creatine-powder"
+    },
+    {
+      "shop": "sprintFit",
+      "price": 47.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/219/optimum-nutrition-micronised-creatine-powder",
+      "variant": "600G"
     }
   ],
   "optimum-creatine-300": [
@@ -324,6 +401,13 @@
       "price": 39.95,
       "checked": "2027-01-02",
       "url": "https://nzmuscle.co.nz/products/optimum-nutrition-creatine-powder"
+    },
+    {
+      "shop": "sprintFit",
+      "price": 31.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/219/optimum-nutrition-micronised-creatine-powder",
+      "variant": "300G"
     }
   ],
   "musashi-creatine-600": [
@@ -338,6 +422,13 @@
       "price": 59.94,
       "checked": "2027-01-02",
       "url": "https://www.sportsfuel.co.nz/products/musashi-100-creatine"
+    },
+    {
+      "shop": "sprintFit",
+      "price": 55.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/3625/musashi-100-creatine-monohydrate",
+      "variant": "600G"
     }
   ],
   "musashi-creatine-350": [
@@ -358,6 +449,13 @@
       "price": 39.95,
       "checked": "2027-01-02",
       "url": "https://nzmuscle.co.nz/products/musashi-100-creatine-350g"
+    },
+    {
+      "shop": "sprintFit",
+      "price": 31.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/3625/musashi-100-creatine-monohydrate",
+      "variant": "350G"
     }
   ],
   "curse-50": [
@@ -384,6 +482,13 @@
       "price": 54.94,
       "checked": "2027-01-02",
       "url": "https://www.sportsfuel.co.nz/products/cobra-labs-the-curse-pre-workout"
+    },
+    {
+      "shop": "sprintFit",
+      "price": 43.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/3828/jnx-sports-the-curse",
+      "variant": "50 Serves"
     }
   ],
   "musashi-preworkout-225": [
@@ -410,6 +515,13 @@
       "price": 39.95,
       "checked": "2027-01-02",
       "url": "https://paylesssupplements.co.nz/products/musashi-pre-workout"
+    },
+    {
+      "shop": "sprintFit",
+      "price": 31.96,
+      "checked": "2027-01-02",
+      "url": "https://www.sprintfit.co.nz/product/3576/musashi-pre-workout",
+      "variant": "225G"
     }
   ]
 }

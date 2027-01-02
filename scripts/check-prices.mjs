@@ -15,6 +15,7 @@ for (const [id, offers] of Object.entries(data)) {
     assert.ok(shops[o.shop] && o.price > 5 && o.price < 500, `${id} ${o.shop}`);
     assert.match(o.checked, /^\d{4}-\d\d-\d\d$/);
     assert.match(o.url, /^https:\/\//);
+    if (offers.length > 1) assert.ok(offers.some((x) => shops[x.shop].auto), `${id} has no automatic price`);
   }
 }
 
@@ -29,6 +30,10 @@ assert.deepEqual(readPrice(page([['A', 80, 'OutOfStock'], ['B', 100, 'InStock'],
 assert.deepEqual(readPrice(page([['Choc B/B 9/26', 50, 'InStock'], ['B', 100, 'InStock']])), { price: 100 });
 assert.deepEqual(readPrice(page([['A', 60, 'InStock', 'AUD'], ['B', 100, 'InStock']])), { price: 100 });
 assert.deepEqual(readPrice(page([['A', 80, 'OutOfStock']])), { soldOut: true });
+const sizesPage = page([['1.5Lb / Choc', 60, 'InStock'], ['5Lb / Choc', 160, 'InStock'], ['5Lb / Vanilla', 165, 'InStock'], ['350G / Plain', 32, 'InStock'], ['350G X 2 / Plain', 30, 'InStock']]);
+assert.deepEqual(readPrice(sizesPage, '5Lb'), { price: 160 });
+assert.deepEqual(readPrice(sizesPage, '350G'), { price: 32 });
+assert.equal(readPrice(sizesPage, '10Lb'), null);
 assert.equal(readPrice('<html>Just a moment...</html>'), null);
 
 // Applying it
